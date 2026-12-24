@@ -320,7 +320,11 @@ const SRC=[
 ["s41", "FGV CPDOC, verbetes da Primeira República (letra A)", "Manuel Leiria de Andrade e o casamento em Canindé (1911).", "https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/1%20Verbetes%20letra%20A.pdf", "historiografia"],
 ["s42", "FamilySearch, Manuel Leiria de Andrade Júnior (G8Z8-24Q)", "Datas da família e casamento com Francisca Frota Leitão.", "https://ancestors.familysearch.org/pt/G8Z8-24Q/dr.-manuel-leiria-de-andrade-junior-1929-2013", "colaborativa"],
 ["s43", "Diário do Nordeste (25/10/2013), morte de Leiria de Andrade Júnior", "Trajetória na UFC, na Sociedade de Oftalmologia, no CBO e na Fundação.", "https://diariodonordeste.verdesmares.com.br/metro/morre-o-medico-oftalmologista-leiria-de-andrade-junior-1.928231", "primaria"],
-["s44", "Jornal do Médico (1/5/2020), a partida da Dra. Fanca", "Obituário de Francisca Frota Leitão de Andrade.", "https://jornaldomedico.com.br/2020/05/01/luto-na-medicina-com-a-partida-da-dra-fanca/", "primaria"]];
+["s44", "Jornal do Médico (1/5/2020), a partida da Dra. Fanca", "Obituário de Francisca Frota Leitão de Andrade.", "https://jornaldomedico.com.br/2020/05/01/luto-na-medicina-com-a-partida-da-dra-fanca/", "primaria"],
+["s45","Família Vasconcelos, Ascendência paterna","Síntese de A Família Ferreira Gomes (Daniel Caetano de Figueiredo), Os Linhares e Bela Cruz, Famílias Endogâmicas (Vicente Freitas): pais e avós de Francisco Ferreira Gomes.","https://familiavasconcelos.weebly.com/ascendecircncia-paterna.html","historiografia"],
+["s46","Barão de Studart, Diccionario Bio-bibliographico Cearense (1910)","Via Portal da História do Ceará, verbete Bruno da Justa Menescal.","https://historiadoceara.com.br/biografia/202-bruno-da-justa-menescal","historiografia"],
+["s47","Os Linhares: Retrospecto Genealógico (1690 a 1954)","Inclui Ana Maria da Trindade Linhares no tronco Linhares de Sobral.","","historiografia"],
+["s48","Câmara Municipal de Bela Cruz, Lei nº 765/2014","Dá o nome de Sílvio Opério da Silveira a uma rua do bairro Amazonas.","https://cmbelacruz.ce.gov.br/arquivos/626/LEI%20MUNICIPAL_765_2014_0000001.pdf","primaria"]];
 const SI={};SRC.forEach((s,i)=>SI[s[0]]=i+1);
 
 /* ---------- pessoas ----------
@@ -362,7 +366,7 @@ ag:{n:"Angélica Francisca de Jesus",s:"f",b:"1821",by:1821,bp:"belacruz",d:"190
 vl:{n:"Vicente Lopes de Araújo Costa",s:"m",b:"fev. 1822",by:1822,bp:"belacruz",d:"1905",dy:1905,f:"dl",m:"me",x:["Alferes da Guarda Nacional. Batizado em Sobral (Livro 19, fl. 53). Nicodemos dá 1819, tirado do inventário de 1905/1906.","O termo de casamento de 1844 não menciona dispensa de consanguinidade, que seria exigida para primos em segundo grau."],r:["acr","nic","nic2","cil"]},
 fl:{n:"Maria Filomena da Silveira",sh:"Filó",s:"f",b:"1860",by:1860,d:"6/10/1918",dy:1918,r:["nic","cil"]},
 jl:{n:"José Lopes da Silveira",s:"m",b:"12/2/1854",by:1854,bp:"belacruz",d:"2/3/1943",dy:1943,dp:"belacruz",f:"vl",m:"ag",x:["O sobrenome Silveira veio da família da mãe. Maria Filomena foi a segunda mulher."],r:["nic","cil"]},
-so:{n:"Sílvio Opério da Silveira",s:"m",b:"c. 1895",by:1895,d:"24/6/1979",dy:1979,dp:"belacruz",x:["Funcionário da Justiça e liderança local; participou do movimento de emancipação de Bela Cruz. Morreu aos 84 anos."],r:["bc","nic"]},
+so:{n:"Sílvio Opério da Silveira",s:"m",b:"c. 1895",by:1895,d:"24/6/1979",dy:1979,dp:"belacruz",x:["Funcionário da Justiça e liderança local; participou do movimento de emancipação de Bela Cruz e de grupos culturais. Morreu aos 84 anos.","A Lei Municipal nº 765/2014 de Bela Cruz deu o nome dele a uma rua do bairro Amazonas.","Os pais ainda não foram localizados."],r:["bc","nic","s48"]},
 zz:{n:"Maria José da Silveira",sh:"Zézinha",s:"f",bp:"belacruz",f:"jl",m:"fl",x:["Conhecida como Zézinha. Morava com Sílvio e os sete filhos na atual Rua Humaitá, em Bela Cruz."],r:["nic","bc"]},
 jm:{n:"José Milton de Oliveira",s:"m",b:"20/2/1926",by:1926,bp:"acarau",d:"19/8/2006",dy:2006,dp:"belacruz",r:["cil"]},
 mn:{n:"Maria Nice da Silveira",s:"f",b:"19/8/1928",by:1928,bp:"belacruz",d:"20/12/2010",dy:2010,dp:"fortaleza",f:"so",m:"zz",ev:"primaria",x:["A árvore da CIL escreve Maria Nisse. Teve nove filhos.", "Foi a quinta primeira-dama de Bela Cruz, de 25/3/1971 a 31/1/1973. O álbum da Secult-CE a registra como natural de Acaraú, porque Bela Cruz só se emancipou em 1957."],r:["cil", "bc", "s30"]},
@@ -388,9 +392,9 @@ am:{n:"Antônia Maria do Espírito Santo Linhares",sh:"Antônia Linhares",s:"f",
 jr:{n:"Joaquim dos Reis Gomes",s:"m",b:"1764",by:1764,bp:"sobral",d:"c. 1795",dy:1795,f:"fg",m:"sz",ev:"historiografia",x:["Primo em primeiro grau da mulher, Antônia: os dois eram netos de Dionísio Alves Linhares e Rufina Gomes de Sá. Inventário de 1795 (NEDHIS/UFC nº 252)."],r:["gs", "s35"]},
 rv:{n:"Rita Maria de Vasconcelos",s:"f",bp:"sobral",f:"jr",m:"am",x:["Aparece também como Rita Madeira de Vasconcelos. Casou de novo em 20/11/1820 com o primo Antônio Januário Linhares, sem filhos."],r:["gs"]},
 fc:{n:"Francisco de Araújo Costa",s:"m",f:"pc",m:"mj",x:["Irmão de Francisca de Araújo Costa e de Joaquim de Araújo Costa."],r:["gs","evc"]},
-ff2:{n:"Francisco Ferreira Gomes",s:"m",b:"c. 1780 (estimado)",ev:"colaborativa",x:["Capitão."],r:["gs", "s25", "s36"]},
-mja:{n:"Maria José de Andrade",s:"f",b:"21/1/1775",by:1775,bp:"sobral",d:"1856",dy:1856,f:"ajd",m:"amt",ev:"colaborativa",x:["Filha do português Antônio José de Andrade e de Ana Maria da Trindade Linhares, neta materna de Domingos da Cunha Linhares e Dionísia Alves Linhares (Genealogia Sobralense, pág. 432).", "Datas conforme base colaborativa, a confirmar em assento paroquial."],r:["gs", "s36"]},
-jmc:{n:"José Menescal da Costa",s:"m",f:"ff2",m:"mja",ev:"historiografia",x:["Coronel. Nasceu José Ferreira Gomes e foi o primeiro do ramo a adotar o nome Menescal; assinava também José Menescal Zózimo da Costa."],r:["gs", "s37"]},
+ff2:{n:"Francisco Ferreira Gomes",s:"m",b:"c. 1780 (estimado)",f:"amv",m:"ajj",ev:"historiografia",x:["Capitão. Tomou o sobrenome Ferreira Gomes do avô materno, o português Domingos Ferreira Gomes; um dos filhos se chamou Domingos Ferreira Gomes Neto.","Pela avó paterna, Maria Ferreira Pinto, era bisneto de Manoel Ferreira Fonteles, o mesmo que é bisavô de Francisco e Francisca de Araújo Costa. Mais um ponto em que os ramos de Cassiano e de Nathália se cruzam."],r:["gs","s25","s36","s45"]},
+mja:{n:"Maria José de Andrade",s:"f",b:"21/1/1775",by:1775,bp:"sobral",d:"1856",dy:1856,f:"ajd",m:"amt",ev:"historiografia",x:["Filha do português Antônio José de Andrade e de Ana Maria da Trindade Linhares, neta materna de Domingos da Cunha Linhares e Dionísia Alves Linhares (Genealogia Sobralense, pág. 432). O Barão de Studart (1910) grafa a mãe como D.ª Anna de Andrade.","O perfil no FamilySearch reúne cinco fontes primárias, entre elas o testamento dela.","O mesmo perfil calcula 17 anos para o pai e 12 para a mãe em 1775. Como Dionísia casou em 1736, Ana Maria pode ter nascido bem antes; a idade de 12 anos é estimativa da base colaborativa, não dado de assento."],r:["gs","s36","s46","s47"]},
+jmc:{n:"José Menescal da Costa",s:"m",b:"1802",by:1802,d:"1869",dy:1869,f:"ff2",m:"mja",ev:"historiografia",x:["Coronel. Nasceu José Ferreira Gomes e foi o primeiro do ramo a adotar o nome Menescal; assinava também José Menescal Zózimo da Costa."],r:["gs","s36","s37"]},
 mc2:{n:"Maria do Carmo Araújo",s:"f",bp:"sobral",f:"fc",m:"rv",r:["gs"]},
 fgf:{n:"Felipe Gomes da Frota",s:"m",b:"22/5/1802",by:1802,bp:"santana",d:"15/8/1892",dy:1892,f:"mvf",m:"fxb",ev:"historiografia",x:["Chamado Felipe Gomes da Frota, neto. Bisneto do primeiro Frota do Ceará pelo lado paterno e sobrinho, pelo materno, de José Mariano de Albuquerque Cavalcanti, presidente da Província do Ceará."],r:["gs", "s37"]},
 fep:{n:"Francisca Ferreira do Espírito Santo Ponte",s:"f",b:"26/7/1820",by:1820,bp:"santana",d:"16/10/1895",dy:1895,f:"jfc",m:"mq",ev:"historiografia",x:["Neta materna de Francisco Ferreira da Ponte, neto, o que liga o ramo ao tronco Ferreira da Ponte de Santana do Acaraú."],r:["gs", "s37", "s38"]},
@@ -429,7 +433,7 @@ dc:{n:"Domingos da Costa",s:"m",bp:"louro",ev:"historiografia",x:["Pai também d
 ans:{n:"Ângela de Sá",s:"f",bp:"louro",ev:"historiografia",r:["s24"]},
 qd:{n:"Quintiliano Dias Leitão",s:"m",ev:"historiografia",x:["Também referido como Quintiliano Ângelo Dias."],r:["s24", "s25"]},
 bpn:{n:"Bibiana Ferreira Pinto",s:"f",f:"mff",ev:"historiografia",r:["s24", "s25"]},
-mff:{n:"Manoel Ferreira Fonteles",s:"m",ev:"historiografia",r:["s24", "s25"]},
+mff:{n:"Manoel Ferreira Fonteles",s:"m",b:"7/3/1687",by:1687,ev:"historiografia",x:["Português, nascido no lugar de Fontelo.","Pai de Maria Ferreira Pinto (bisavó de Francisco Ferreira Gomes, ramo de Nathália) e de Bibiana Ferreira Pinto (avó de Francisco e Francisca de Araújo Costa, que unem os ramos de Cassiano e Nathália)."],r:["s24","s25","s45"]},
 md:{n:"Manoel Dutra",s:"m",b:"1687 (colaborativa)",bp:"cedros",d:"1740 (colaborativa)",ev:"colaborativa",x:["Pai de João da Silveira Dutra segundo base colaborativa, a conferir em registro açoriano."],r:["s26"]},
 jsv:{n:"Josefa da Silveira",s:"f",b:"1687 (colaborativa)",bp:"cedros",d:"1752 (colaborativa)",ev:"colaborativa",x:["Mãe de João da Silveira Dutra segundo base colaborativa, a conferir em registro açoriano."],r:["s26"]},
 amb:{n:"Antônio Muniz Barreto",s:"m",bp:"madeira",ev:"historiografia",r:["s25", "s28"]},
@@ -450,6 +454,12 @@ vc:{n:"Victalina Custódia da Costa Pinheiro",s:"f",b:"1841",by:1841,d:"1919",dy
 jja:{n:"Joaquim José de Andrade",s:"m",ev:"primaria",x:["Major do Exército, veterano da Guerra do Paraguai."],r:["s40", "s41"]},
 mjm:{n:"Maria Joaquina de Melo Andrade",s:"f",ev:"primaria",r:["s40", "s41"]},
 lz:{n:"Luiza de Souza",s:"f",ev:"historiografia",x:["Primeira mulher de Manoel Vaz Carrasco, mãe das duas primeiras das Sete Irmãs."],r:["s22", "s23"]},
+amv:{n:"Antônio Mendes de Vasconcelos",s:"m",b:"bat. maio de 1756",by:1756,d:"1816",dy:1816,f:"mmv",m:"mfp",ev:"historiografia",r:["s45"]},
+ajj:{n:"Ana Joaquina de Jesus",s:"f",f:"dfg",m:"map",ev:"historiografia",r:["s45"]},
+mmv:{n:"Matheus Mendes de Vasconcelos",s:"m",b:"bat. 15/8/1706",by:1706,ev:"historiografia",x:["Capitão."],r:["s45"]},
+mfp:{n:"Maria Ferreira Pinto",s:"f",f:"mff",ev:"historiografia",x:["Irmã de Bibiana Ferreira Pinto."],r:["s45"]},
+dfg:{n:"Domingos Ferreira Gomes",s:"m",ev:"historiografia",x:["Português. Origem do sobrenome Ferreira Gomes no ramo."],r:["s45"]},
+map:{n:"Maria Álvares Pereira",s:"f",ev:"historiografia",r:["s45"]},
 jp:{n:"João Pedro Andrade Aguiar",s:"m",b:"6/9/2024",by:2024,bp:"fortaleza",f:"pr",m:"lua",r:["fam"]}
 };
 /* casamentos: [a,b,ano,data,lugar,fontes] */
@@ -464,7 +474,7 @@ const M=[
 ["cd","dn",null,"",null,["fam"]],["co","re",null,"",null,["fam"]],["nj","rs",null,"",null,["fam"]],["lu","rb",null,"",null,["fam"]],["lua","pr",null,"",null,["fam"]],["mo","zu",null,"",null,["fam"]],["mb","bf",null,"",null,["fam"]],
 ["fgf","fep",1836,"15/9/1836","santana",["s37"]],["ff2","mja",1798,"12/2/1798","sobral",["s25","s36"]],["mla","mca",1911,"1911","caninde",["s40","s41"]],["fg","sz",1759,"20/6/1759","sobral",["s34"]],["dx","rf",null,"","rn",["cs","s32"]],["pa","mx",null,"",null,["np","s24"]],["na","ms",null,"",null,["np"]],["aa","vd",null,"",null,["p5736"]],
 ["arn","bmv",1537,"c. 1535 a 1540","pe",["np","s21"]],["mv","lz",1696,"c. 1696","goiana",["s22","s23"]],["dal","dcl",1736,"9/1/1736","rn",["s31","s34"]],["qd","bpn",1756,"20/8/1756","acarau",["s24","s25"]],["cml","vc",1862,"1862","sobral",["s39"]],
-["da","mcv",null,"",null,["s24"]],["dc","ans",null,"",null,["s24"]],["md","jsv",null,"",null,["s26"]],["fgc","mgs",null,"",null,["s32"]],["mvf","fxb",null,"",null,["s37"]],["aca","mcb",null,"",null,["s37"]],["jfc","mq",null,"",null,["s37"]],["ajd","amt",null,"",null,["gs"]],["jja","mjm",null,"",null,["s40"]]];
+["da","mcv",null,"",null,["s24"]],["dc","ans",null,"",null,["s24"]],["md","jsv",null,"",null,["s26"]],["fgc","mgs",null,"",null,["s32"]],["mvf","fxb",null,"",null,["s37"]],["aca","mcb",null,"",null,["s37"]],["jfc","mq",null,"",null,["s37"]],["ajd","amt",null,"",null,["gs"]],["jja","mjm",null,"",null,["s40"]],["amv","ajj",1777,"5/2/1777",null,["s45"]],["mmv","mfp",1743,"19/9/1743",null,["s45"]],["dfg","map",null,"",null,["s45"]]];
 /* episódios */
 const E=[
 {y:1543,t:"Branca Dias presa pela Inquisição",d:"Processo 5736, em Lisboa. Solta dois anos depois, segue para Pernambuco com os filhos.",p:"lisboa",a:["bd"],r:["p5736"]},
@@ -732,11 +742,14 @@ const TODO=[
 ["Batismo de Antônia, 16/1/1769, em Sobral","Confirma a filiação de Antônia como filha de Inez."],
 ["Certidão de Maria Nice, 1928","Cartório Medeiros, Registro Civil de Acaraú (R. Damiana Maria Brandão, 41), já que Bela Cruz era distrito de Acaraú. Decide a grafia Nice ou Nisse."],
 ["Certidão de casamento de Francisca Frota Leitão e Leiria Júnior","Decide entre 7/8/1959 e 7/8/1960."],
+["Batismo de Dionísio Alves Linhares, 2/7/1673","Livro Misto nº 1 de Santa Maria de Cossourado, Arquivo Distrital de Viana do Castelo (Digitarq). Dá os pais e os padrinhos, que nenhuma obra publicada traz."],
+["Certidão de óbito de Sílvio Opério da Silveira, 24/6/1979","Inteiro teor no Registro Civil de Bela Cruz, ou a certidão de casamento com Maria José da Silveira no Cartório Medeiros, em Acaraú. Dá os pais e a data de nascimento."],
 ["Assento de batismo de João da Silveira Dutra, Cedros (Faial)","Confirma pais e ano (1719 ou 1730), hoje vindos de base colaborativa."]];
 const OPEN=[
 ["Idade de Inez em 1769","Se Inez morreu aos 84 anos em 1802, nasceu por volta de 1718 e teria uns 51 anos quando Antônia nasceu. É pouco plausível. Ou a idade no óbito foi exagerada, o que era comum, ou a filiação de Antônia precisa ser revista. O batismo de Antônia resolve."],
 ["Casamento de Maria de Paiva e Agostinho","Uma fonte dá o casamento por volta de 1566, o que não cabe com o nascimento de Maria em 1562. Uma das duas datas está errada; a data do casamento ficou em branco."],
 ["Filiação de Maria Filomena (Filó)","A leitura digital de Nicodemos Araújo mostra um conflito de datas com um casamento de 1875. Conferir no livro impresso (pp. 52 a 68) e no termo de 12/10/1884."],
+["Idade dos pais de Maria José de Andrade","O FamilySearch calcula 17 anos para Antônio José e 12 para Ana Maria em 1775. Os assentos anexados ao perfil decidem se é erro de estimativa ou de filiação."],
 ["Dispensa no casamento de 1844","Vicente e Angélica eram primos em segundo grau, e a dispensa era exigida. O termo não a menciona."],
 ["Página das aulas de costura nas Denunciações","As pp. 253 e 254 têm os depoimentos de Maria de Paiva e Agostinho; falta a página do trecho sobre Inês e Guiomar."]];
 const li=a=>a.map(([t,d])=>'<li><b>'+esc(t)+'</b>'+esc(d)+'</li>').join("");
