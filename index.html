@@ -55,6 +55,18 @@ nav.tabs a[aria-current]{background:var(--ink);color:var(--bg)}
 
 <style>
 main>section{display:none}main>section.on{display:block}
+/* movimento: o leque abre por geração e a luz desce de Branca Dias ao centro */
+@keyframes surge{from{opacity:0}}
+@keyframes luz{40%{filter:brightness(1.22) saturate(1.25)}}
+@keyframes chega{from{opacity:0;transform:translateY(10px)}}
+@keyframes traca{from{stroke-dashoffset:1}}
+#fan.abre .gen{animation:surge .5s ease-out both;animation-delay:calc(var(--g)*60ms)}
+#fan.abre .dl{animation:luz .7s ease-in-out both;animation-delay:calc(.9s + (var(--m) - var(--g))*75ms)}
+#fan.abre .gl,#fan.abre .guide,#fan.abre .rim{animation:surge .8s ease-out .7s both}
+#pan>*:not(.x),#plist>*{animation:chega .3s ease-out both}
+.map .mroute{fill:none;stroke:#fff;stroke-width:12;stroke-dasharray:1;animation:traca 1.8s cubic-bezier(.45,0,.3,1) .3s both}
+.map .rlab{animation:surge .6s ease-out 1.6s both}
+@media screen{@supports(animation-timeline:view()){.tl li,.nar .ch,.src li{animation:chega linear both;animation-timeline:view();animation-range:entry 0% entry min(100%,160px)}}}
 #v-arvore.on{display:grid;grid-template-columns:minmax(0,1fr);position:relative}
 .fanwrap{position:relative;height:calc(100vh - var(--hh,128px));min-height:480px;overflow:hidden;touch-action:none;cursor:grab;
   background:radial-gradient(120% 90% at 50% 78%,light-dark(#f8f0da,#251d13) 0,var(--bg) 55%,light-dark(#dcc79a,#0d0a06) 100%)}
@@ -623,8 +635,10 @@ function arc(r0,r1,a0,a1){const p=(r,a)=>(r*Math.cos(rad(a))).toFixed(1)+" "+(r*
 let maxR=0;
 function drawFan(){
   svg.innerHTML='<defs><radialGradient id="gG" cx="0" cy="0" r="2600" gradientUnits="userSpaceOnUse"><stop offset="0" class="gs1"/><stop offset="1" class="gs2"/></radialGradient></defs>';
-  maxR=R0;const g=el("g",{}),gGuide=el("g",{},g),gCells=el("g",{id:"cells"},g),gTxt=el("g",{},g);let cnt=0,maxGen=0,nDl=0;const ext={};
+  maxR=R0;const g=el("g",{}),gGuide=el("g",{},g),gCells0=el("g",{id:"cells"},g),gTxt0=el("g",{},g);let cnt=0,maxGen=0,nDl=0;const ext={};
+  const camada=(par,n)=>par["g"+n]||(par["g"+n]=el("g",{class:"gen",style:"--g:"+n},par));
   function node(id,gen,a0,a1,q){
+    const gCells=camada(gCells0,gen),gTxt=camada(gTxt0,gen);
     const p=P[id],r0=R0+(gen-1)*W,r1=r0+W-4;maxR=Math.max(maxR,r1);cnt++;maxGen=Math.max(maxGen,gen);if(desc.has(id))nDl++;const e=ext[gen]||(ext[gen]=[a0,a1]);e[0]=Math.min(e[0],a0);e[1]=Math.max(e[1],a1);
     const cls="cell "+(desc.has(id)?"dl":"q"+q);
     el("path",{d:arc(r0,r1,a0,a1),class:cls,"data-p":id},gCells).appendChild(document.createElementNS(NS,"title")).textContent=p.n;
@@ -663,6 +677,8 @@ function drawFan(){
   document.getElementById("leg").innerHTML='<summary><h4>LEGENDA</h4></summary><div><i style="background:linear-gradient(90deg,#f6dc8e,#dcae4c)"></i>linha de Branca Dias</div>'+
     gp.map((id,i)=>id?'<div><i style="background:var(--q'+i+')"></i>ramo de '+esc(P[id].n)+'</div>':"").join("")+
     '<p>Algarismos romanos: geração contada a partir de '+esc(nm)+'. Toque numa pessoa para ver os detalhes.</p>';
+  svg.style.setProperty("--m",maxGen);svg.classList.remove("abre");svg.getBoundingClientRect();svg.classList.add("abre");
+  clearTimeout(drawFan.t);drawFan.t=setTimeout(()=>svg.classList.remove("abre"),1900+maxGen*75);
 }
 /* zoom e arrasto */
 let vb={x:0,y:0,w:1,h:1};const fw=document.getElementById("fw");
@@ -722,7 +738,7 @@ function drawMap(sv,m,o){
   if(o.sea)for(const[t,la,lo,r]of o.sea){const[x,y]=proj(m,la,lo);h+='<text class="sea-lab" x="'+x.toFixed(0)+'" y="'+y.toFixed(0)+'" text-anchor="middle"'+(r?' transform="rotate('+r+' '+x.toFixed(0)+' '+y.toFixed(0)+')"':"")+'>'+t+'</text>'}
   if(o.box){const b=MAPS.ne.bb;const[a,c]=proj(m,b[3],b[0]),[d,f]=proj(m,b[1],b[2]);h+='<rect class="box" x="'+a.toFixed(0)+'" y="'+c.toFixed(0)+'" width="'+(d-a).toFixed(0)+'" height="'+(f-c).toFixed(0)+'"/><text class="lab" x="'+((a+d)/2).toFixed(0)+'" y="'+(f+30).toFixed(0)+'" text-anchor="middle">ver a carta ao lado</text>'}
   for(const r of o.routes||[]){const pts=r.p.map(k=>Array.isArray(k)?proj(m,k[0],k[1]):proj(m,PL[k][1],PL[k][2]));const pid=id+"r"+r.t.length;
-    h+='<path id="'+pid+'" class="route" d="'+smooth(pts)+'"/>';if(r.t)h+='<text class="rlab" dy="-10"><textPath href="#'+pid+'" startOffset="'+(r.at||"50%")+'" text-anchor="middle">'+esc(r.t)+'</textPath></text>'}
+    const via=smooth(pts),mk="k"+id+o.routes.indexOf(r);h+='<mask id="'+mk+'" maskUnits="userSpaceOnUse" x="0" y="0" width="'+W2+'" height="'+H2+'"><path class="mroute" pathLength="1" d="'+via+'"/></mask><path id="'+pid+'" class="route" mask="url(#'+mk+')" d="'+via+'"/>';if(r.t)h+='<text class="rlab" dy="-10"><textPath href="#'+pid+'" startOffset="'+(r.at||"50%")+'" text-anchor="middle">'+esc(r.t)+'</textPath></text>'}
   h+=rose(...proj(m,o.rose[0],o.rose[1]),o.rose[2]);
   {const km=o.km,deg=km/(111.32*Math.cos(rad((y0+y1)/2))),len=deg/(x1-x0)*W2,X=W2-len-50,Y=H2-60;
    h+='<g class="scale"><rect x="'+X.toFixed(0)+'" y="'+Y+'" width="'+(len/2).toFixed(0)+'" height="10" fill="var(--coast)"/><rect x="'+(X+len/2).toFixed(0)+'" y="'+Y+'" width="'+(len/2).toFixed(0)+'" height="10" fill="var(--land)"/><text x="'+X.toFixed(0)+'" y="'+(Y-8)+'">0</text><text x="'+(X+len).toFixed(0)+'" y="'+(Y-8)+'" text-anchor="end">'+km+' km</text></g>'}
