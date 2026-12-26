@@ -819,11 +819,11 @@ function drawFan(){
       if(two){const t2=el("text",{x:tx,y:ty,class:"y","text-anchor":"middle","dominant-baseline":"middle","font-size":(f2*0.8).toFixed(1),transform:"rotate("+rot.toFixed(2)+" "+tx+" "+ty+") translate(0 "+(f2*0.62).toFixed(1)+")"},gTxt);t2.textContent=yrs}
     }
     const par=[p.f,p.m].filter(q=>q&&P[q]);if(!par.length)return;
-    const sp=split(a0,a1,par.map(wt),R0+gen*W+W/2);let a=a0;
+    const sp=split(a0,a1,par.map(q=>Math.sqrt(wt(q))),R0+gen*W+W/2);let a=a0;
     par.forEach((qid,i)=>{const b=a+sp[i];node(qid,gen+1,a,b,gen===1?(qid===p.f?q:q+1):q,cel);a=b});
   }
   const rp=P[ROOT],par=[rp.f,rp.m].filter(Boolean),centro=document.createElementNS(NS,"circle");
-  if(par.length){const sp=split(A0,A1,par.map(wt),R0+W/2);let a=A0;par.forEach((qid,i)=>{const b=a+sp[i];node(qid,1,a,b,qid===rp.f?0:2,centro);a=b})}
+  if(par.length){const sp=split(A0,A1,par.map(q=>Math.sqrt(wt(q))),R0+W/2);let a=A0;par.forEach((qid,i)=>{const b=a+sp[i];node(qid,1,a,b,qid===rp.f?0:2,centro);a=b})}
   /* anéis-guia, numerais de geração e moldura do leque */
   const arcOnly=(r,a0,a1)=>{const p=a=>(r*Math.cos(rad(a))).toFixed(1)+" "+(r*Math.sin(rad(a))).toFixed(1);return"M"+p(a0)+"A"+r+" "+r+" 0 "+(a1-a0>180?1:0)+" 1 "+p(a1)};
   for(let k=1;k<=maxGen;k++){const[e0,e1]=ext[k],r=R0+(k-1)*W-2;el("path",{d:arcOnly(r,e0-2,e1+2),class:"guide"},gGuide);
