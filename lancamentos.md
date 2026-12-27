@@ -18,10 +18,16 @@ Só falecidos. Nada de gente viva aqui.
 | 10 | 27/12/2026 | PV77-9CQ (José Pedro de Oliveira) | Ficha criada, sem datas, com nota "Leitura incompleta do nome" e a fonte WKNL-SBN | Não existia | Nascimento de Hélia, 1:1:6V4V-T482 (avô paterno lido "José Pedro de ? Oliveira") |
 | 11 | 27/12/2026 | Relação SPQ9-XC1 | José Pedro ligado como pai de João de Oliveira Araújo (G87Z-31F), sem mãe | João não tinha pais na árvore | idem |
 | 12 | 27/12/2026 | Relação SCJY-4SR, removida | Tirado o vínculo de pais de L138-89G (Manoel Olimpio Moreira, 1912 a 2008) | Pais: Antonio da Costa Monteiro (G47K-JGJ) e Maria Iza Neves Monteiro (G47K-HLT), que são os sogros dele | Ele e a esposa, Maria Zuila (GXMM-WLH), nasceram em 1912; o motivo foi enviado com acentos codificados (%20) |
+| 13 | 27/12/2026 | GCS7-QL3 (Vicente), KZK3-PJ7 (Angélica), LDVW-3HM (Maria Siriaca) | Fonte anexada: casamento de 1844, com transcrição resumida | Sem essa fonte; Maria Siriaca não tinha nenhuma | Imagem 3:1:33SQ-GBC2-VJY |
+| 14 | 27/12/2026 | L643-JHV (José da Silveira Dutra), L643-JF4 (Francisca de Araújo Costa) | Fonte anexada: o mesmo casamento de 1844, como pais da noiva | Sem essa fonte | idem |
+| 15 | 27/12/2026 | L643-JHV, L643-JF4 | Fonte anexada: casamento de João Pedro da Silveira, 5/2/1856, como pais do noivo | Sem essa fonte | Imagem 3:1:33SQ-GBC2-VDB |
+| 16 | 27/12/2026 | L6LZ-2MQ (Bernardino de Araújo Costa) | Fonte anexada: o mesmo casamento de 1856, como pai da noiva | Sem essa fonte | idem |
+
+Conferidos em 27/12/2026 e já anexados antes por outras pessoas: batismo de Sílvio (1894), casamento de Sílvio e Maria José (1919), batismo de Aurélia (1885), batismo de Caetano (1871) e, nas fichas de João Pedro, Constança e Maria do Livramento, o casamento de 1856.
 
 ## Como desfazer
 
-- 1 a 3, 6 e 9: na ficha, aba Fontes, desanexar a fonte com o título indicado.
+- 1 a 3, 6, 9 e 13 a 16: na ficha, aba Fontes, desanexar a fonte com o título indicado.
 - 4 e 5: na ficha, editar o fato e voltar ao valor de antes, ou restaurar em "Últimas alterações".
 - 7 a 11: remover a relação na ficha da pessoa e excluir a ficha criada.
 - 12: em "Últimas alterações" de L138-89G, restaurar a relação removida.

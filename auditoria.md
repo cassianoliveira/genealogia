@@ -19,7 +19,7 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | Caetana Bernardina de Araújo | Bernardino e Maria do Livramento | provado (era sem papel) | O mesmo termo de 1856 | Confirmar que Caetana e Constança são a mesma pessoa |
 | **José Lopes da Silveira** | Vicente Lopes e Angélica | provável | Nicodemos Araújo e outros livros | Batismo de 1854 ou casamento de 12/10/1884, em Acaraú |
 | Angélica Maria de Jesus | José da Silveira Dutra e Francisca de Araújo Costa | provado (era provável) | Casamento de 1844, lido na imagem | |
-| **Vicente Lopes de Araújo Costa** | Diogo Lopes | provável | Testamento de Diogo, conhecido por dois livros. O termo de 1844 não nomeia o pai | Testamento ou inventário de 1838; batismo de 1822 em Sobral |
+| Vicente Lopes de Araújo Costa | Diogo Lopes | provado (era provável) | Batismo de 7/9/1822, lido na imagem. O termo de 1844 não nomeia o pai | |
 | Vicente Lopes de Araújo Costa | Maria Egipcíaca (Siciaca) da Fonseca | provado (era provável) | Casamento de 1844, que o chama filho natural dela | |
 | João de Oliveira Araújo | José Pedro (mãe desconhecida) | provável | Índice do nascimento de Hélia, com o nome incompleto | Imagem do registro |
 

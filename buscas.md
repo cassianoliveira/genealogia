@@ -50,11 +50,15 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 | FamilySearch, imagem | Casamento de João Pedro da Silveira, 1856 | achou | imagem | Nomeia os quatro pais |
 | FamilySearch, imagem | Casamento de Vicente e Angélica, 1844 | achou | imagem | Fl. 23v, imagem 27. Nomeia a mãe dele e os pais dela |
 | FamilySearch, registros | Manoel Olímpio Moreira com esposa Zuila, Ceará | zero sem controle | índice | 34 mil resultados sem relação; a primeira página só traz homônimos |
+| FamilySearch, imagem | Batismo de Vicente Lopes, Sobral, 1822 | achou | imagem | Nomeia o pai, Diogo Lopes. Página rasgada; a fonte foi anexada à árvore por ricardo1131 em 1/12/2026 |
+| FamilySearch, fontes do perfil | Casamento de Aurélia e Caetano | achou | título da fonte | Tamboril, 11/9/1906. Falta ler a imagem |
+| FamilySearch, fontes do perfil | Casamento de Miguel Caetano e Victalina | achou | título da fonte | Tamboril, 5/4/1864, com os quatro pais. Falta ler a imagem |
+| Livro de Vicente Freitas, texto completo | "Maternidade" em Bela Cruz | não achei | texto | A palavra só aparece para um hospital de Fortaleza. Controle: "biblioteca" e "José Milton" aparecem. Há a Unidade Sanitária Marieta Cals, 21/1/1973 |
 
 ## Fila
 
 1. José Lopes da Silveira: casamento de 12/10/1884 e batismo de 1854, folheando os livros de Acaraú. É o passo mais fraco do caminho de Cassiano até Branca Dias.
-2. Testamento ou inventário do capitão Diogo Lopes (Sobral, 1838) e batismo de Vicente (Sobral, Livro 19, fl. 53), para provar o pai de Vicente.
+2. Imagens dos casamentos de Miguel Caetano e Victalina (Tamboril, 1864) e de Caetano e Aurélia (Tamboril, 1906), pelas fontes dos perfis K2GM-QWR e K2XM-CCF.
 3. Maria da Penha Menescal: casamento de 31/7/1865 e batismo de 1845, livros de Sobral. É o passo mais fraco do lado de Nathália.
 4. Batismo de Raymundo Nonato da Silveira, c. 1857, Acaraú ou Santa Cruz.
 5. Casamento de Manoel Olímpio e Maria Zuila, Marco ou Santana do Acaraú. A via mais curta é pedir a certidão no cartório de Marco.
