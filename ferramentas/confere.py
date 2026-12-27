@@ -5,7 +5,9 @@ Uso: python3 ferramentas/confere.py [arquivo.html] [--elos]
 
 Reprova (saída 1): pai ou fonte inexistente, sexo trocado, laço, data impossível
 sem explicação em avisos.json, "provado" sem documento, dado de pessoa viva,
-travessão no texto. Com --elos, lista as ligações sem prova por ordem de peso.
+travessão no texto. Com --elos, mostra duas filas de ligações sem prova:
+a de Branca Dias (quantos caminhos passam pelo elo) e a da árvore inteira
+(quantos antepassados se perdem se o elo cair).
 Precisa do Node, só para ler os dados que estão dentro da página.
 """
 import json, os, subprocess, sys
@@ -126,6 +128,33 @@ def origens(P, S, k, G):
         else: solta.append(S[r][1])
     return sorted(ok), solta
 
+def perdidos(P, r, k, l):
+    """Antepassados de r que somem se o elo k -> l cair (e que não chegam por outro ramo)."""
+    v = set(); fila = [r]
+    while fila:
+        z = fila.pop()
+        if z in v or z not in P: continue
+        v.add(z)
+        fila += [P[z][q] for q in 'fm' if P[z].get(q) and (z, q) != (k, l)]
+    return len(acima(P, r)) - len(v)
+
+def fila_arvore(P, S, r):
+    """Ligações sem prova de uma pessoa, das que derrubam mais antepassados."""
+    L = [(perdidos(P, r, k, l), P[k]['n'], P[P[k][l]]['n'], nota(P, S, k, l))
+         for k in acima(P, r) for l in 'fm'
+         if P[k].get(l) in P and not P[k].get('viv') and nota(P, S, k, l) not in ('provado', 'certo')]
+    return sorted(L, key=lambda t: (-t[0], t[1]))
+
+def firmes(P, S, r):
+    """Quantos antepassados estão ligados só por elos provados ou certos."""
+    v = set(); fila = [r]
+    while fila:
+        z = fila.pop()
+        if z in v: continue
+        v.add(z)
+        fila += [P[z][q] for q in 'fm' if P[z].get(q) in P and nota(P, S, z, q) in ('provado', 'certo')]
+    return len(v) - 1
+
 def elos(P, S, G):
     """Ligações sem prova, das que sustentam mais caminhos e mais antepassados."""
     n = Counter(); tot = {}
@@ -160,5 +189,9 @@ if __name__ == '__main__':
         for c, a, k, l, x, g in L[:25]:
             o, solta = origens(P, S, k, G)
             print(f'{c} caminhos, {a} antepassados | {P[k]["n"]} <- {P[x]["n"]} | {g} | origens: {"; ".join(o) or "nenhuma verificada"}' + (f' | não verificadas: {len(solta)}' if solta else ''))
+        for r in RAIZES:
+            if r not in P: continue
+            print(f'\nFila da árvore, {RAIZES[r]}: {len(acima(P, r)) - 1} antepassados, {firmes(P, S, r)} ligados só por elos provados ou certos')
+            for n, a, b, g in fila_arvore(P, S, r)[:8]: print(f'perde {n} | {a} <- {b} | {g}')
     print('OK' if not er else f'{len(er)} erro(s)')
     sys.exit(1 if er else 0)

@@ -11,6 +11,10 @@ O que já foi procurado, onde e com que resultado, para ninguém repetir uma bus
 
 **Antes de anotar um zero:** repetir a mesma busca, no mesmo lugar e com os mesmos filtros, com um nome conhecido. Se o conhecido também não vier, o resultado é "zero sem controle".
 
+**Antes de descartar alguém pela data:** data de árvore sem documento não descarta ninguém. Entre dois papéis, até uns cinco anos de diferença também não. Abrir a imagem, ler a margem (às vezes está ali com quem a pessoa casou) e olhar pais, cônjuge e lugar. Descartado, anotar o motivo.
+
+**Antes de marcar "provado" com um documento só:** reler a imagem sem olhar a resposta esperada. Se possível, pedir a leitura a outra pessoa ou a um modelo de outra empresa.
+
 ## Buscas de 27/12/2026
 
 Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra na hora.
@@ -81,7 +85,22 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 
 ## Fila
 
-A ordem segue o peso: primeiro o elo que sustenta mais caminhos até Branca Dias, depois o que sustenta mais antepassados. Para refazer a conta: `python3 ferramentas/confere.py --elos`.
+São duas filas, porque a mesma ligação pesa diferente em cada uma. Para refazer a conta: `python3 ferramentas/confere.py --elos`.
+
+### Fila da árvore inteira
+
+Quantos antepassados se perdem se a ligação cair. Dos 200 de Cassiano, só 16 estão ligados apenas por elos provados ou certos; dos 106 de Nathália, 20.
+
+| Peso | Ligação | Nota | O que resolve |
+|---|---|---|---|
+| 58 (Cassiano) | Maria Zuila, filha de Maria Iza | sem papel | Certidão de casamento com Manoel Olímpio, ou o óbito dela (2019). Pedido ao cartório de Marco |
+| 50 (Nathália) | Maria da Penha Menescal, filha de Maria do Carmo | provável | Batismo de 1845 ou casamento de 31/7/1865, livros de Sobral |
+| 46 (Cassiano) | Maria Iza, filha de Rita de Cássia da Frota Araújo | sem papel | Batismo ou casamento de Maria Iza |
+| 38 (Nathália) | Maria do Carmo, filha de Rita Maria | provável | Inventário nº 452, NEDHIS |
+| 34 (Nathália) | Rita Maria, filha de Antônia | provável | Inventário nº 252, NEDHIS |
+| 32 (Nathália) | Antônia, filha de Inez | provável | Inventário nº 327, NEDHIS |
+
+### Fila de Branca Dias
 
 **Topo: os quatro elos comuns.** Os sete caminhos (seis de Cassiano, um de Nathália) passam por eles, e os livros parecem repetir só Borges da Fonseca.
 
