@@ -103,6 +103,25 @@ def confere(s, P, M, S, Q):
     if any(laco(k) for k in P): er.append('alguém é antepassado de si mesmo')
     return er, al
 
+def roteiro(s, P, S):
+    """Roteiros do mapa: pessoa, fonte, lugar e ligação citados precisam existir."""
+    if 'const VIA=[' not in s: return []
+    import re
+    PL = bloco(s, 'const PL={'); er = []
+    for v in bloco(s, 'const VIA=['):
+        for i, c in enumerate(v['c']):
+            o = f'roteiro {v["n"]}, parada {i + 1}'
+            t = c['x'] + c.get('h', '')
+            er += [f'{o}: pessoa {k} não existe' for k in re.findall(r'\{(\w+)\}', t) if k not in P]
+            er += [f'{o}: fonte {k} não existe' for k in re.findall(r'\[(\w+)\]', t) if k not in S]
+            er += [f'{o}: lugar {k} não existe' for k in (c['p'], c.get('de', c['p'])) if k not in PL]
+            er += [f'{o}: ligação de {f} não existe' for f, l in c.get('el', []) if P.get(f, {}).get(l) not in P]
+            if c.get('de') and not c.get('mar') and c['de'] not in [z['p'] for z in v['c'][:i]]: er.append(f'{o}: sai por terra de um lugar em que a viagem não passou')
+            if c.get('de') and c.get('dv') not in ('doc', 'livro', 'ded'): er.append(f'{o}: deslocamento sem tipo de prova')
+            vivos = [P[k]['n'] for k in c.get('a', []) if P.get(k, {}).get('viv')]
+            if vivos: er.append(f'{o}: pessoa viva no mapa')
+    return er
+
 def acima(P, k, v=None):
     v = set() if v is None else v
     if k in v or k not in P: return v
@@ -175,6 +194,7 @@ def elos(P, S, G):
 if __name__ == '__main__':
     s, P, M, S, Q = carrega(ARQ)
     er, al = confere(s, P, M, S, Q)
+    er += roteiro(s, P, S)
     av = json.load(open(os.path.join(AQUI, 'avisos.json'), encoding='utf8'))
     for k, t in al:
         if k not in av: er.append(f'data a explicar [{k}]: {t}')

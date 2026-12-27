@@ -1,6 +1,6 @@
 # De Branca Dias a Cassiano e Nathália
 
-Árvore genealógica interativa: gráfico em leque, linha do tempo, mapa de lugares, narrativa em capítulos, carta genealógica em A2 e lista de fontes.
+Árvore genealógica interativa: gráfico em leque, linha do tempo, mapa com viagem guiada, narrativa em capítulos, carta genealógica em A2 e lista de fontes.
 
 O site é estático: `index.html` e as duas imagens da carta. Não há etapa de build.
 
@@ -17,3 +17,10 @@ O site é estático: `index.html` e as duas imagens da carta. Não há etapa de 
 Diários: `buscas.md` (o que já foi procurado), `auditoria.md` (nota de cada ligação) e `lancamentos.md` (mudanças no FamilySearch).
 
 A checagem e a contagem de origens se inspiram em ideias de [genealogy-toolkit](https://github.com/Tracery-Genealogy/genealogy-toolkit), [autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) e [genealogy-research](https://github.com/sliday/genealogy-research). Nenhum código foi copiado.
+
+## O mapa
+
+- **Viagem guiada:** três roteiros. Cada parada tem data, lugar, texto com fonte, a nota da ligação entre pais e filhos (a mesma da árvore) e o tipo de prova do deslocamento: documento, livro ou dedução.
+- **Todos os lugares:** selos que se juntam e se abrem com a aproximação, régua do tempo e filtro por pessoa.
+- O traçado das rotas é ilustrativo. Pessoas vivas não têm lugar no mapa.
+- Litoral: [Natural Earth](https://www.naturalearthdata.com/), domínio público. Navio: Lorc, [game-icons.net](https://game-icons.net/), CC BY 3.0. A ideia da viagem por capítulos veio de uma instrução do projeto Before Us.
