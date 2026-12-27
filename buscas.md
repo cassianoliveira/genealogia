@@ -83,4 +83,16 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 6. "José Pedro", exato, dentro do filme do cartório de Acaraú. Controle: "Innocencia" ou "Hélia" no mesmo filme.
 7. Refazer os zeros de Acaraú sem o filtro de lugar.
 8. Busca por texto completo com os nomes da fila.
-9. Processos da Inquisição de réus de Viana, 1546 a 1557 (Maria Dias, Grácia Dias, António Dias), procurando menções a Violante, Pedro ou Branca Dias. Precisa das imagens do Digitarq.
+
+## Tarefas futuras
+
+### Processos da Inquisição de Viana (anotada em 27/12/2026, a pedido do Cassiano)
+
+- **Objetivo:** achar os pais de Pedro Dias e de Branca Dias, a velha, ou parentes de Violante Dias e António Afonso.
+- **Quem baixa:** Cassiano, no Digitarq (Inquisição de Lisboa), como fez com os processos 5736, 5775 e 5775-1.
+- **Ordem:**
+  1. Maria Dias, viúva, natural do Porto, moradora em Viana, presa em 11/6/1546, filha de Salomão de Almeida.
+  2. Grácia Dias, 30 anos, de Viana, presa em 6/5/1556, filha de Cristóvão Dias, o Quilates, e de Isabel Dias.
+  3. António Dias, mercador, 40 anos, natural de Ponte de Lima, preso em 11/6/1556, filho de Afonso Dias e Beatriz Fernandes.
+- **O que procurar:** menções a Violante, Pedro, Branca ou Isabel Dias, António Afonso, Diogo e Jorge Fernandes; nomes judaicos de pais e avós.
+- **Cuidado:** Dias e Isabel são nomes comuns. Só vale parentesco dito no documento.
