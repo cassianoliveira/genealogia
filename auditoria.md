@@ -52,10 +52,10 @@ Todos os caminhos passam por estes seis. A coluna "Origens" conta de onde a info
 | Brites de Vasconcelos | Maria de Góes | provável | Uma: Borges da Fonseca |
 | Maria de Góes | Baltazar Leitão de Holanda | provável | Uma: Borges da Fonseca. Valadares repete a linha; falta conferir o que ele cita |
 | Baltazar Leitão de Holanda | Maria de Paiva | provável | Uma: Borges da Fonseca |
-| Maria de Paiva | Inês Fernandes e Baltazar Leitão | certo (era provável) | Depoimento de 7/2/1594, lido em edição impressa, e Borges da Fonseca |
-| Inês Fernandes | Branca Dias | certo (era provável) | O mesmo depoimento de 1594 |
+| Maria de Paiva | Inês Fernandes e Baltazar Leitão | certo (era provável) | Três depoentes: ela mesma (2/4/1594, p. 253), Thomé Dias (7/2/1594, p. 222) e Gaspar Fernandes, que cita só a mãe (22/11/1593, p. 110). Borges da Fonseca concorda |
+| Inês Fernandes | Branca Dias e Diogo Fernandes | certo (era provável) | Três depoentes: Isabel Frasoa (p. 44 e 45), Maria Lopes (p. 149 e 150) e Thomé Dias, que cita só a mãe (p. 222) |
 
-"Certo" e não "provado" porque a leitura foi de um trecho da edição impressa, sem ver o manuscrito nem a página inteira.
+"Certo" e não "provado" porque a leitura foi da edição impressa. A imagem do manuscrito, na Torre do Tombo, faria subir a nota. Pelo mesmo livro, os pais de Agostinho de Holanda também passaram a "certo": ele os declara na p. 254.
 
 ## Como contar origens
 

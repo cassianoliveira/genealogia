@@ -71,10 +71,13 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 | Ancestry, categoria Jewish Records, Europe | Branca Dias, exato | não achei | índice | 200 coleções à vista, quase todas dos séculos 19 e 20, da Europa Central e do Leste; nenhuma de Portugal. Controle: Cohen, 6.737 |
 | Ancestry, catálogo | Título "Portugal"; palavra "inquisition" | não serve | lista | Sete coleções de Portugal, com batismos a partir de 1538 (Madeira) e 1570 (continente); nada da Inquisição |
 | inquisicao.info | Cristãos-novos de Viana da Foz do Lima, 1546 a 1557 | achou | ficha, só trechos | Sete réus com pais. Nenhum ligado a Branca Dias por documento |
-| Denunciações de Pernambuco, ed. impressa digitalizada | Maria de Paiva com Baltazar Leitão e Inês Fernandes | achou | texto, em trecho | Depoimento de 7/2/1594: Maria, filha de Baltazar Leitão e de Inês Fernandes, filha de Branca Dias, defunta. Um segundo depoimento também liga Maria a Inês. A página inteira não abriu: faltam o número da página e o nome do denunciante |
+| Denunciações e Confissões de Pernambuco, PDF completo (754 p.) | Maria de Paiva, Inês Fernandes, Baltazar Leitão, Branca Dias | achou | imagem e texto | P. 253: Maria declara os pais. P. 254: Agostinho declara os dele e a idade. P. 222: Thomé Dias liga Maria, Inês e Branca. P. 44, 45, 149 e 150: Inês, filha de Diogo Fernandes e Branca |
+| O mesmo PDF | Carrasco, Costa Coelho, Santos França | não achei | texto | Só um Pedro Carrasco, lavrador em Itamaracá, sem relação à vista. Controle: Paiva e Leitão aparecem. O texto digital tem falhas de leitura |
+| NEDHIS, lista de inventários de Sobral, PDF completo (10 p.) | Manoel Vaz Carrasco e Maria Madalena de Sá | não achei | lista | Controle: Francisco Lourenço Gomes (nº 66) e Joaquim dos Reis Gomes (nº 252) aparecem. O nº 79 falta na lista |
+| A mesma lista | Todas as pessoas da árvore nascidas até 1880 | achou | lista | Nº 66, 68, 150, 225, 246, 247, 252, 256, 257, 258, 286, 299, 314, 327, 351, 418 e 452. Pistas: 129, 234 e 463. Nenhum processo aberto |
 | Nobiliarquia Pernambucana, vols. 1 e 2, digitalizados | Documentos citados para Baltazar Leitão, Maria de Góes, Brites e Manoel Vaz Carrasco | achou | texto, em trecho | Confirma os quatro elos, sem documento à vista para a filiação. Cita a patente de Francisco Vaz Carrasco (23/8/1666) e diz que ele se ordenou padre depois de viúvo |
 | Cronologia Sobralense, vol. 1, digitalizada | Mãe de Manoel Vaz Carrasco | achou | texto, em trecho | Inês no verbete de 1673, Brites em outros trechos do mesmo livro |
-| Busca na web | Inventário ou testamento de Manoel Vaz Carrasco | zero sem controle | | Só genealogias. Falta olhar a lista do NEDHIS nome por nome |
+| Busca na web | Inventário ou testamento de Manoel Vaz Carrasco | zero sem controle | | Só genealogias. A lista do NEDHIS foi vista depois: não está lá |
 
 ## Fila
 
@@ -84,12 +87,23 @@ A ordem segue o peso: primeiro o elo que sustenta mais caminhos até Branca Dias
 
 | Elo | O que pode decidir | Onde |
 |---|---|---|
-| Manoel Vaz Carrasco, filho de Brites de Vasconcelos | Testamento dele (c. 1753) ou o segundo casamento (c. 1712 a 1715), que costumam citar os pais | Lista de inventários do NEDHIS (fonte 35), livros de Sobral, Diocese de Sobral |
+| Manoel Vaz Carrasco, filho de Brites de Vasconcelos | Testamento dele (c. 1753) ou o segundo casamento (c. 1712 a 1715), que costumam citar os pais | Livros do Acaraú e de Sobral, Diocese de Sobral. Já não: o nome dele não está na lista do NEDHIS |
 | Brites, filha de Maria de Góes | Habilitação para padre de um irmão de Manoel, que cita os avós; testamento de Brites | Arquidiocese de Olinda e Recife |
 | Maria de Góes, filha de Baltazar Leitão de Holanda | Pedido de mercê ou testamento de Gaspar da Costa Coelho, morto na Bahia | Projeto Resgate (Pernambuco e Bahia), Santa Casa da Bahia |
 | Baltazar Leitão de Holanda, filho de Maria de Paiva | Patente do filho Baltazar Leitão de Vasconcelos (3/3/1636) e a petição que a acompanha | Projeto Resgate, Torre do Tombo |
 
-Não se sabe se esses documentos sobreviveram. O próximo passo é o mais barato: procurar Vaz Carrasco na lista do NEDHIS.
+Não se sabe se esses documentos sobreviveram.
+
+**Próximo passo, o mais barato:** pedir ao NEDHIS, em Sobral, foto das primeiras folhas (título de herdeiros) de quatro inventários.
+
+| Nº | Ano | Inventariado | Inventariante | O que pode provar |
+|---|---|---|---|---|
+| 225 | 1792 | José de Araújo Costa (Cap.) | Beatriz de Vasconcelos | Diogo Lopes, filho de José e Brites: cinco dos seis caminhos de Cassiano |
+| 452 | 1819 | Francisco de Araújo Costa | Rita Maria de Vasconcelos | Maria do Carmo Araújo, filha dos dois |
+| 252 | 1795 | Joaquim dos Reis Gomes | Antônia Maria do Espírito Santo | Rita, filha dos dois |
+| 327 | 1802 | Inês Madeira de Vasconcelos | Antônio Álvares Linhares | Antônia, filha de Inez; resolve a dúvida da mãe aos 51 anos |
+
+Os três últimos cobrem três gerações seguidas de Nathália. Segunda leva: 286 (Pedro de Araújo Costa, 1797), 129 (Gabriel Cristóvão de Menezes, 1783) e 463 (Joana Francisca do Espírito Santo, 1820).
 
 **Depois, os elos próximos:**
 
