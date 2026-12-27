@@ -1,0 +1,31 @@
+# Diário de lançamentos no FamilySearch
+
+Uma linha por mudança salva na árvore coletiva, com o valor de antes, para poder desfazer. O histórico de cada ficha no FamilySearch ("Últimas alterações") também mostra e restaura.
+
+Só falecidos. Nada de gente viva aqui.
+
+| Nº | Dia | Ficha | Mudança | Valor de antes | Fonte |
+|---|---|---|---|---|---|
+| 1 | 27/12/2026 | GZFZ-JSF (Hélia Oliveira Araújo) | Fonte anexada: nascimento, Acaraú, 11/7/1911 (descrição WKNL-SBN) | Sem essa fonte; nascimento já estava 11/7/1911, Acaraú | Registro civil, 1:1:6V4V-T482 (índice) |
+| 2 | 27/12/2026 | G87Z-31F (João de Oliveira Araújo) | Mesma fonte anexada (WKNL-SBN) | Sem essa fonte | idem |
+| 3 | 27/12/2026 | GKGW-RCD (Innocencia Dourado de Oliveira) | Mesma fonte anexada (WKNL-SBN) | Sem essa fonte | idem |
+| 4 | 27/12/2026 | PNY1-CJ7 (Carlos Maria Monteiro de Andrade) | Nascimento: 15/11/1914, Fortaleza | Nascimento: 1915, sem lugar | Óbito, registro civil, 1:1:6YP8-878N (índice) |
+| 5 | 27/12/2026 | PNY1-CJ7 | Morte: 7/6/2016, Fortaleza | Morte sem data nem lugar ("Falecido") | idem |
+| 6 | 27/12/2026 | PNY1-CJ7 | Fonte anexada: óbito (WKNL-3VZ) | Sem essa fonte | idem |
+| 7 | 27/12/2026 | PV7Q-CY7 (Aida Oliveira Araujo) | Ficha criada: nascimento 26/2/1913, Acaraú | Não existia | Registro civil, 1:1:6V4N-BV7R (índice) |
+| 8 | 27/12/2026 | Relação SPQ9-KHR | Aida ligada como filha de João (G87Z-31F) e Innocencia (GKGW-RCD) | Não existia | idem |
+| 9 | 27/12/2026 | PV7Q-CY7, G87Z-31F, GKGW-RCD | Fonte anexada: nascimento de Aida (WKNL-3YX) | Sem essa fonte | idem |
+| 10 | 27/12/2026 | PV77-9CQ (José Pedro de Oliveira) | Ficha criada, sem datas, com nota "Leitura incompleta do nome" e a fonte WKNL-SBN | Não existia | Nascimento de Hélia, 1:1:6V4V-T482 (avô paterno lido "José Pedro de ? Oliveira") |
+| 11 | 27/12/2026 | Relação SPQ9-XC1 | José Pedro ligado como pai de João de Oliveira Araújo (G87Z-31F), sem mãe | João não tinha pais na árvore | idem |
+| 12 | 27/12/2026 | Relação SCJY-4SR, removida | Tirado o vínculo de pais de L138-89G (Manoel Olimpio Moreira, 1912 a 2008) | Pais: Antonio da Costa Monteiro (G47K-JGJ) e Maria Iza Neves Monteiro (G47K-HLT), que são os sogros dele | Ele e a esposa, Maria Zuila (GXMM-WLH), nasceram em 1912; o motivo foi enviado com acentos codificados (%20) |
+
+## Como desfazer
+
+- 1 a 3, 6 e 9: na ficha, aba Fontes, desanexar a fonte com o título indicado.
+- 4 e 5: na ficha, editar o fato e voltar ao valor de antes, ou restaurar em "Últimas alterações".
+- 7 a 11: remover a relação na ficha da pessoa e excluir a ficha criada.
+- 12: em "Últimas alterações" de L138-89G, restaurar a relação removida.
+
+## Pendente
+
+- Fichas duplicadas de Manoel Olímpio (GSG5-2YR, L138-89G, GV8X-SKL, GXH5-CZJ) e de Maria Celsa (LV9J-ZZK, PNYY-8NL). Não unidas.
