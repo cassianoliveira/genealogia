@@ -64,10 +64,14 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 | FamilySearch, registros | Rosalinda Araujo, cônjuge José Pedro Oliveira | achou | imagem | Nova Timboteua, Pará, 5/10/1926: Pedro, filho do casal, casado na vila Floriano Peixoto (AM) com Nazareth Dourado. E padrinhos em Acaraú, 29/10/1876 |
 | FamilySearch, registros | João, pai José Pedro, mãe Rosalina, Acaraú | não achei | índice | Só homônimos. O índice daqui é fraco, então não prova ausência |
 | Livro de Vicente Freitas, PDF completo (373 p.) | Histórias com gente da árvore | achou | texto | Memórias de Emílio Fonteles (p. 175 a 206), ouvidor Loureiro (p. 219), pedra de Diogo Lopes (p. 229), gêmeos Fonteles (p. 230) |
+| FamilySearch, árvore | Álvaro de Oliveira Araújo, ao criar a ficha | achou | ficha | A família já existia: M2C8-T12 e M2C8-YMS, com seis filhos. Lição: procurar pelos irmãos antes de criar o pai |
+| FamilySearch, recordação | Casamento de José Pedro e Rosalina, Acaraú, 28/8/1866 | achou | certidão da diocese | Nomeia os quatro pais |
+| FamilySearch, imagem | Batismo de José Pedro, Amontada, 18/7/1838 | achou | imagem, leitura parcial | Pai e padrinhos conferidos; o resto pelo resumo de quem anexou |
+| Livro de Vicente Freitas, p. 317 | Antônia Balbina | achou | texto | Filha do capitão Diogo Lopes e de Maria Rodrigues de Sousa, casada com João Nepomuceno |
 
 ## Fila
 
-0. Batismo de João de Oliveira Araújo, Acaraú, entre 1876 e 1890, folheando os livros: é o que falta para provar os pais. Depois, óbito de Innocencia em Floriano Peixoto ou Boca do Acre (AM), 1913 a 1924, e as caixas do cartório de 1910 a 1919 com a busca por texto.
+0. Batismo de João de Oliveira Araújo, Acaraú, por volta de 1881, folheando os livros: é o que falta para provar os pais. Depois, óbito de Innocencia em Floriano Peixoto ou Boca do Acre (AM), 1913 a 1924, e as caixas do cartório de 1910 a 1919 com a busca por texto.
 1. José Lopes da Silveira: casamento de 12/10/1884 e batismo de 1854, folheando os livros de Acaraú. É o passo mais fraco do caminho de Cassiano até Branca Dias.
 2. Casamento de Victal Raimundo e Teresa Maria de Jesus (Sobral, 16/2/1832, segundo a árvore), para saber se ela era Gomes Parente.
 3. Maria da Penha Menescal: casamento de 31/7/1865 e batismo de 1845, livros de Sobral. É o passo mais fraco do lado de Nathália.

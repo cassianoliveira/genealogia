@@ -22,6 +22,8 @@ Só falecidos. Nada de gente viva aqui.
 | 14 | 27/12/2026 | L643-JHV (José da Silveira Dutra), L643-JF4 (Francisca de Araújo Costa) | Fonte anexada: o mesmo casamento de 1844, como pais da noiva | Sem essa fonte | idem |
 | 15 | 27/12/2026 | L643-JHV, L643-JF4 | Fonte anexada: casamento de João Pedro da Silveira, 5/2/1856, como pais do noivo | Sem essa fonte | Imagem 3:1:33SQ-GBC2-VDB |
 | 16 | 27/12/2026 | L6LZ-2MQ (Bernardino de Araújo Costa) | Fonte anexada: o mesmo casamento de 1856, como pai da noiva | Sem essa fonte | idem |
+| 17 | 27/12/2026 | PV7N-RT1 (Rosalinda de Araújo) | Ficha criada: morte 16/9/1916, sem lugar. **Repetida:** ela já existia como M2C8-YMS | Não existia | Habilitação de Álvaro, 1921 |
+| 18 | 27/12/2026 | Relações de PV7N-RT1 | Ligada como esposa de PV77-9CQ e mãe de João (G87Z-31F) | João só tinha o pai PV77-9CQ | idem |
 
 Conferidos em 27/12/2026 e já anexados antes por outras pessoas: batismo de Sílvio (1894), casamento de Sílvio e Maria José (1919), batismo de Aurélia (1885), batismo de Caetano (1871) e, nas fichas de João Pedro, Constança e Maria do Livramento, o casamento de 1856.
 
@@ -29,9 +31,10 @@ Conferidos em 27/12/2026 e já anexados antes por outras pessoas: batismo de Sí
 
 - 1 a 3, 6, 9 e 13 a 16: na ficha, aba Fontes, desanexar a fonte com o título indicado.
 - 4 e 5: na ficha, editar o fato e voltar ao valor de antes, ou restaurar em "Últimas alterações".
-- 7 a 11: remover a relação na ficha da pessoa e excluir a ficha criada.
+- 7 a 11, 17 e 18: remover a relação na ficha da pessoa e excluir a ficha criada.
 - 12: em "Últimas alterações" de L138-89G, restaurar a relação removida.
 
 ## Pendente
 
+- Unir as fichas repetidas da família de José Pedro: PV77-9CQ com M2C8-T12, PV7N-RT1 com M2C8-YMS e, depois de conferir, João G87Z-31F com GGRY-9CL (1881). Aguarda aprovação.
 - Fichas duplicadas de Manoel Olímpio (GSG5-2YR, L138-89G, GV8X-SKL, GXH5-CZJ) e de Maria Celsa (LV9J-ZZK, PNYY-8NL). Não unidas.

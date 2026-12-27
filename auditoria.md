@@ -21,7 +21,10 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | Angélica Maria de Jesus | José da Silveira Dutra e Francisca de Araújo Costa | provado (era provável) | Casamento de 1844, lido na imagem | |
 | Vicente Lopes de Araújo Costa | Diogo Lopes | provado (era provável) | Batismo de 7/9/1822, lido na imagem. O termo de 1844 não nomeia o pai | |
 | Vicente Lopes de Araújo Costa | Maria Egipcíaca (Siciaca) da Fonseca | provado (era provável) | Casamento de 1844, que o chama filho natural dela | |
-| João de Oliveira Araújo | José Pedro de Oliveira e Rosalinda de Araújo Oliveira | provável (mãe nova) | Índice do nascimento de Hélia dá o avô; a habilitação de Álvaro (1921) e o registro de Pedro (1926) dão o casal | Batismo de João, 1876 a 1890, Acaraú |
+| João de Oliveira Araújo | José Pedro de Oliveira e Rosalina Protolina de Araújo | provável (mãe nova) | Índice do nascimento de Hélia; papéis de Álvaro (1921) e Pedro (1926); um João de 1881 na ficha do casal | Batismo de João, c. 1881, Acaraú |
+| José Pedro de Oliveira | Pedro Francisco de Oliveira e Quitéria | provado (novos na árvore) | Certidão do casamento de 1866 e batismo de 1838 | |
+| Rosalina Protolina de Araújo | João Nepomuceno e Antônia Balbina | provado (novos na árvore) | A mesma certidão de 1866 | |
+| Antônia Balbina de Araújo Costa | Diogo Lopes e Maria Rodrigues de Sousa | provável | Vicente Freitas, p. 317; o FamilySearch cita o inventário do pai | Inventário de Diogo Lopes, 1838, ou o batismo dela, 1815 |
 
 ## Ramo de Nathália
 
