@@ -83,6 +83,19 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 | Cronologia Sobralense, vol. 1, digitalizada | Mãe de Manoel Vaz Carrasco | achou | texto, em trecho | Inês no verbete de 1673, Brites em outros trechos do mesmo livro |
 | Busca na web | Inventário ou testamento de Manoel Vaz Carrasco | zero sem controle | | Só genealogias. A lista do NEDHIS foi vista depois: não está lá |
 
+### Fotos de lugares e épocas (27/12/2026)
+
+| Onde | O que se procurou | Resultado |
+|---|---|---|
+| IBGE, Enciclopédia dos Municípios Brasileiros, vol. 16 (1959) | Acaraú, Marco, Sobral, Tamboril, Fortaleza, Bela Cruz | Achou oito fotos usadas no site. Bela Cruz era vila de Acaraú e não tem foto. |
+| Wikimedia Commons | Viana, Olinda, Inquisição, sertão, reisado, Amazonas, 1943 | Achou doze. Ficaram sem baixar, por limite do site: "Corte de Carnaúba", "Vista da Matriz e do Santo Cruzeiro na Capital" (a antiga Sé de Fortaleza) e "Estação de carros no sertão", de José dos Reis Carvalho, 1859. |
+| FamilySearch | Retratos dos falecidos ainda sem foto | Não foi feito: depende do navegador com login. |
+
+### Pedra de Diogo Lopes e casa de força de Bela Cruz (27/12/2026)
+
+- Pedra: o relato da família e o livro de Vicente Freitas cercam a doação ao museu entre 4/6/1995 e 2009. Falta o ano.
+- Casa de força: existiu, na rua Professor Nicácio, inaugurada em 11/12/1960 (Vicente Freitas, p. 269). O livro não fala de acidente nela, e a busca na web também não achou nada.
+
 ## Fila
 
 São duas filas, porque a mesma ligação pesa diferente em cada uma. Para refazer a conta: `python3 ferramentas/confere.py --elos`.

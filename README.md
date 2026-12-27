@@ -2,7 +2,7 @@
 
 Árvore genealógica interativa: gráfico em leque, linha do tempo, mapa com viagem guiada, narrativa em capítulos, carta genealógica em A2 e lista de fontes.
 
-O site é estático: `index.html` e as duas imagens da carta. Não há etapa de build.
+O site é estático: `index.html`, as imagens da carta, os retratos `foto-*.jpg` e a pasta `fotos/`. Não há etapa de build.
 
 ## Publicar no GitHub Pages
 
@@ -24,3 +24,10 @@ A checagem e a contagem de origens se inspiram em ideias de [genealogy-toolkit](
 - **Todos os lugares:** selos que se juntam e se abrem com a aproximação, régua do tempo e filtro por pessoa.
 - O traçado das rotas é ilustrativo. Pessoas vivas não têm lugar no mapa.
 - Litoral: [Natural Earth](https://www.naturalearthdata.com/), domínio público. Navio: Lorc, [game-icons.net](https://game-icons.net/), CC BY 3.0. A ideia da viagem por capítulos veio de uma instrução do projeto Before Us.
+
+## As fotos
+
+- Retratos: só de quem já morreu.
+- Lugares e épocas (`fotos/`): cada legenda traz autor, data, licença e link. Quando a imagem é de outra época ou de outra pessoa, a legenda diz.
+- IBGE, *Enciclopédia dos Municípios Brasileiros*, vol. 16 (1959): domínio público. Recortadas, com a trama da impressão suavizada.
+- Wikimedia Commons: imagens reduzidas. As licenças CC BY e CC BY-SA valem para cada foto, não para o resto do site.
