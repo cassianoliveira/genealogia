@@ -1,6 +1,6 @@
 # Auditoria das ligações próximas
 
-Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da pessoa. "Provado" exige um registro lido que cite os pais; índice, livro e transcrição ficam em "provável"; árvore colaborativa, blog e memória ficam em "sem papel". As gerações vivas não entram aqui.
+Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da pessoa. "Provado" exige um registro lido que cite os pais; índice, livro e transcrição ficam em "provável"; árvore colaborativa, blog e memória ficam em "sem papel". As gerações vivas não entram nas tabelas; as ligações entre elas estão provadas por certidões que a família guarda.
 
 ## Ramo de Cassiano
 
@@ -21,8 +21,10 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | Filho | Pais | Nota | Em que se apoia | O que resolve |
 |---|---|---|---|---|
 | Benedita Figueiredo Rodrigues | Pedro e Antônia | certo | Declaração de óbito dela | Nascimento ou casamento |
-| **Francisca Frota Leitão** | Caetano e Aurélia | provável (estava "provado") | Genealogia Sobralense | Reler a filiação na certidão de casamento de 1959 |
-| Manuel Leiria de Andrade Júnior | Manuel e Maria Celsa | provável (estava "provado") | Genealogia Sobralense | A mesma certidão |
+| Francisca Frota Leitão | Caetano e Aurélia | provado | Certidão de casamento de 1959, relida em 27/12/2026 | |
+| **Aurélia Frota Leitão** | Galdino e Maria da Penha | provável | Genealogia Sobralense, p. 434 e 435 | Batismo de 1885 ou casamento dela |
+| Caetano Pinheiro Leitão | Miguel Caetano e Victalina | sem papel | FamilySearch; a Genealogia Sobralense nomeia só o pai | Batismo de 1871 ou casamento dele |
+| Manuel Leiria de Andrade Júnior | Manuel e Maria Celsa | provado | A mesma certidão de 1959 | |
 | Manuel Leiria de Andrade | Joaquim José e Maria Joaquina | provável (estava "provado") | Biografias e Genealogia Sobralense | Batismo de 1889 |
 | **Murilo Bezerra Rodrigues** | João e Maria | sem papel (estava "provado") | Blog da Família Bezerra | Nascimento ou casamento dele |
 | Antônia Bezerra de Figueiredo | Raimundo Nonato e Vicência | sem papel (estava "provado") | Blog da Família Bezerra | Batismo ou casamento dela |
