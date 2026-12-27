@@ -21,7 +21,7 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | Angélica Maria de Jesus | José da Silveira Dutra e Francisca de Araújo Costa | provado (era provável) | Casamento de 1844, lido na imagem | |
 | Vicente Lopes de Araújo Costa | Diogo Lopes | provado (era provável) | Batismo de 7/9/1822, lido na imagem. O termo de 1844 não nomeia o pai | |
 | Vicente Lopes de Araújo Costa | Maria Egipcíaca (Siciaca) da Fonseca | provado (era provável) | Casamento de 1844, que o chama filho natural dela | |
-| João de Oliveira Araújo | José Pedro (mãe desconhecida) | provável | Índice do nascimento de Hélia, com o nome incompleto | Imagem do registro |
+| João de Oliveira Araújo | José Pedro de Oliveira e Rosalinda de Araújo Oliveira | provável (mãe nova) | Índice do nascimento de Hélia dá o avô; a habilitação de Álvaro (1921) e o registro de Pedro (1926) dão o casal | Batismo de João, 1876 a 1890, Acaraú |
 
 ## Ramo de Nathália
 

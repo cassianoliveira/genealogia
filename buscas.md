@@ -59,10 +59,15 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 | FamilySearch, imagem | Habilitação civil de Caetano e Aurélia, 1906 | achou | imagem | Nomeia os pais dos dois. Lidas 9 das 14 imagens |
 | FamilySearch, Explorar imagens | Criador "Arquivo Publico do Estado do Ceará", local Ceará | achou | lista | 805 grupos. Com a palavra Acaraú, 18 grupos de casamentos, 1910 a 1945 |
 | FamilySearch, Explorar imagens | O mesmo criador com a palavra Tamboril | não achei | lista | **Zero falso:** a caixa de Tamboril existe e abre pelo link direto |
+| FamilySearch, texto completo, caixas de Acaraú 1920 a 1931 | "Oliveira Araujo" | achou | imagem | Habilitação de Álvaro (24/9/1921), filho de José Pedro de Oliveira e Rosalinda de Araújo Oliveira. João assina como testemunha em outros papéis |
+| FamilySearch, texto completo, caixas de Acaraú 1910 a 1919 | "José Pedro de Oliveira", Rosalinda | erro do site | | Não é zero. Refazer. Controle: "casamento" em cinco caixas trouxe 1.441 |
+| FamilySearch, registros | Rosalinda Araujo, cônjuge José Pedro Oliveira | achou | imagem | Nova Timboteua, Pará, 5/10/1926: Pedro, filho do casal, casado na vila Floriano Peixoto (AM) com Nazareth Dourado. E padrinhos em Acaraú, 29/10/1876 |
+| FamilySearch, registros | João, pai José Pedro, mãe Rosalina, Acaraú | não achei | índice | Só homônimos. O índice daqui é fraco, então não prova ausência |
+| Livro de Vicente Freitas, PDF completo (373 p.) | Histórias com gente da árvore | achou | texto | Memórias de Emílio Fonteles (p. 175 a 206), ouvidor Loureiro (p. 219), pedra de Diogo Lopes (p. 229), gêmeos Fonteles (p. 230) |
 
 ## Fila
 
-0. Cartório de Acaraú, 18 caixas de casamentos (1910 a 1945), que abrem de casa: João de Oliveira Araújo com Honorina e com Innocencia. Fora de ordem e sem índice.
+0. Batismo de João de Oliveira Araújo, Acaraú, entre 1876 e 1890, folheando os livros: é o que falta para provar os pais. Depois, óbito de Innocencia em Floriano Peixoto ou Boca do Acre (AM), 1913 a 1924, e as caixas do cartório de 1910 a 1919 com a busca por texto.
 1. José Lopes da Silveira: casamento de 12/10/1884 e batismo de 1854, folheando os livros de Acaraú. É o passo mais fraco do caminho de Cassiano até Branca Dias.
 2. Casamento de Victal Raimundo e Teresa Maria de Jesus (Sobral, 16/2/1832, segundo a árvore), para saber se ela era Gomes Parente.
 3. Maria da Penha Menescal: casamento de 31/7/1865 e batismo de 1845, livros de Sobral. É o passo mais fraco do lado de Nathália.
