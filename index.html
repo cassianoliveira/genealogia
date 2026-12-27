@@ -1007,12 +1007,12 @@ const setVB=()=>svg.setAttribute("viewBox",[vb.x,vb.y,vb.w,vb.h].map(v=>v.toFixe
 function fit(){const r=fw.getBoundingClientRect(),g=svg.querySelector("g");if(!g||!r.width)return;const bb=g.getBBox(),pad=60,top=innerWidth<840?150:110,alt=r.height-top-(innerWidth<840?62:0);const bw=bb.width+pad*2,bh=bb.height+pad*2;const s=Math.max(bw/r.width,bh/alt);vb.w=r.width*s;vb.h=r.height*s;vb.x=bb.x-pad-(vb.w-bw)/2;vb.y=bb.y-pad-top*s-(alt*s-bh)/2;setVB()}
 function zoom(f,cx,cy){const r=fw.getBoundingClientRect();if(cx==null){cx=r.width/2;cy=r.height/2}
   const px=vb.x+cx/r.width*vb.w,py=vb.y+cy/r.height*vb.h;vb.w*=f;vb.h*=f;vb.x=px-cx/r.width*vb.w;vb.y=py-cy/r.height*vb.h;setVB()}
-document.getElementById("zi").onclick=()=>zoom(.7);document.getElementById("zo").onclick=()=>zoom(1/.7);document.getElementById("zf").onclick=fit;
-fw.addEventListener("wheel",e=>{if(fw.classList.contains("mc"))return;e.preventDefault();const r=fw.getBoundingClientRect();zoom(e.deltaY>0?1.15:1/1.15,e.clientX-r.left,e.clientY-r.top)},{passive:false});
+document.getElementById("zi").onclick=()=>zoom(.8);document.getElementById("zo").onclick=()=>zoom(1/.8);document.getElementById("zf").onclick=fit;
+fw.addEventListener("wheel",e=>{if(fw.classList.contains("mc"))return;e.preventDefault();const r=fw.getBoundingClientRect();const dy=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?400:1);const f=Math.min(1.1,Math.max(1/1.1,Math.exp(dy*.001)));zoom(f,e.clientX-r.left,e.clientY-r.top)},{passive:false});
 const pts=new Map();let moved=0,pinch=0;
 fw.addEventListener("pointerdown",e=>{if(fw.classList.contains("mc")||e.target.closest("button"))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=0;fw.classList.add("drag")});
 fw.addEventListener("pointermove",e=>{if(!pts.has(e.pointerId))return;const o=pts.get(e.pointerId),r=fw.getBoundingClientRect();
-  if(pts.size===2){const [a,b]=[...pts.values()];const d0=Math.hypot(a.x-b.x,a.y-b.y);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});const [c,d]=[...pts.values()];const d1=Math.hypot(c.x-d.x,c.y-d.y);if(d0&&d1){zoom(d0/d1,(c.x+d.x)/2-r.left,(c.y+d.y)/2-r.top);moved=9}return}
+  if(pts.size===2){const [a,b]=[...pts.values()];const d0=Math.hypot(a.x-b.x,a.y-b.y);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});const [c,d]=[...pts.values()];const d1=Math.hypot(c.x-d.x,c.y-d.y);if(d0&&d1){zoom(Math.pow(d0/d1,.6),(c.x+d.x)/2-r.left,(c.y+d.y)/2-r.top);moved=9}return}
   const dx=e.clientX-o.x,dy=e.clientY-o.y;moved+=Math.abs(dx)+Math.abs(dy);vb.x-=dx/r.width*vb.w;vb.y-=dy/r.height*vb.h;setVB();pts.set(e.pointerId,{x:e.clientX,y:e.clientY})});
 const up=e=>{pts.delete(e.pointerId);if(!pts.size)fw.classList.remove("drag")};
 fw.addEventListener("pointerup",up);fw.addEventListener("pointercancel",up);
