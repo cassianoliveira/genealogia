@@ -1,0 +1,13 @@
+{
+  "_leia": "Alertas de data já examinados. A chave é a que o confere.py imprime. Sem explicação aqui, o alerta reprova a publicação.",
+  "mae:mjq:tia": "Ano da mãe vem do FamilySearch e está errado. Nota na ficha.",
+  "pai:mjq:mjv": "Ano do pai vem do FamilySearch e está errado. Nota na ficha.",
+  "mae:mja:amt": "Conflito entre o batismo da mãe (1762) e o nascimento da filha (1775). Nota na ficha.",
+  "mae:jfe:ama": "A mãe teria 13 anos. Datas do FamilySearch, sem documento. Nota na ficha.",
+  "mae:am:iz": "A mãe teria 51 anos. O nascimento dela é calculado pela idade no óbito. Nota na ficha.",
+  "idade:zu": "107 anos, pela árvore do FamilySearch. Falta o óbito. Nota na ficha.",
+  "idade:dgp": "102 anos, improvável. Nota na ficha.",
+  "idade:jfe": "102 anos, improvável. Nota na ficha.",
+  "idade:cmv": "115 anos, impossível. Nota na ficha.",
+  "idade:cmmo": "O índice do óbito diz 99 anos, a conta dá 101. Nota na ficha."
+}

@@ -71,18 +71,40 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 | Ancestry, categoria Jewish Records, Europe | Branca Dias, exato | não achei | índice | 200 coleções à vista, quase todas dos séculos 19 e 20, da Europa Central e do Leste; nenhuma de Portugal. Controle: Cohen, 6.737 |
 | Ancestry, catálogo | Título "Portugal"; palavra "inquisition" | não serve | lista | Sete coleções de Portugal, com batismos a partir de 1538 (Madeira) e 1570 (continente); nada da Inquisição |
 | inquisicao.info | Cristãos-novos de Viana da Foz do Lima, 1546 a 1557 | achou | ficha, só trechos | Sete réus com pais. Nenhum ligado a Branca Dias por documento |
+| Denunciações de Pernambuco, ed. impressa digitalizada | Maria de Paiva com Baltazar Leitão e Inês Fernandes | achou | texto, em trecho | Depoimento de 7/2/1594: Maria, filha de Baltazar Leitão e de Inês Fernandes, filha de Branca Dias, defunta. Um segundo depoimento também liga Maria a Inês. A página inteira não abriu: faltam o número da página e o nome do denunciante |
+| Nobiliarquia Pernambucana, vols. 1 e 2, digitalizados | Documentos citados para Baltazar Leitão, Maria de Góes, Brites e Manoel Vaz Carrasco | achou | texto, em trecho | Confirma os quatro elos, sem documento à vista para a filiação. Cita a patente de Francisco Vaz Carrasco (23/8/1666) e diz que ele se ordenou padre depois de viúvo |
+| Cronologia Sobralense, vol. 1, digitalizada | Mãe de Manoel Vaz Carrasco | achou | texto, em trecho | Inês no verbete de 1673, Brites em outros trechos do mesmo livro |
+| Busca na web | Inventário ou testamento de Manoel Vaz Carrasco | zero sem controle | | Só genealogias. Falta olhar a lista do NEDHIS nome por nome |
 
 ## Fila
 
+A ordem segue o peso: primeiro o elo que sustenta mais caminhos até Branca Dias, depois o que sustenta mais antepassados. Para refazer a conta: `python3 ferramentas/confere.py --elos`.
+
+**Topo: os quatro elos comuns.** Os sete caminhos (seis de Cassiano, um de Nathália) passam por eles, e os livros parecem repetir só Borges da Fonseca.
+
+| Elo | O que pode decidir | Onde |
+|---|---|---|
+| Manoel Vaz Carrasco, filho de Brites de Vasconcelos | Testamento dele (c. 1753) ou o segundo casamento (c. 1712 a 1715), que costumam citar os pais | Lista de inventários do NEDHIS (fonte 35), livros de Sobral, Diocese de Sobral |
+| Brites, filha de Maria de Góes | Habilitação para padre de um irmão de Manoel, que cita os avós; testamento de Brites | Arquidiocese de Olinda e Recife |
+| Maria de Góes, filha de Baltazar Leitão de Holanda | Pedido de mercê ou testamento de Gaspar da Costa Coelho, morto na Bahia | Projeto Resgate (Pernambuco e Bahia), Santa Casa da Bahia |
+| Baltazar Leitão de Holanda, filho de Maria de Paiva | Patente do filho Baltazar Leitão de Vasconcelos (3/3/1636) e a petição que a acompanha | Projeto Resgate, Torre do Tombo |
+
+Não se sabe se esses documentos sobreviveram. O próximo passo é o mais barato: procurar Vaz Carrasco na lista do NEDHIS.
+
+**Depois, os elos próximos:**
+
+
 0. Batismo de João de Oliveira Araújo, Acaraú, por volta de 1881, folheando os livros: é o que falta para provar os pais. Depois, óbito de Innocencia em Floriano Peixoto ou Boca do Acre (AM), 1913 a 1924, e as caixas do cartório de 1910 a 1919 com a busca por texto.
-1. José Lopes da Silveira: casamento de 12/10/1884 e batismo de 1854, folheando os livros de Acaraú. É o passo mais fraco do caminho de Cassiano até Branca Dias.
+1. José Lopes da Silveira: casamento de 12/10/1884 e batismo de 1854, folheando os livros de Acaraú. É o elo próximo sem prova no caminho mais curto de Cassiano.
 2. Casamento de Victal Raimundo e Teresa Maria de Jesus (Sobral, 16/2/1832, segundo a árvore), para saber se ela era Gomes Parente.
-3. Maria da Penha Menescal: casamento de 31/7/1865 e batismo de 1845, livros de Sobral. É o passo mais fraco do lado de Nathália.
+3. Maria da Penha Menescal: casamento de 31/7/1865 e batismo de 1845, livros de Sobral. É o primeiro elo sem prova do lado de Nathália.
 4. Batismo de Raymundo Nonato da Silveira, c. 1857, Acaraú ou Santa Cruz.
 5. Casamento de Manoel Olímpio e Maria Zuila, Marco ou Santana do Acaraú. A via mais curta é pedir a certidão no cartório de Marco.
 6. "José Pedro", exato, dentro do filme do cartório de Acaraú. Controle: "Innocencia" ou "Hélia" no mesmo filme.
 7. Refazer os zeros de Acaraú sem o filtro de lugar.
 8. Busca por texto completo com os nomes da fila.
+
+9. Descer o ramo Araújo Costa Júnior: dois elos só da árvore do FamilySearch, por onde passam dois caminhos de Cassiano.
 
 ## Tarefas futuras
 

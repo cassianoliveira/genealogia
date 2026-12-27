@@ -1,0 +1,13 @@
+{
+  "_leia": "Fontes que repetem a mesma origem contam uma vez. Só entra num grupo o que a própria fonte ou a descrição dela declara. O que ficar fora daqui e não for documento aparece como 'origem não verificada' e não soma.",
+  "Processo de Branca Dias (1543)": ["p5736", "s17"],
+  "Visitação de Pernambuco (1593 a 1595)": ["den", "s19", "ons", "bh", "s105", "s106"],
+  "Borges da Fonseca": ["np", "s21"],
+  "Padre Sadoc de Araújo": ["cs", "s68", "s23", "s24"],
+  "Assis Arruda, Genealogia Sobralense": ["gs", "cgs", "s34", "s37"],
+  "Nicodemos Araújo": ["nic", "nic2", "evc", "s87"],
+  "Barão de Studart": ["s46", "s51", "s52", "s53"],
+  "Vicente Freitas": ["s27", "s126"],
+  "Blog da Família Bezerra": ["s71", "s127"],
+  "Árvore do FamilySearch": ["s26", "s33", "s36", "s39", "s42", "s56", "s83", "s84", "s88", "s89", "s91", "s94", "s112", "s142"]
+}

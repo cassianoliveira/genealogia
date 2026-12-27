@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Confere os dados da árvore antes de publicar.
+
+Uso: python3 ferramentas/confere.py [arquivo.html] [--elos]
+
+Reprova (saída 1): pai ou fonte inexistente, sexo trocado, laço, data impossível
+sem explicação em avisos.json, "provado" sem documento, dado de pessoa viva,
+travessão no texto. Com --elos, lista as ligações sem prova por ordem de peso.
+Precisa do Node, só para ler os dados que estão dentro da página.
+"""
+import json, os, subprocess, sys
+from collections import Counter
+AQUI = os.path.dirname(os.path.abspath(__file__))
+args = [a for a in sys.argv[1:] if not a.startswith('--')]
+ARQ = args[0] if args else os.path.join(AQUI, '..', 'index.html')
+RAIZES = {'ca': 'Cassiano', 'nt': 'Nathália'}
+TRONCO = 'bd'
+NOTAS = ('provado', 'certo', 'provável', 'família', 'pista')
+
+def bloco(s, cab):
+    i = s.index(cab) + len(cab) - 1
+    op = s[i]; cl = {'{': '}', '[': ']'}[op]; d = 0; q = None; j = i
+    while True:
+        c = s[j]
+        if q:
+            if c == '\\': j += 1
+            elif c == q: q = None
+        elif c in '"\'`': q = c
+        elif c == op: d += 1
+        elif c == cl:
+            d -= 1
+            if d == 0: break
+        j += 1
+    js = 'process.stdout.write(JSON.stringify(eval("("+require("fs").readFileSync(0,"utf8")+")")))'
+    return json.loads(subprocess.run(['node', '-e', js], input=s[i:j + 1], capture_output=True, text=True, check=True).stdout)
+
+def carrega(arq):
+    s = open(arq, encoding='utf8').read()
+    return s, bloco(s, 'const P={'), bloco(s, 'const M=['), {x[0]: x for x in bloco(s, 'const SRC=[')}, bloco(s, 'const Q=[')
+
+def tipo(S, k): return S[k][4] if len(S[k]) > 4 and S[k][4] else 'historiografia'
+
+def nota(P, S, c, l):
+    """Mesma regra da página (função passo)."""
+    p = P[c]; g = (p.get('lp') or {}).get(l)
+    if g: return g
+    e = p.get('ev')
+    if not e:
+        o = {'primaria': 3, 'indice': 2, 'historiografia': 2, 'colaborativa': 1}; m = 0
+        for k in p.get('r', []):
+            if k == 'fam' or k not in S: continue
+            v = o.get(tipo(S, k), 0)
+            if v > m: m, e = v, tipo(S, k)
+    if e in ('primaria', 'indice', 'historiografia', 'revisar'): return 'provável'
+    if e == 'colaborativa': return 'família'
+    return 'certo' if p.get('viv') or (p.get('by') or 0) > 1900 else 'família'
+
+def confere(s, P, M, S, Q):
+    """Devolve (erros, alertas de data)."""
+    er, al = [], []
+    y = lambda k, c: P[k].get(c) if k in P else None
+    if '\u2014' in s: er.append('travessão no arquivo')
+    for k, p in P.items():
+        b, dy = p.get('by'), p.get('dy')
+        if b and dy and dy < b: er.append(f'{p["n"]} morre antes de nascer')
+        if b and dy and dy - b > 100: al.append((f'idade:{k}', f'{p["n"]} viveu {dy - b} anos'))
+        for r in p.get('r', []):
+            if r not in S: er.append(f'{p["n"]}: fonte {r} não existe')
+        if p.get('viv') and set(p) - {'n', 'sh', 's', 'f', 'm', 'id', 'lp', 'viv', 'vb'}:
+            er.append(f'{p["n"]}: pessoa viva com dado a mais')
+        for l, sx, nome, lo, hi in (('m', 'f', 'mae', 14, 48), ('f', 'm', 'pai', 14, 75)):
+            x = p.get(l)
+            if not x: continue
+            if x not in P: er.append(f'{p["n"]}: {nome} {x} não existe'); continue
+            if P[x].get('s') != sx: er.append(f'{P[x]["n"]}: sexo não combina com {nome} de {p["n"]}')
+            g = nota(P, S, k, l)
+            if g not in NOTAS: er.append(f'{p["n"]}: nota {g} desconhecida')
+            if g == 'provado' and not p.get('viv') and not any(r in S and tipo(S, r) == 'primaria' for r in p.get('r', [])):
+                er.append(f'{p["n"]}: {nome} "provado" sem documento na ficha')
+            bx, dx = y(x, 'by'), y(x, 'dy')
+            if b and bx and not lo <= b - bx <= hi: al.append((f'{nome}:{k}:{x}', f'{P[x]["n"]} teria {b - bx} anos no nascimento de {p["n"]}'))
+            if b and dx and b > dx + (l == 'f'): er.append(f'{p["n"]} nasce depois da morte de {P[x]["n"]}')
+    for m in M:
+        for z in m[:2]:
+            if z not in P: er.append(f'casamento com {z}, que não existe'); continue
+            if m[2] and y(z, 'by') and not 13 <= m[2] - y(z, 'by') <= 75: al.append((f'casa:{z}:{m[2]}', f'{P[z]["n"]} casa com {m[2] - y(z, "by")} anos'))
+            if m[2] and y(z, 'dy') and y(z, 'dy') < m[2]: er.append(f'{P[z]["n"]} casa depois de morrer')
+        for r in (m[5] if len(m) > 5 and m[5] else []):
+            if r not in S: er.append(f'casamento {m[0]} e {m[1]}: fonte {r} não existe')
+    for q in Q:
+        for z in q['p']:
+            if z not in P: er.append(f'pergunta "{q["t"]}": {z} não existe')
+    cor = {}
+    def laco(k):
+        if cor.get(k) == 1: return True
+        if cor.get(k) == 2: return False
+        cor[k] = 1
+        r = any(laco(P[k][l]) for l in 'fm' if P[k].get(l) in P)
+        cor[k] = 2
+        return r
+    if any(laco(k) for k in P): er.append('alguém é antepassado de si mesmo')
+    return er, al
+
+def acima(P, k, v=None):
+    v = set() if v is None else v
+    if k in v or k not in P: return v
+    v.add(k)
+    for l in 'fm':
+        if P[k].get(l): acima(P, P[k][l], v)
+    return v
+
+def caminhos(P, k, t, c=()):
+    if k == t: yield c; return
+    for l in 'fm':
+        x = P.get(k, {}).get(l)
+        if x: yield from caminhos(P, x, t, c + ((k, l),))
+
+def origens(P, S, k, G):
+    """Origens distintas da ficha. É um teto: a fonte pode falar da pessoa e não dos pais."""
+    dono = {r: g for g, rs in G.items() if not g.startswith('_') for r in rs}
+    ok, solta = set(), []
+    for r in P[k].get('r', []):
+        if r == 'fam' or r not in S: continue
+        if r in dono: ok.add(dono[r])
+        elif tipo(S, r) in ('primaria', 'indice'): ok.add(S[r][1])
+        else: solta.append(S[r][1])
+    return sorted(ok), solta
+
+def elos(P, S, G):
+    """Ligações sem prova, das que sustentam mais caminhos e mais antepassados."""
+    n = Counter(); tot = {}
+    for r in RAIZES:
+        cs = list(caminhos(P, r, TRONCO)) if r in P else []
+        tot[r] = len(cs)
+        for c in cs: n.update(set(c))
+    dir_ = set().union(*(acima(P, r) for r in RAIZES if r in P))
+    L = []
+    for k in dir_:
+        for l in 'fm':
+            x = P[k].get(l)
+            if x and not P[k].get('viv'):
+                g = nota(P, S, k, l)
+                if g not in ('provado', 'certo'): L.append((n[(k, l)], len(acima(P, x)), k, l, x, g))
+    return tot, sorted(L, key=lambda t: (-t[0], -t[1], t[2]))
+
+if __name__ == '__main__':
+    s, P, M, S, Q = carrega(ARQ)
+    er, al = confere(s, P, M, S, Q)
+    av = json.load(open(os.path.join(AQUI, 'avisos.json'), encoding='utf8'))
+    for k, t in al:
+        if k not in av: er.append(f'data a explicar [{k}]: {t}')
+    velhos = [k for k in av if not k.startswith('_') and k not in dict(al)]
+    print(f'{len(P)} pessoas, {len(S)} fontes, {len(al)} alertas de data ({sum(k in av for k, _ in al)} explicados)')
+    for k in velhos: print('aviso que já pode sair de avisos.json:', k)
+    for e in er: print('ERRO', e)
+    if '--elos' in sys.argv:
+        G = json.load(open(os.path.join(AQUI, 'origens.json'), encoding='utf8'))
+        tot, L = elos(P, S, G)
+        print('\nCaminhos até Branca Dias:', ', '.join(f'{RAIZES[r]} {n}' for r, n in tot.items()))
+        for c, a, k, l, x, g in L[:25]:
+            o, solta = origens(P, S, k, G)
+            print(f'{c} caminhos, {a} antepassados | {P[k]["n"]} <- {P[x]["n"]} | {g} | origens: {"; ".join(o) or "nenhuma verificada"}' + (f' | não verificadas: {len(solta)}' if solta else ''))
+    print('OK' if not er else f'{len(er)} erro(s)')
+    sys.exit(1 if er else 0)

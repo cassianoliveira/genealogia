@@ -1,6 +1,6 @@
 # Auditoria das ligações próximas
 
-Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da pessoa. "Provado" exige um registro lido que cite os pais; índice, livro e transcrição ficam em "provável"; árvore colaborativa, blog e memória ficam em "sem papel". As gerações vivas não entram nas tabelas; as ligações entre elas estão provadas por certidões que a família guarda.
+Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da pessoa. "Provado" exige um registro lido que cite os pais; índice, livro e transcrição ficam em "provável"; documento da época lido em edição impressa fica em "certo"; árvore colaborativa, blog e memória ficam em "sem papel". As gerações vivas não entram nas tabelas; as ligações entre elas estão provadas por certidões que a família guarda.
 
 ## Ramo de Cassiano
 
@@ -41,6 +41,28 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | Manuel Leiria de Andrade | Joaquim José e Maria Joaquina | provável (estava "provado") | Biografias e Genealogia Sobralense | Batismo de 1889 |
 | **Murilo Bezerra Rodrigues** | João e Maria | sem papel (estava "provado") | Blog da Família Bezerra | Nascimento ou casamento dele |
 | Antônia Bezerra de Figueiredo | Raimundo Nonato e Vicência | sem papel (estava "provado") | Blog da Família Bezerra | Batismo ou casamento dela |
+
+## Elos comuns até Branca Dias
+
+Todos os caminhos passam por estes seis. A coluna "Origens" conta de onde a informação saiu, não quantos livros a repetem.
+
+| Filho | Pai ou mãe | Nota | Origens |
+|---|---|---|---|
+| Manoel Vaz Carrasco | Brites de Vasconcelos | provável | Uma verificada: Borges da Fonseca. Sadoc de Araújo e Vicente Freitas também contam, mas falta saber se viram documento ou copiaram. **Conflito:** Sadoc escreve Inês no verbete de 1673 e Brites em outros trechos |
+| Brites de Vasconcelos | Maria de Góes | provável | Uma: Borges da Fonseca |
+| Maria de Góes | Baltazar Leitão de Holanda | provável | Uma: Borges da Fonseca. Valadares repete a linha; falta conferir o que ele cita |
+| Baltazar Leitão de Holanda | Maria de Paiva | provável | Uma: Borges da Fonseca |
+| Maria de Paiva | Inês Fernandes e Baltazar Leitão | certo (era provável) | Depoimento de 7/2/1594, lido em edição impressa, e Borges da Fonseca |
+| Inês Fernandes | Branca Dias | certo (era provável) | O mesmo depoimento de 1594 |
+
+"Certo" e não "provado" porque a leitura foi de um trecho da edição impressa, sem ver o manuscrito nem a página inteira.
+
+## Como contar origens
+
+- Dois livros que se copiam valem um. Os grupos estão em `ferramentas/origens.json`.
+- Só entra num grupo a cópia que a própria fonte ou a descrição dela declara. Livro ou site sem origem conhecida não soma.
+- Dois registros do mesmo ato (a imagem e o índice, por exemplo) valem um.
+- A contagem do programa é por pessoa, então é um teto: a fonte pode falar da pessoa e não dos pais. Para subir uma nota, conferir à mão.
 
 ## O que mudou no cálculo
 
