@@ -1,0 +1,47 @@
+# Diário de buscas
+
+O que já foi procurado, onde e com que resultado, para ninguém repetir uma busca nem confiar num zero que não foi testado. Só falecidos.
+
+**Resultados possíveis**
+
+- **achou**: o registro apareceu. A coluna "Lido em" diz se foi na imagem ou só no índice.
+- **não achei**: a busca foi testada antes com um nome que sabidamente está ali.
+- **zero sem controle**: deu zero, ou só homônimos, e ninguém testou a busca. Não prova nada.
+- **bloqueado**: a página ou a imagem não abriu. Também não prova nada.
+
+**Antes de anotar um zero:** repetir a mesma busca, no mesmo lugar e com os mesmos filtros, com um nome conhecido. Se o conhecido também não vier, o resultado é "zero sem controle".
+
+## Buscas de 27/12/2026
+
+Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra na hora.
+
+| Onde | O que procurei | Resultado | Lido em | Observação |
+|---|---|---|---|---|
+| FamilySearch, registros | João Araújo com esposa Innocencia, sem lugar | achou | índice | Nascimentos de Hélia (1911) e Aida (1913), Acaraú |
+| FamilySearch, registros | Innocencia, lugar Acaraú | zero sem controle | | **Zero falso:** ela está nos dois registros acima, como mãe. Esta combinação de filtros não serve |
+| FamilySearch, registros | João, pai José Pedro, lugar Acaraú | zero sem controle | | Mesma combinação que falhou com Innocencia. Refazer |
+| FamilySearch, registros | João, pai José Pedro Oliveira, lugar Ceará | zero sem controle | | Refazer |
+| FamilySearch, registros | José Pedro de Oliveira, lugares Acaraú e Ceará | zero sem controle | índice | Só homônimos (Icó e outros). Refazer dentro do filme do cartório |
+| FamilySearch, registros | Innocencia, mãe Luiza, lugar Ceará | zero sem controle | | Refazer |
+| FamilySearch, registros | José Honório com Luiza, lugar Ceará | zero sem controle | índice | Só homônimos |
+| FamilySearch, registros | Conrado, lugar Acaraú | achou | índice | Óbito de 1950 de João Ferrêdo de Oliveira, filho de João Oliveira Araújo e "Honorina Conrado Oliveira". Não se sabe se é da família |
+| FamilySearch, registros | Louzada e Lousada, lugares Acaraú e Ceará | achou | índice | Francisco Antonio Louzada, óbito em 1/1/1877, Acaraú. Pode ser o avô de Francisco Domingues |
+| FamilySearch, registros | Sílvio Silveira, lugar Ceará | achou | índice | Casamento civil de uma filha, Bela Cruz, que dá o casal como nascido em Pernambuco |
+| FamilySearch, registros | Manoel Olímpio Moreira | zero sem controle | índice | Só o registro de um filho, no Rio de Janeiro |
+| FamilySearch, registros | Antonio da Costa Monteiro, Maria Iza e Maria Zuila, lugar Ceará | zero sem controle | índice | Só homônimos |
+| FamilySearch, registros | Manuel Leiria de Andrade, lugar Ceará | achou | índice | Óbito do filho Carlos Maria (2016) e batismo de 1918 em que é padrinho |
+| FamilySearch, registros | Maria Celsa, lugar Ceará | zero sem controle | índice | Só homônimas |
+| FamilySearch, registros | Murilo Bezerra Rodrigues | achou | índice | Registro do casal no Rio de Janeiro, 1969 |
+| FamilySearch, registros | João Rodrigues da Fonseca, lugar Ceará | zero sem controle | índice | Só homônimos (Brejo Santo, Araripe) |
+| FamilySearch, registros | Caetano Martins Leitão e Victalina, lugar Ceará | zero sem controle | índice | Vários Martins Leitão, nenhum identificado |
+| FamilySearch, imagem | Nascimento de Aida | bloqueado | | Só em centro da FamilySearch ou biblioteca afiliada |
+| Ancestry, registros | João de Oliveira Araújo; Oliveira Araújo em Acaraú; João Araújo com Innocencia; Sílvio Opério | zero sem controle | | Só homônimos de outros lugares. Falta testar com um nome que esteja numa coleção do Ceará, se houver |
+| Ancestry, dicas da árvore | Todas | zero sem controle | | Árvore recém-importada, 0 dicas |
+
+## Fila
+
+1. "José Pedro", exato, dentro do filme do cartório de Acaraú. Controle: "Innocencia" ou "Hélia" no mesmo filme.
+2. Refazer os zeros de Acaraú sem o filtro de lugar, ou com o filme no lugar dele.
+3. Casamento de Manoel Olímpio e Maria Zuila, Marco ou Santana do Acaraú.
+4. Batismo ou casamento de Maria José da Silveira, para provar os pais.
+5. Busca por texto completo com os nomes da fila.
