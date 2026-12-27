@@ -68,6 +68,9 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 | FamilySearch, recordação | Casamento de José Pedro e Rosalina, Acaraú, 28/8/1866 | achou | certidão da diocese | Nomeia os quatro pais |
 | FamilySearch, imagem | Batismo de José Pedro, Amontada, 18/7/1838 | achou | imagem, leitura parcial | Pai e padrinhos conferidos; o resto pelo resumo de quem anexou |
 | Livro de Vicente Freitas, p. 317 | Antônia Balbina | achou | texto | Filha do capitão Diogo Lopes e de Maria Rodrigues de Sousa, casada com João Nepomuceno |
+| Ancestry, categoria Jewish Records, Europe | Branca Dias, exato | não achei | índice | 200 coleções à vista, quase todas dos séculos 19 e 20, da Europa Central e do Leste; nenhuma de Portugal. Controle: Cohen, 6.737 |
+| Ancestry, catálogo | Título "Portugal"; palavra "inquisition" | não serve | lista | Sete coleções de Portugal, com batismos a partir de 1538 (Madeira) e 1570 (continente); nada da Inquisição |
+| inquisicao.info | Cristãos-novos de Viana da Foz do Lima, 1546 a 1557 | achou | ficha, só trechos | Sete réus com pais. Nenhum ligado a Branca Dias por documento |
 
 ## Fila
 
@@ -80,3 +83,4 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 6. "José Pedro", exato, dentro do filme do cartório de Acaraú. Controle: "Innocencia" ou "Hélia" no mesmo filme.
 7. Refazer os zeros de Acaraú sem o filtro de lugar.
 8. Busca por texto completo com os nomes da fila.
+9. Processos da Inquisição de réus de Viana, 1546 a 1557 (Maria Dias, Grácia Dias, António Dias), procurando menções a Violante, Pedro ou Branca Dias. Precisa das imagens do Digitarq.

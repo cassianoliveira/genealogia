@@ -24,6 +24,11 @@ Só falecidos. Nada de gente viva aqui.
 | 16 | 27/12/2026 | L6LZ-2MQ (Bernardino de Araújo Costa) | Fonte anexada: o mesmo casamento de 1856, como pai da noiva | Sem essa fonte | idem |
 | 17 | 27/12/2026 | PV7N-RT1 (Rosalinda de Araújo) | Ficha criada: morte 16/9/1916, sem lugar. **Repetida:** ela já existia como M2C8-YMS | Não existia | Habilitação de Álvaro, 1921 |
 | 18 | 27/12/2026 | Relações de PV7N-RT1 | Ligada como esposa de PV77-9CQ e mãe de João (G87Z-31F) | João só tinha o pai PV77-9CQ | idem |
+| 19 | 27/12/2026 | PV77-9CQ unida a M2C8-T12 (José Pedro de Oliveira) | Unificação; ficou a M2C8-T12, com todos os dados dela, mais a fonte WKNL-SBN, a nota e o filho João G87Z-31F | Duas fichas; M2C8-T12 com 11 fontes e seis filhos | Habilitação de Álvaro, 1921 |
+| 20 | 27/12/2026 | PV7N-RT1 unida a M2C8-YMS (Rosalina Protolina de Araújo) | Unificação; ganhou a morte em 16/9/1916 | Duas fichas; M2C8-YMS sem data de morte | idem |
+| 21 | 27/12/2026 | GGRT-B4J (Álvaro), M2C8-T12, M2C8-YMS | Fonte anexada: habilitação de casamento de Álvaro, 24/9/1921 | Sem essa fonte; Álvaro não tinha nenhuma | Imagem 3:1:3Q9M-C339-2JJ2 |
+| 22 | 27/12/2026 | GGRY-72M (Pedro), M2C8-T12, M2C8-YMS | Fonte anexada: registro civil de Nova Timboteua, 5/10/1926 | Sem essa fonte; Pedro não tinha nenhuma | Imagem 3:1:3Q9M-CS29-97GW |
+| 23 | 27/12/2026 | G87Z-31F (João de Oliveira Araújo) | Anotação "Filiação provável, falta o batismo" | Sem anotação | |
 
 Conferidos em 27/12/2026 e já anexados antes por outras pessoas: batismo de Sílvio (1894), casamento de Sílvio e Maria José (1919), batismo de Aurélia (1885), batismo de Caetano (1871) e, nas fichas de João Pedro, Constança e Maria do Livramento, o casamento de 1856.
 
@@ -31,10 +36,12 @@ Conferidos em 27/12/2026 e já anexados antes por outras pessoas: batismo de Sí
 
 - 1 a 3, 6, 9 e 13 a 16: na ficha, aba Fontes, desanexar a fonte com o título indicado.
 - 4 e 5: na ficha, editar o fato e voltar ao valor de antes, ou restaurar em "Últimas alterações".
-- 7 a 11, 17 e 18: remover a relação na ficha da pessoa e excluir a ficha criada.
+- 21 e 22: desanexar a fonte. 23: apagar a anotação.
+- 19 e 20: na ficha que ficou, "Últimas alterações", desfazer a unificação.
+- 7 a 11, 17 e 18 (10, 11, 17 e 18 já foram absorvidos pelas uniões 19 e 20): remover a relação na ficha da pessoa e excluir a ficha criada.
 - 12: em "Últimas alterações" de L138-89G, restaurar a relação removida.
 
 ## Pendente
 
-- Unir as fichas repetidas da família de José Pedro: PV77-9CQ com M2C8-T12, PV7N-RT1 com M2C8-YMS e, depois de conferir, João G87Z-31F com GGRY-9CL (1881). Aguarda aprovação.
+- Unir João G87Z-31F com GGRY-9CL (1881) só depois de achar o batismo.
 - Fichas duplicadas de Manoel Olímpio (GSG5-2YR, L138-89G, GV8X-SKL, GXH5-CZJ) e de Maria Celsa (LV9J-ZZK, PNYY-8NL). Não unidas.
