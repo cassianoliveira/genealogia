@@ -30,6 +30,8 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | Benedita Figueiredo Rodrigues | Pedro e Antônia | certo | Declaração de óbito dela | Nascimento ou casamento |
 | Francisca Frota Leitão | Caetano e Aurélia | provado | Certidão de casamento de 1959, relida em 27/12/2026 | |
 | Aurélia Frota Leitão | Galdino e Maria da Penha | provado (era provável) | Batismo de 14/12/1885, Catedral de Fortaleza, lido na imagem | |
+| Miguel Caetano Leitão | Caetano Martins Leitão e Innocencia Maria de Paiva | provado (novos na árvore) | Casamento de 5/4/1864, Tamboril, lido na imagem | |
+| Victalina Custódia da Costa Pinheiro | Victal Raimundo e Teresa Maria de Jesus | provado (novos na árvore) | O mesmo termo de 1864 | |
 | **Maria da Penha Menescal** | José Menescal da Costa e Maria do Carmo Araújo | provável | Genealogia Sobralense | Batismo de 1845 ou casamento de 31/7/1865, Sobral |
 | Caetano Pinheiro Leitão | Miguel Caetano e Victalina | provado (era sem papel) | Batismo de 20/3/1871, Tamboril, lido na imagem | |
 | Manuel Leiria de Andrade Júnior | Manuel e Maria Celsa | provado | A mesma certidão de 1959 | |

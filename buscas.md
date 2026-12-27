@@ -54,11 +54,17 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 | FamilySearch, fontes do perfil | Casamento de Aurélia e Caetano | achou | título da fonte | Tamboril, 11/9/1906. Falta ler a imagem |
 | FamilySearch, fontes do perfil | Casamento de Miguel Caetano e Victalina | achou | título da fonte | Tamboril, 5/4/1864, com os quatro pais. Falta ler a imagem |
 | Livro de Vicente Freitas, texto completo | "Maternidade" em Bela Cruz | não achei | texto | A palavra só aparece para um hospital de Fortaleza. Controle: "biblioteca" e "José Milton" aparecem. Há a Unidade Sanitária Marieta Cals, 21/1/1973 |
+| FamilySearch, imagem | Casamento de Miguel Caetano e Victalina, Tamboril, 5/4/1864 | achou | imagem | Nomeia os quatro pais |
+| FamilySearch, imagem | Casamento religioso de Caetano e Aurélia, Tamboril, 11/9/1906 | achou | imagem | Não nomeia os pais |
+| FamilySearch, imagem | Habilitação civil de Caetano e Aurélia, 1906 | achou | imagem | Nomeia os pais dos dois. Lidas 9 das 14 imagens |
+| FamilySearch, Explorar imagens | Criador "Arquivo Publico do Estado do Ceará", local Ceará | achou | lista | 805 grupos. Com a palavra Acaraú, 18 grupos de casamentos, 1910 a 1945 |
+| FamilySearch, Explorar imagens | O mesmo criador com a palavra Tamboril | não achei | lista | **Zero falso:** a caixa de Tamboril existe e abre pelo link direto |
 
 ## Fila
 
+0. Cartório de Acaraú, 18 caixas de casamentos (1910 a 1945), que abrem de casa: João de Oliveira Araújo com Honorina e com Innocencia. Fora de ordem e sem índice.
 1. José Lopes da Silveira: casamento de 12/10/1884 e batismo de 1854, folheando os livros de Acaraú. É o passo mais fraco do caminho de Cassiano até Branca Dias.
-2. Imagens dos casamentos de Miguel Caetano e Victalina (Tamboril, 1864) e de Caetano e Aurélia (Tamboril, 1906), pelas fontes dos perfis K2GM-QWR e K2XM-CCF.
+2. Casamento de Victal Raimundo e Teresa Maria de Jesus (Sobral, 16/2/1832, segundo a árvore), para saber se ela era Gomes Parente.
 3. Maria da Penha Menescal: casamento de 31/7/1865 e batismo de 1845, livros de Sobral. É o passo mais fraco do lado de Nathália.
 4. Batismo de Raymundo Nonato da Silveira, c. 1857, Acaraú ou Santa Cruz.
 5. Casamento de Manoel Olímpio e Maria Zuila, Marco ou Santana do Acaraú. A via mais curta é pedir a certidão no cartório de Marco.
