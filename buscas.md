@@ -37,11 +37,27 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 | FamilySearch, imagem | Nascimento de Aida | bloqueado | | Só em centro da FamilySearch ou biblioteca afiliada |
 | Ancestry, registros | João de Oliveira Araújo; Oliveira Araújo em Acaraú; João Araújo com Innocencia; Sílvio Opério | zero sem controle | | Só homônimos de outros lugares. Falta testar com um nome que esteja numa coleção do Ceará, se houver |
 | Ancestry, dicas da árvore | Todas | zero sem controle | | Árvore recém-importada, 0 dicas |
+| FamilySearch, registros | Hélia, mãe Innocencia, registro civil do Ceará, sem lugar | achou | índice | Controle: a busca sem o filtro de lugar funciona |
+| FamilySearch, imagem | Batismo de Aurélia, Fortaleza, 1885 | achou | imagem | Pais confirmados |
+| FamilySearch, imagem | Batismo de Caetano, Tamboril, 1871 | achou | imagem | Pais confirmados. Há um irmão homônimo de 1869, só no índice |
+| FamilySearch, registros | Casamento de Aurélia e Caetano, 1903 a 1908, livros da Igreja | zero sem controle | índice | Só pessoas sem relação |
+| FamilySearch, registros | Batismo de Maria da Penha Menescal, 1845 | bloqueado | | O site pediu para diminuir o ritmo. Refazer |
+| FamilySearch, registros | Casamento de Galdino e Maria da Penha, 1864 a 1867 | zero sem controle | índice | Refazer nos livros de Sobral, 31/7/1865 |
+| FamilySearch, imagem | Casamento religioso de Sílvio e Maria José, 1919 | achou | imagem | Acaraú, 20/1/1919, com dispensa de terceiro grau igual |
+| FamilySearch, imagem | Batismo de Sílvio, 1894 | achou | imagem | Capela de Santa Cruz. Desmente o nascimento em Pernambuco |
+| FamilySearch, fontes do perfil | Pais de Raymundo Nonato da Silveira | não achei | índice | Das 21 fontes, as abertas e os títulos das demais são de filhos. Nenhuma à vista nomeia os pais |
+| FamilySearch, registros | Batismo de Raymundo, c. 1857 | bloqueado | | A busca recusou a consulta sem sobrenome. Refazer |
+| FamilySearch, imagem | Casamento de João Pedro da Silveira, 1856 | achou | imagem | Nomeia os quatro pais |
+| FamilySearch, imagem | Casamento de Vicente e Angélica, 1844 | achou | imagem | Fl. 23v, imagem 27. Nomeia a mãe dele e os pais dela |
+| FamilySearch, registros | Manoel Olímpio Moreira com esposa Zuila, Ceará | zero sem controle | índice | 34 mil resultados sem relação; a primeira página só traz homônimos |
 
 ## Fila
 
-1. "José Pedro", exato, dentro do filme do cartório de Acaraú. Controle: "Innocencia" ou "Hélia" no mesmo filme.
-2. Refazer os zeros de Acaraú sem o filtro de lugar, ou com o filme no lugar dele.
-3. Casamento de Manoel Olímpio e Maria Zuila, Marco ou Santana do Acaraú.
-4. Batismo ou casamento de Maria José da Silveira, para provar os pais.
-5. Busca por texto completo com os nomes da fila.
+1. José Lopes da Silveira: casamento de 12/10/1884 e batismo de 1854, folheando os livros de Acaraú. É o passo mais fraco do caminho de Cassiano até Branca Dias.
+2. Testamento ou inventário do capitão Diogo Lopes (Sobral, 1838) e batismo de Vicente (Sobral, Livro 19, fl. 53), para provar o pai de Vicente.
+3. Maria da Penha Menescal: casamento de 31/7/1865 e batismo de 1845, livros de Sobral. É o passo mais fraco do lado de Nathália.
+4. Batismo de Raymundo Nonato da Silveira, c. 1857, Acaraú ou Santa Cruz.
+5. Casamento de Manoel Olímpio e Maria Zuila, Marco ou Santana do Acaraú. A via mais curta é pedir a certidão no cartório de Marco.
+6. "José Pedro", exato, dentro do filme do cartório de Acaraú. Controle: "Innocencia" ou "Hélia" no mesmo filme.
+7. Refazer os zeros de Acaraú sem o filtro de lugar.
+8. Busca por texto completo com os nomes da fila.
