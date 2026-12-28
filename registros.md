@@ -44,6 +44,11 @@ As imagens abrem de graça em pesquisa.adb.uminho.pt. O número da última colun
 | Louro, Casamentos 1669 a 1690 | 53v | 13 | Domingos da Costa e Ângela de Sá, 7/4/1677 | 1017979 |
 | Louro, Batismos 1669 a 1687 | sem número visível | 42 | Maria (da Costa e Sá), 14/4/1686 | 1017969 |
 | Louro, Casamentos 1687 a 1735 | 81 e 81v | 33 e 34 | Pedro de Araújo e Maria da Costa de Sá, 2/1/1714 | 1017980 |
+| Louro, Batismos 1705 a 1743 | 32 | 33 | Gonçalo, irmão de José e Pedro, 29/12/1714 | 1017971 |
+| Louro, Batismos 1705 a 1743 | 39 | 40 | Francisco, o primeiro, 20/8/1716 | 1017971 |
+| Louro, Batismos 1705 a 1743 | 45 | 46 | Maria, 4/3/1718. Padrinho Domingos de Araújo, de Camposinhos | 1017971 |
+| Louro, Batismos 1705 a 1743 | 52 | 53 | Benta, 4/11/1719 | 1017971 |
+| Louro, Batismos 1705 a 1743 | 62 e 62v | 60 e 61 | Ana, 15/4/1721. Padrinho Matias, filho de Domingos de Araújo e Maria da Costa, de Viatodos | 1017971 |
 | Louro, Batismos 1705 a 1743 | 69 | 67 | Pedro de Araújo Costa, nascido em 24/3/1723, batizado em 29/3 | 1017971 |
 | Louro, Batismos 1705 a 1743 | 74 e 74v | 72 e 73 | José de Araújo Costa, nascido em 30/6/1724, batizado em 9/7. Muito apagado | 1017971 |
 | Louro, Batismos 1705 a 1743 | 84v | 83 | Francisco, irmão deles, nascido em 10/2/1728 | 1017971 |

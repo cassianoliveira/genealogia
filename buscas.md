@@ -210,7 +210,8 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 
 - **Achou:** nove termos, listados com folha em `registros.md`. Entre eles o batismo de Pedro de Araújo Costa (1723), que o padre Sadoc não localizou, e os casamentos dos avós dele, de 1677 e 1678.
 - **Ganho:** três gerações novas acima dos irmãos Araújo Costa, com documento. Os pais de José e de Pedro passam de provável a provado.
-- **Folheado inteiro:** batismos de Louro de fevereiro de 1722 a setembro de 1731. **Não achei** o batismo de Manoel, o terceiro irmão. Pode ter nascido antes de 1722.
+- **Folheado inteiro:** batismos de Louro de meados de 1714 a setembro de 1731. O casal batizou oito filhos, e **nenhum se chama Manoel**. O terceiro irmão que os livros dão no Acaraú pode ser primo ou tio, ter outro nome de batismo ou ter sido batizado em outra freguesia. Vale procurar em Viatodos.
+- **Óbitos de Louro, 1694 a 1737 (registro 1017987):** lidas só as imagens 3, 4 e 7 a 14 (1694 a 1696). Faltam os óbitos de Domingos da Costa, Ângela de Sá, Pedro de Araújo e Maria da Costa e Sá. O servidor começou a recusar conexões; continuar devagar.
 - **Leitura em dúvida:** o mês de 1650 (outubro ou dezembro).
 - **Freguesias vizinhas, mesmo dia:** São Pedro do Monte (casamento de 1613, batismo de 1623) e Lemenhe (casamento de 1645, batismo de 1654).
 - **Não achei:** o batismo de Ângela de Sá em Louro (folheado de 1636 a 1668, sem os anos perdidos entre folhas trocadas) nem o casamento de António de Campos com Maria de Sá.

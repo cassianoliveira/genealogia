@@ -71,3 +71,7 @@ O site dava "provado" a toda ligação de quem tivesse alguma fonte primária, m
 ## Lidos só no índice
 
 Nascimento de Hélia, nascimento de Aida, óbito de Carlos Maria, batismo de 1918 em Monsenhor Tabosa, casamento civil de Bela Cruz (anos 1940) e registro de 1969 no Rio de Janeiro. As datas de Carlos Maria foram lançadas no FamilySearch com base só no índice (linhas 4 e 5 do diário de lançamentos), e a idade no óbito, 99 anos, não bate com o nascimento em 1914. Conferir na imagem ou acrescentar esse aviso à ficha.
+
+## Atualização de 28/12/2026, ramo do Minho
+
+As ligações acima dos irmãos Araújo Costa passaram a provado, com o termo lido na imagem do Arquivo Distrital de Braga: José e Pedro com os pais; Pedro de Araújo, Maria da Costa e Sá, Domingos da Costa, Ângela de Sá, Domingos de Araújo, Maria da Costa e Tomé da Costa com os deles, além de Maria Martins. O batismo de Domingos de Araújo (Nine, 1654) é identificação provável, porque o termo não nomeia o pai. O parentesco de Manoel de Araújo Costa com os dois irmãos perdeu força. A lista com folha e imagem está em `registros.md`.
