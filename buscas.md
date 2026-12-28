@@ -193,6 +193,19 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - **Deixado de fora:** a linhagem de nobres atribuída ao pai de Matheus Mendes. O próprio livro diz que não tem valor histórico.
 - **Mantido:** casamento de Francisca de Araújo Costa em 20/11/1811. O livro dá 1814.
 
+### Mapas antigos (28/12/2026)
+
+- **Onde:** Internet Archive. Coleção de Mapas do Ceará (uma centena de mapas, de 1626 a 1999) e o Atlas Maior de Blaeu, da coleção David Rumsey. O Wikimedia Commons recusou as buscas por excesso de pedidos, e não insisti.
+- **Usados no site:** Pernambuco de Marcgraf (publicado em 1647, exemplar de 1665), carta de Silva Paulet (1818), carta de Pedro Théberge (1861).
+- **O que mostram:** em 1812 e 1818 Santa Cruz não aparece na ribeira do Acaraú. Em 1861 aparecem Acaracu, Santa Cruz, Marco, Tucunduba, Santa Ana, São José e Sobral.
+- **Não achei:** o nome Camaragibe no mapa de Marcgraf, na resolução vista. Tucunduba e Lagoa do Mato nos mapas anteriores a 1861.
+- **Na mesma coleção, sem uso ainda:** costa do Acaraú (século 18), Albernaz (1640), Estrada de Ferro de Sobral, carta de 1881.
+
+### Livro de Vicente Freitas, família Carneiro (28/12/2026)
+
+- **Achou:** nomes inteiros de João Carneiro da Costa e Teresa de Jesus Vasconcelos, que estavam cortados na árvore do FamilySearch, e os pais dos dois.
+- **Pista:** Manoel de Araújo Costa (1799) casou em 9/2/1863 com Raimunda Francisca do Nascimento. Pode desfazer a filiação de Manuel de Araújo Costa Júnior que está na árvore. Falta o termo.
+
 ## Fila
 
 São duas filas, porque a mesma ligação pesa diferente em cada uma. Para refazer a conta: `python3 ferramentas/confere.py --elos`.
