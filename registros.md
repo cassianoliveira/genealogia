@@ -25,6 +25,19 @@ Nome sai errado no índice; livro, folha, termo e imagem quase nunca. Antes de r
 | Bela Cruz, casamentos, 1942 a 1953 | termo 355 | 99 | José Milton e Maria Nice, 1946 | Vizinhos do termo 355 |
 | Tamboril, casamentos, set/1894 a abr/1913 (370 imagens) | termo 31 | 206 | Caetano e Aurélia, 1906 | Termos 30 e 32: o outro casamento do mesmo dia |
 
+### Termos transcritos por Vicente Freitas, com folha (falta ver a imagem)
+
+| Livro | Folha | Termo |
+|---|---|---|
+| Meixomil, Livro Misto nº 2, 1652 a 1707 | 108 | Casamento de Domingos Velho e Maria Ferreira, 7/1/1683 |
+| Santa Lucrécia de Louro, Livro Misto nº 3 | 81 | Casamento de Pedro de Araújo e Maria da Costa e Sá, 1714 |
+| Santa Lucrécia de Louro, Livro Misto nº 4 | 74 | Batismo de José de Araújo Costa, 9/7/1724 |
+| Sobral, casamentos, 1742 a 1779 | 86v | Matheus Mendes e Maria Ferreira Pinto, 19/9/1743 |
+| Acaraú, casamentos, 1741 a 1769 | 104v | José de Araújo Costa e Brites de Vasconcelos, 31/7/1747 |
+| Sobral, óbitos, Livro 3 | 5 | Manoel Vaz Carrasco, 23/11/1753 |
+| Sobral, óbitos, 1752 a 1774 | 26v | Manoel Ferreira Fonteles, 30/4/1761, com o resumo do testamento |
+| Sobral, óbitos, 1774 a 1798 | 199v | Matheus Mendes de Vasconcelos, 7/1/1793 |
+
 ## Registro civil
 
 | Livro | Número | Quem | O que o número abre |
@@ -55,6 +68,13 @@ Busque pela cota com cinco dígitos, como PT/TT/TSO-IL/028/06321. Pelo nome, o p
 | 2304 | Catarina Favela | 156 | 29 e 30 (fl. 15) |
 | 2552 | Jorge de Sousa | 40 | 24 e 25 (fl. 12v e 13) |
 | 7009 | Maria de Sousa | sem imagens | |
+
+## Corpo Cronológico (Digitarq)
+
+| Cota | O que é |
+|---|---|
+| PT/TT/CC/1/96/74 | Carta de Jerônimo de Albuquerque sobre Diogo Fernandes, Olinda, 28/8/1555. 4 imagens, lidas |
+| PT/TT/CC/1/86/125 | Carta de Manuel da Nóbrega ao rei sobre Pernambuco. Só o resumo do arquivo foi lido |
 
 ## Arquivo Histórico Ultramarino (Projeto Resgate)
 

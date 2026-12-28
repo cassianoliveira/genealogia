@@ -178,6 +178,21 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - **Não achei:** Vaz Carrasco, Araújo Costa, Silveira Dutra, Leitão, Menescal, Frota.
 - **Falta:** ver as imagens no Projeto Resgate (resgate.bn.gov.br). O site recusou a consulta daqui.
 
+### Carta de 1555 e habilitações, Torre do Tombo (28/12/2026)
+
+- **Achou:** a carta de Jerônimo de Albuquerque ao rei, de 28/8/1555, com quatro imagens abertas (PT/TT/CC/1/96/74). Lida inteira. Nomeia Diogo Fernandes, os companheiros de Viana, o engenho de Santiago, "seis ou sete filhas e dois filhos". Cita também um Bento, que tinha o trato de São Tomé e queria povoar dois engenhos com Diogo. O sobrenome parece Roiz; falta comparar com Bento Dias Santiago.
+- **Corrigido:** o ataque ao engenho foi entre 1553 e agosto de 1555.
+- **Habilitações abertas para testar os elos de Arnau de Holanda até Manoel Vaz Carrasco:** Filipe Paes Barreto (A-C/002-006/0028/00005, 302 imagens; lidas as folhas 60 a 62), António Cavalcanti de Albuquerque (A-C/002-001/0041/00020; o avô paterno era Cristóvão de Holanda), Filipe Cavalcanti de Albuquerque (A-C/002-006/0033/00086). Nenhuma folha lida chega aos nossos. As testemunhas de 1716 chamam os avós de António de cristãos-velhos, sem citar Branca Dias.
+- **Descartado:** o Baltasar Leitão da habilitação TSO-CG 4205 é de Ponte da Barca, filho de Cristóvão Leitão. Não é o nosso.
+
+### Vicente Freitas, capítulo das famílias-tronco (28/12/2026)
+
+- **Onde:** p. 280 a 358 do livro já usado. Antes só tinham sido lidos outros capítulos.
+- **Achou:** pais e avós de Manoel Ferreira Fonteles, com o termo de 1683; a mulher, Maria Pereira; pais de Quintiliano Dias Leitão; pais e avós maternos de Matheus Mendes; resumo do inventário do capitão José de Araújo Costa; testamento de Manoel Ferreira Fonteles; óbito de Manoel Vaz Carrasco, sem testamento.
+- **Conflitos anotados, sem escolher:** morte de José em 3 ou 4/8/1791; Brites nascida em Igarassu ou Goiana; mãe de Manoel Vaz Carrasco, Inês ou Brites; os pais de Maria Filomena, cujo casamento (1875) é posterior ao nascimento dela (1860).
+- **Deixado de fora:** a linhagem de nobres atribuída ao pai de Matheus Mendes. O próprio livro diz que não tem valor histórico.
+- **Mantido:** casamento de Francisca de Araújo Costa em 20/11/1811. O livro dá 1814.
+
 ## Fila
 
 São duas filas, porque a mesma ligação pesa diferente em cada uma. Para refazer a conta: `python3 ferramentas/confere.py --elos`.
@@ -201,7 +216,7 @@ Quantos antepassados se perdem se a ligação cair. Dos 200 de Cassiano, só 16 
 
 | Elo | O que pode decidir | Onde |
 |---|---|---|
-| Manoel Vaz Carrasco, filho de Brites de Vasconcelos | Testamento dele (c. 1753) ou o segundo casamento (c. 1712 a 1715), que costumam citar os pais | Livros do Acaraú e de Sobral, Diocese de Sobral. Já não: o nome dele não está na lista do NEDHIS |
+| Manoel Vaz Carrasco, filho de Brites de Vasconcelos | O segundo casamento (c. 1712 a 1715), que costuma citar os pais. Testamento, não: o óbito de 23/11/1753 diz que ele morreu sem fazer um | Livros do Acaraú e de Sobral, Diocese de Sobral. Já não: o nome dele não está na lista do NEDHIS |
 | Brites, filha de Maria de Góes | Habilitação para padre de um irmão de Manoel, que cita os avós; testamento de Brites | Arquidiocese de Olinda e Recife |
 | Maria de Góes, filha de Baltazar Leitão de Holanda | Pedido de mercê ou testamento de Gaspar da Costa Coelho, morto na Bahia | Projeto Resgate (Pernambuco e Bahia), Santa Casa da Bahia |
 | Baltazar Leitão de Holanda, filho de Maria de Paiva | Patente do filho Baltazar Leitão de Vasconcelos (3/3/1636) e a petição que a acompanha | Projeto Resgate, Torre do Tombo |

@@ -45,7 +45,7 @@ def tipo(S, k): return S[k][4] if len(S[k]) > 4 and S[k][4] else 'historiografia
 
 def so_trecho(S, k):
     """Fonte que ninguém abriu inteira na página citada: a descrição diz "lido só no trecho" ou parecido."""
-    return bool(re.search(r'\blid[oa]s? (só )?n[oa]s? (trechos? (da busca|que a busca)|resumo do buscador)|não foi lid[oa]', S[k][2], re.I))
+    return bool(re.search(r'\blid[oa]s? (só )?n[oa]s? (trechos? (da busca|que a busca)|resumo do buscador)|lid[oa]s? só em trecho|não foi lid[oa]', S[k][2], re.I))
 
 def nota(P, S, c, l):
     """Mesma regra da página (função passo)."""
