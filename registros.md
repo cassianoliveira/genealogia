@@ -40,6 +40,21 @@ O número é a ordem do inventário na lista, por ano. Da árvore: 63, 66, 68, 1
 - **A conferir, nº 309:** Jerônimo da Silveira Dutra, 1800, com Maria da Conceição como inventariante. Mesmo sobrenome raro de João da Silveira Dutra. Pode ser filho ou irmão. A mulher dele tem o nome da segunda mulher de João, que é comum e já tinha inventário em 1795.
 - Nº 79 falta na lista.
 
+## Inquisição de Lisboa (Digitarq)
+
+Busque pela cota com cinco dígitos, como PT/TT/TSO-IL/028/06321. Pelo nome, o processo pode nem aparecer.
+
+| Processo | Quem | Imagens | Onde está a genealogia |
+|---|---|---|---|
+| 5736 | Branca Dias | 66 | não tem sessão própria |
+| 6321 | Andresa Jorge | 264 | 89 a 91 |
+| 4580 | Beatriz Fernandes | 266 | 104 a 106 |
+| 9417 | Briolanja Fernandes | 106 | fl. 16 e 17, arquivos m0029 e m0030 |
+| 4273 | Beatriz de Sousa | 124 | a localizar |
+| 11116 | Ana da Costa | 156 | a localizar |
+| 2304 | Catarina Favela | 156 | a localizar |
+| 7009 | Maria de Sousa | sem imagens | |
+
 ## Próximas consultas, na ordem
 
 1. Hélia e Aida: abrir as imagens, anotar os números e ler os vizinhos.

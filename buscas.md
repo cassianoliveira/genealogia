@@ -141,6 +141,28 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - **Não achei:** Maria de Paiva não tem verbete no endereço esperado.
 - **Falta:** ler no original, na Torre do Tombo, o processo de Andresa Jorge, onde está a naturalidade de Diogo, e as p. 129 a 155 do livro.
 
+### Processos das filhas de Branca Dias, Torre do Tombo (28/12/2026)
+
+- **Onde:** proc. 6321 (Andresa Jorge, 264 imagens) e proc. 4580 (Beatriz Fernandes, 266 imagens), abertos no Digitarq.
+- **Lido na imagem:** mandado, entrega no cárcere e genealogia de Andresa; genealogia de Beatriz.
+- **Achou:** Diogo Fernandes Santiago, natural de Braga ou do Porto, sem certeza da filha.
+- **Não achei:** nome de avós ou tios. As duas disseram não ter nenhum vivo; Andresa disse não ter conhecido os avós.
+- **Lido também:** genealogia de Briolanja (proc. 9417, fl. 16 e 17). Não conheceu avós nem tios e não diz de onde era o pai.
+- **Falta:** o resto dos três processos, sobretudo o interrogatório de Beatriz sob tormento.
+
+### Antônio Bezerra, Notas de Viagem (28/12/2026)
+
+- **Onde:** edição de 1965, no Internet Archive. Texto inteiro pesquisado; Tamboril e Acaraú lidos.
+- **Achou:** retrato do capitão Diogo Lopes (p. 371 e 372), a seca em Tamboril (p. 272), Acaraú por volta de janeiro de 1885 (p. 364 a 374).
+- **Homônimo:** o Vicente Lopes da p. 333 é de Uruburetama, não o de Santa Cruz.
+- **Não achei:** Leitão, Louzada, Carrasco, Tucunduba.
+
+### Eventos revistos pela regra "O mundo em volta" (28/12/2026)
+
+- **Tirados de pessoas:** saque de Igarassu (1632). Seca de 1877: saíram Maria Filomena, Galdino e Maria da Penha, sem prova de lugar. Invasão de 1630: saiu Baltazar.
+- **Novos, com fonte local:** Seca Grande (1790), secas de 1915, 1919 e 1958, enchente de 1924, seca em Tamboril, peste em Lisboa.
+- **Deixados de fora:** seca de 1777, 1845 e 1932, porque o livro local diz que pouco afetaram a ribeira. Seca de 1823 a 1825, porque o texto não deixa claro se fala da ribeira ou da província.
+
 ## Fila
 
 São duas filas, porque a mesma ligação pesa diferente em cada uma. Para refazer a conta: `python3 ferramentas/confere.py --elos`.

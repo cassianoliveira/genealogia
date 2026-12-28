@@ -18,6 +18,12 @@ Para conversar com a família: `conversa-familia.md`, que separa o que a pessoa 
 
 Procurar um nome em textos baixados, com todas as formas já vistas: `python3 ferramentas/procura.py livro.txt --nome Louzada`. As formas ficam em `ferramentas/grafias.json`; livro, folha, termo e imagem de cada papel, em `registros.md`.
 
+## O mundo em volta
+
+- Procurar história local, mapa antigo, carta e relato de viajante do mesmo lugar e dos mesmos anos.
+- Seca, guerra, enchente ou epidemia só entra na vida de alguém com duas provas: uma fonte diz que chegou àquele lugar, e um registro nosso põe a pessoa lá naquele tempo. Sem a segunda, o evento fica só como fato do lugar, sem nomes.
+- Nunca inventar o que alguém sentiu ou fez.
+
 Diários: `buscas.md` (o que já foi procurado), `auditoria.md` (nota de cada ligação) e `lancamentos.md` (mudanças no FamilySearch).
 
 A checagem e a contagem de origens se inspiram em ideias de [genealogy-toolkit](https://github.com/Tracery-Genealogy/genealogy-toolkit), [autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) e [genealogy-research](https://github.com/sliday/genealogy-research). O limite para fonte lida em trecho veio de [genealogy-agent-skills](https://github.com/ItIsCuthNotCup/genealogy-agent-skills). Nenhum código foi copiado.
