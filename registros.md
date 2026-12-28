@@ -39,6 +39,8 @@ As imagens abrem de graça em pesquisa.adb.uminho.pt. O número da última colun
 | Viatodos, Casamentos 1613 a 1672 | 88 | 17 | Tomé da Costa e Maria Martins, dia 2, outubro ou dezembro de 1650 | 1018890 |
 | Viatodos, Casamentos 1672 a 1741 | 98v | 5 | Domingos de Araújo e Maria da Costa, 7/8/1678 | 1018891 |
 | Viatodos, Batismos 1672 a 1718 | 18v | 19 | Pedro (de Araújo Costa, pai), 30/3/1681 | 1018879 |
+| Louro, Óbitos 1610 a 1669 | sem número visível | 26 | Maria de Sá, mulher de António Campos, de Estrufe, 25/3/1661 | 1017985 |
+| Louro, Óbitos 1669 a 1694 | sem número visível | 10 | António de Campos, de Estrufe, 30/3/1676 | 1017986 |
 | Louro, Casamentos 1669 a 1690 | 53v | 13 | Domingos da Costa e Ângela de Sá, 7/4/1677 | 1017979 |
 | Louro, Batismos 1669 a 1687 | sem número visível | 42 | Maria (da Costa e Sá), 14/4/1686 | 1017969 |
 | Louro, Casamentos 1687 a 1735 | 81 e 81v | 33 e 34 | Pedro de Araújo e Maria da Costa de Sá, 2/1/1714 | 1017980 |

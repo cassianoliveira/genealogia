@@ -214,7 +214,9 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - **Leitura em dúvida:** o mês de 1650 (outubro ou dezembro).
 - **Freguesias vizinhas, mesmo dia:** São Pedro do Monte (casamento de 1613, batismo de 1623) e Lemenhe (casamento de 1645, batismo de 1654).
 - **Não achei:** o batismo de Ângela de Sá em Louro (folheado de 1636 a 1668, sem os anos perdidos entre folhas trocadas) nem o casamento de António de Campos com Maria de Sá.
-- **Próximo:** esse casamento, em Louro, antes de 1660. Para Nathália, o batismo de Dionísio Alves Linhares (1673) em Cossourado de Paredes de Coura: o livro é do Arquivo de Viana (PT/ADVCT/PRQ/PPCR04), e não achei imagem aberta.
+- **Livro que falta:** o arquivo não tem casamentos de Louro entre 1621 e 1669. O de António de Campos com Maria de Sá deve estar perdido.
+- **Matheus Mendes de Vasconcelos:** folheei os batismos de Refojos de Basto de junho de 1705 a novembro de 1706 (registro 1078977) e não há Matheus. Combina com o batismo de 15/8/1706 em Travanca, que ainda não vi na imagem.
+- **Próximo:** Para Nathália, o batismo de Dionísio Alves Linhares (1673) em Cossourado de Paredes de Coura: o livro é do Arquivo de Viana (PT/ADVCT/PRQ/PPCR04), e não achei imagem aberta.
 - **Meixomil e Cedros:** os livros de Meixomil (Porto) não têm imagem aberta no Digitarq. O portal dos Açores recusou o acesso automático; dá para abrir no navegador.
 
 ## Fila
