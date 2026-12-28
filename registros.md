@@ -43,6 +43,10 @@ As imagens abrem de graça em pesquisa.adb.uminho.pt. O número da última colun
 | Louro, Óbitos 1669 a 1694 | sem número visível | 10 | António de Campos, de Estrufe, 30/3/1676 | 1017986 |
 | Louro, Casamentos 1736 a 1781 | 15v | 18 | Benta de Sá, filha de Pedro de Araújo, já defunto, e Maria de Sá, com Manoel de Araújo, 24/12/1742 | 1017981 |
 | Louro, Casamentos 1736 a 1781 | 16v | 19 | Helena de Araújo de Sá, filha dos mesmos, com Manoel de Sousa de Oliveira, 15/4/1743 | 1017981 |
+| Louro, Casamentos 1736 a 1781 | 53 e 53v | 55 e 56 | Lucas de Sá, filho natural de Maria de Sá, neto de Pedro de Araújo e Maria de Sá, com Maria Gomes de Araújo, 10/12/1764 | 1017981 |
+| Louro, Batismos 1756 a 1786 | 45v | 47 | José António, filho de Lucas de Sá, nascido em 28/2/1767. Madrinha: a avó, Maria de Sá | 1017973 |
+| Viana da Foz do Lima, Livro da finta de 1517 | 4 | 4 do PDF | António Afonso, rua do Cais, 25 réis | cota 957 |
+| Viana da Foz do Lima, Livro da finta de 1517 | 10 | 10 do PDF | António Afonso, rua de João Casado, 25 réis, última linha | cota 957 |
 | Louro, Óbitos 1694 a 1737 | sem número visível | 78 | Pedro de Araújo, de Estrufe, 25/11/1736. Não nomeia a mulher | 1017987 |
 | Louro, Óbitos 1694 a 1737 | sem número visível | 77 | Domingos [da Cos]ta, viúvo, de Estrufe, 10/7/1736. Papel rasgado, identificação em dúvida | 1017987 |
 | Louro, Óbitos 1694 a 1737 | sem número visível | 61 | Ana Gomes, mulher de Domingos da Costa, de Estrufe, 9/9/1724. Segundo casamento ou homônimo | 1017987 |

@@ -105,12 +105,18 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 
 ### Viana da Foz do Lima, arquivo da Câmara e estudos (28/12/2026)
 
-- **Rol de moradores de 1517.** Tributo (finta) para a ponte da Ajuda, no Guadiana. Manuscrito: Arquivo Municipal de Viana do Castelo, cota 957, 65 folhas, "Livro da talha". Estudo de António Matos Reis, *Viana em 1517* (Centro de Estudos Regionais, 1995, 250 exemplares), **lido inteiro** em 28/12/2026. O PDF do Academia.edu omite a tabela de nomes, que no livro impresso começa na página 29. O manuscrito não aparece no catálogo da internet.
+- **Rol de moradores de 1517.** Tributo (finta) para a ponte da Ajuda, no Guadiana. Manuscrito: Arquivo Municipal de Viana do Castelo, cota 957, 65 folhas, "Livro da talha". Estudo de António Matos Reis, *Viana em 1517* (Centro de Estudos Regionais, 1995, 250 exemplares), **lido inteiro** em 28/12/2026. O PDF do Academia.edu omite a tabela de nomes, que no livro impresso começa na página 29. O manuscrito não aparece no catálogo da internet; a reprodução foi pedida por e-mail.
   - O que se tira dele: 711 famílias na vila; apelido Dias, 29 na vila e 11 no campo; nome Pero ou Pedro, 50 na vila; António, só 9 na vila; Afonso como apelido, 53; Branca, 4, todas viúvas ou solteiras; dois mercadores. A rua de João Casado, com 54 famílias, é a futura rua da Judiaria.
   - Previsão a testar: Branca nasceu por volta de 1515. Se os pais já moravam na vila, António Afonso está no rol. Violante não estará, porque só entram viúvas e solteiras. Um António Afonso na rua de João Casado seria pista forte.
+  - **Previsão testada em 28/12/2026.** O arquivo enviou a reprodução digital (66 páginas). António Afonso está na rua de João Casado, última linha da fl. 10, 25 réis. Violante não está.
+  - **Ressalva:** há outro António Afonso na rua do Cais, fl. 4, também com 25 réis. A pista ganhou força, mas não vira prova.
+  - Os nove Antónios da vila, contados na imagem e iguais ao total do estudo: Afonso (fl. 4), Fernandes (fl. 4v), Dias (fl. 8v), Pires e Afonso (fl. 10), Machado (fl. 13), Anes (fl. 18), Martins (fl. 20) e Fernandes, filho de Fernão Gonçalves Negro (fl. 24v).
+  - Dias na rua de João Casado: Bertolameu Dias (fl. 10). Na rua do Tourinho: João Dias, Maria Dias e uma Mécia Dias, solteira. Diogo Fernandes: um na rua do Cais (fl. 5) e um sapateiro no arrabalde (fl. 18). Nomes comuns, sem ligação provada.
+  - As freguesias rurais (fl. 29 em diante) foram só folheadas, não lidas nome a nome.
+  - As imagens vieram para consulta. Não publicar sem pedir autorização ao arquivo.
   - O autor avisa que apelido em "es" ou "iz" vem do nome do pai e não prova parentesco: Dias quer dizer filho de Diogo.
   - No texto do estudo, a rua de João Casado tem 34 famílias; na tabela, 54. Só 54 fecha a soma de 304 dentro dos muros.
-  - Próximo passo: pedir ao arquivo as folhas das ruas de dentro dos muros.
+  - Próximo passo: os livros da Câmara de 1516 a 1518, que trazem ofícios e fiadores. Procurar António Afonso, mercador.
 - **Moradores e fortunas, 1544 a 1550.** Segunda parte de *A população de Viana da Foz do Lima no século XVI*, do mesmo autor (Estudos Regionais, 2.ª série, n.º 7, 2013, p. 183 a 216). Cobre os anos em que Branca saiu da prisão. **Não lido.**
 - **Famílias de 1561.** *As famílias vianesas segundo o rol de inscrição na Confraria do Nome de Jesus* (Cadernos Vianenses, 50, 2016, p. 71 a 250). Já depois da partida de Branca. **Não lido.**
 - **Livros da Câmara, com imagem aberta e sem conta**, no [Arquivo e Memória de Viana do Castelo](https://arquivo.cm-viana-castelo.pt/): 1516, 1517 e 1518 (143 imagens), 1521, 1525, 1526, 1531, 1533, 1538 (138 imagens), 1543 (152 imagens), 1548, 1549 e 1553 em diante. O catálogo não indexa nomes. Teste em duas páginas de 1543: a letra dá para ler, com dúvida em sobrenomes. **Não folheados.** Referência do livro de 1543: buscar por "1543".
@@ -226,7 +232,7 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 São as investigações da família de quem ia ser padre. A ficha do arquivo dá os pais, e a busca lê a ficha inteira.
 
 - **Não achei** nenhum padre filho de um casal da nossa linha. Busquei os pares de pais dos ramos Araújo Costa e Costa e Sá, e vi os candidatos de Louro (49 fichas), Viatodos (31), Lemenhe (26), Monte de Fralães (6) e Nine (28; vi as 25 primeiras).
-- **Pista fraca:** Manoel da Costa Araújo, de Louro, 20/5/1783, filho de Francisco de Araújo e Maria da Costa (registro 1358802). O pai pode ser Francisco, irmão de José e Pedro, batizado em 1728. Os nomes são comuns: só o processo ou o casamento dos pais resolve.
+- **Pista fraca:** Manoel da Costa Araújo, de Louro, 20/5/1783, filho de Francisco de Araújo e Maria da Costa (registro 1358802). O pai pode ser Francisco, irmão de José e Pedro, batizado em 1728. Os nomes são comuns: só o processo resolve. O casamento dos pais não está nos livros de Louro (ver abaixo).
 - **Mendes de Vasconcelos:** há um Mateus Mendes de Vasconcelos Alvim em Refojos de Basto, 11/5/1707, filho de Antônio Leite Pereira e Maria Joana Osório de Vasconcelos (registro 1355333). Não é o nosso, batizado em 1706. Mostra que o nome já existia em Refojos, de onde o capitão se dizia natural.
 - **Linhares:** nenhuma ficha com os pais de Dionísio Alves Linhares nem de Félix da Cunha Linhares. De 42 fichas de Cossourado, vi as 25 primeiras.
 - **Brasil:** nenhuma ficha com Ceará. Pernambuco tem 15 e Maranhão, 4: nada nosso.
@@ -237,6 +243,9 @@ São as investigações da família de quem ia ser padre. A ficha do arquivo dá
 - **Achei** duas irmãs de José e Pedro: Benta (1742) e Helena (1743). As duas chamam o pai de defunto, o que combina com o óbito de 25/11/1736.
 - **Correção:** a criança de 15/4/1721 é Helena, e não Ana, como eu tinha lido.
 - **Lidas:** imagens 2 a 50, menos a 15 (abril de 1736 a abril de 1760). Não achei o casamento de Francisco.
+- **Atualização, 28/12/2026 à noite:** livro lido até o fim (imagens 2 a 73, último termo de fevereiro de 1781). Não há casamento de Francisco de Araújo com Maria da Costa, nem de Francisco filho de Pedro de Araújo e Maria de Sá. O Francisco de Araújo que casou em 25/8/1764 é filho de outro Pedro de Araújo, com Sebastiana da Silva.
+- **Achado:** Lucas de Sá, neto de Pedro de Araújo e Maria de Sá, casou em 10/12/1764.
+- **Batismos de Louro, 1756 a 1786 (registro 1017973):** lidos de dezembro de 1756 a dezembro de 1767 (imagens 2 a 49). Não há Manoel filho de Francisco de Araújo e Maria da Costa. Faltam os batismos de 1743 a 1756 (registro 1017972) e de 1768 em diante. O caminho mais curto é o próprio processo de inquirição.
 
 ### OpenTree, opentree.earth (28/12/2026)
 
