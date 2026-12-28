@@ -96,6 +96,13 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - Pedra: o relato da família e o livro de Vicente Freitas cercam a doação ao museu entre 4/6/1995 e 2009. Falta o ano.
 - Casa de força: existiu, na rua Professor Nicácio, inaugurada em 11/12/1960 (Vicente Freitas, p. 269). O livro não fala de acidente nela, e a busca na web também não achou nada.
 
+### Visitação da Bahia, 1591 a 1593 (28/12/2026)
+
+- **Confissões da Bahia** (edição de 1922, [Internet Archive](https://archive.org/details/primeiravisita00sociuoft)): busca no texto digital por Branca Dias, Diogo Fernandes, Camaragibe, Viana, Holanda, Paiva, Vasconcelos, Bento Dias, Frasoa e pelos filhos do casal, tolerando erros de leitura. Ninguém da família apareceu. Controle: a busca acha outros moradores com nomes parecidos. Como a leitura automática erra muito, o zero não é definitivo.
+- **Denunciações da Bahia** (São Paulo, Paulo Prado, 1925): é o livro que interessa. Elias Lipiner, *Os judaizantes nas capitanias de cima*, cita nele a denúncia do padre Francisco Pinto Doutel, de 8/10/1591. O padre diz que era fama pública em Pernambuco que Branca Dias e o marido, Diogo Fernandes, vieram degredados e penitenciados pelo Santo Ofício. Lido só no trecho da busca, sem a página do livro: fica como pista e não entra na árvore.
+- **Cuidado:** o processo de Branca mostra a pena dela, mas Diogo já estava no Brasil em 1543. A fama do degredo dele pode ser só fama.
+- **Próximo passo:** ler as Denunciações da Bahia. Não achei cópia livre na internet. Há exemplar na UFPE (Biblioteca de Ciências Jurídicas, 272.2 M539p 1925).
+
 ## Fila
 
 São duas filas, porque a mesma ligação pesa diferente em cada uma. Para refazer a conta: `python3 ferramentas/confere.py --elos`.
