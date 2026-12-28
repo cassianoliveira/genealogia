@@ -103,6 +103,16 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - **Cuidado:** o processo de Branca mostra a pena dela, mas Diogo já estava no Brasil em 1543. A fama do degredo dele pode ser só fama.
 - **Próximo passo:** ler as Denunciações da Bahia. Não achei cópia livre na internet. Há exemplar na UFPE (Biblioteca de Ciências Jurídicas, 272.2 M539p 1925).
 
+### Viana da Foz do Lima, arquivo da Câmara e estudos (28/12/2026)
+
+- **Lista de moradores de 1517.** O rei lançou um tributo (finta) para a ponte do Guadiana, e o rol de Viana, com 65 folhas, traz os chefes de família de cada rua, com ofício e valor. Transcrito por António Matos Reis, *Viana em 1517: urbanismo, demografia, sociedade* (Estudos Regionais, cerca de 1994, p. 7 a 68). Só homens chefes de casa, viúvas e solteiras. É a geração de Pedro Dias e de António Afonso. Há cópia no [Academia.edu](https://www.academia.edu/110557859/Viana_Urbanismo_demografia_e_sociedade_em_1517), que não abre para o Claude. **Não lido.**
+- **Moradores e fortunas, 1544 a 1550.** Segunda parte de *A população de Viana da Foz do Lima no século XVI*, do mesmo autor (Estudos Regionais, 2.ª série, n.º 7, 2013, p. 183 a 216). Cobre os anos em que Branca saiu da prisão. **Não lido.**
+- **Famílias de 1561.** *As famílias vianesas segundo o rol de inscrição na Confraria do Nome de Jesus* (Cadernos Vianenses, 50, 2016, p. 71 a 250). Já depois da partida de Branca. **Não lido.**
+- **Livros da Câmara, com imagem aberta e sem conta**, no [Arquivo e Memória de Viana do Castelo](https://arquivo.cm-viana-castelo.pt/): 1516, 1517 e 1518 (143 imagens), 1521, 1525, 1526, 1531, 1533, 1538 (138 imagens), 1543 (152 imagens), 1548, 1549 e 1553 em diante. O catálogo não indexa nomes. Teste em duas páginas de 1543: a letra dá para ler, com dúvida em sobrenomes. **Não folheados.** Referência do livro de 1543: buscar por "1543".
+- **Zero sem valor:** no catálogo, "cristãos-novos" e "judiaria" não voltam nada, mas ele só guarda título e descrição.
+- **Fogueira de 1552.** Artigo de 2025 na revista Word & Image, *Flames of dissent*, trata de uma fogueira de Corpus Christi em Viana e do feitor da alfândega, Manuel Nunes. A página não abriu para o Claude. **Não lido.**
+- **Cuidado:** Pero Dias e António Afonso são nomes comuns. Um nome igual em 1517 só vira pista com rua, ofício, mulher ou outro parente que combine.
+
 ## Fila
 
 São duas filas, porque a mesma ligação pesa diferente em cada uma. Para refazer a conta: `python3 ferramentas/confere.py --elos`.
