@@ -34,6 +34,7 @@ As imagens abrem de graça em pesquisa.adb.uminho.pt. O número da última colun
 | São Pedro do Monte, Casamentos 1565 a 1691 | sem número visível | 9 | Baltazar Gonçalves e Ana da Costa, 13/1/1613 | 1016611 |
 | São Pedro do Monte, Batismos 1562 a 1694 | 28v | 28 | Tomé (da Costa), 31/12/1623. Tinta fraca | 1016606 |
 | Lemenhe, Casamentos 1609 a 1664 | 44 | 6 | Pedro Martins e Ana Luís, 20/11/1645 | 1017951 |
+| Nine, Batismos 1626 a 1671 | sem número visível | 18 | Domingos, filho de Margarida, solteira, de Caparosa, 15/9/1654. Identificação provável | 1019326 |
 | Lemenhe, Batismos 1608 a 1665 | 29 | 29 | Domingos (da Costa), 18/1/1654 | 1017943 |
 | Viatodos, Casamentos 1613 a 1672 | 88 | 17 | Tomé da Costa e Maria Martins, dia 2, outubro ou dezembro de 1650 | 1018890 |
 | Viatodos, Casamentos 1672 a 1741 | 98v | 5 | Domingos de Araújo e Maria da Costa, 7/8/1678 | 1018891 |
