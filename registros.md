@@ -44,6 +44,8 @@ As imagens abrem de graça em pesquisa.adb.uminho.pt. O número da última colun
 | Louro, Casamentos 1669 a 1690 | 53v | 13 | Domingos da Costa e Ângela de Sá, 7/4/1677 | 1017979 |
 | Louro, Batismos 1669 a 1687 | sem número visível | 42 | Maria (da Costa e Sá), 14/4/1686 | 1017969 |
 | Louro, Casamentos 1687 a 1735 | 81 e 81v | 33 e 34 | Pedro de Araújo e Maria da Costa de Sá, 2/1/1714 | 1017980 |
+| Viatodos, Batismos 1672 a 1718 | 22v | 23 | Manoel, filho de Domingos de Araújo e Maria da Costa, de Camposinhos, 9/7/1684 | 1018879 |
+| Louro, Óbitos 1694 a 1737 | 54 | 54 | Ângela de Sá, mulher de Domingos da Costa, de Estrufe, 15/9/1719 | 1017987 |
 | Louro, Batismos 1705 a 1743 | 32 | 33 | Gonçalo, irmão de José e Pedro, 29/12/1714 | 1017971 |
 | Louro, Batismos 1705 a 1743 | 39 | 40 | Francisco, o primeiro, 20/8/1716 | 1017971 |
 | Louro, Batismos 1705 a 1743 | 45 | 46 | Maria, 4/3/1718. Padrinho Domingos de Araújo, de Camposinhos | 1017971 |
