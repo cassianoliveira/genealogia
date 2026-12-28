@@ -126,6 +126,13 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - **Não achei:** a Rosalina e a Innocencia da árvore no livro de Bela Cruz. As Rosalinas de lá são outras (Teresa Rosalina de Vasconcelos e Rosalina Freire), e Dourado não aparece. Controle: Lousada aparece no mesmo livro.
 - **Falta:** FamilySearch, Ancestry e Hemeroteca, que dependem do navegador do Cassiano. Começar por Louzada, Innocencia, Dourado e Rosalina.
 
+### História do Brasil, de Tarquínio de Sousa e Buarque de Holanda (28/12/2026)
+
+- **Onde:** livro escolar de 1944, PDF de 244 páginas, texto reconhecido por computador.
+- **Família:** nenhuma citação. Sem Branca Dias, Camaragibe, Arnau de Holanda, Acaraú ou Sobral. Controle: Duarte Coelho e Jerônimo de Albuquerque aparecem.
+- **Contexto usado:** minhotos em Pernambuco (p. 79) e saque de Igarassu em 1632 (p. 131).
+- **Levou à fonte original:** Fernão Cardim, *Tratados da terra e gente do Brasil*, p. 326 a 335, sobre os vianeses de Pernambuco em 1584. Também não cita a família.
+
 ## Fila
 
 São duas filas, porque a mesma ligação pesa diferente em cada uma. Para refazer a conta: `python3 ferramentas/confere.py --elos`.
