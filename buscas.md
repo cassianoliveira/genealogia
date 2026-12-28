@@ -133,6 +133,14 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - **Contexto usado:** minhotos em Pernambuco (p. 79) e saque de Igarassu em 1632 (p. 131).
 - **Levou à fonte original:** Fernão Cardim, *Tratados da terra e gente do Brasil*, p. 326 a 335, sobre os vianeses de Pernambuco em 1584. Também não cita a família.
 
+### BRASILHIS, Universidade de Salamanca (28/12/2026)
+
+- **Onde:** ficha do livro *Gente da Nação* (106 personagens) e verbetes da família de Branca Dias.
+- **Corrigido no site:** Diogo Fernandes vivia em Viana, mas a filha o declarou natural de Braga ou do Porto. O casamento com Branca passou de "c. 1529" para "antes de 1536". O nascimento de Inês passou de "c. 1529" para "entre c. 1530 e 1542".
+- **Achou:** Agostinho de Holanda como dono do Engenho Supupema, no Cabo.
+- **Não achei:** Maria de Paiva não tem verbete no endereço esperado.
+- **Falta:** ler no original, na Torre do Tombo, o processo de Andresa Jorge, onde está a naturalidade de Diogo, e as p. 129 a 155 do livro.
+
 ## Fila
 
 São duas filas, porque a mesma ligação pesa diferente em cada uma. Para refazer a conta: `python3 ferramentas/confere.py --elos`.
