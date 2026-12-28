@@ -41,6 +41,9 @@ As imagens abrem de graça em pesquisa.adb.uminho.pt. O número da última colun
 | Viatodos, Batismos 1672 a 1718 | 18v | 19 | Pedro (de Araújo Costa, pai), 30/3/1681 | 1018879 |
 | Louro, Óbitos 1610 a 1669 | sem número visível | 26 | Maria de Sá, mulher de António Campos, de Estrufe, 25/3/1661 | 1017985 |
 | Louro, Óbitos 1669 a 1694 | sem número visível | 10 | António de Campos, de Estrufe, 30/3/1676 | 1017986 |
+| Louro, Óbitos 1694 a 1737 | sem número visível | 78 | Pedro de Araújo, de Estrufe, 25/11/1736. Não nomeia a mulher | 1017987 |
+| Louro, Óbitos 1694 a 1737 | sem número visível | 77 | Domingos [da Cos]ta, viúvo, de Estrufe, 10/7/1736. Papel rasgado, identificação em dúvida | 1017987 |
+| Louro, Óbitos 1694 a 1737 | sem número visível | 61 | Ana Gomes, mulher de Domingos da Costa, de Estrufe, 9/9/1724. Segundo casamento ou homônimo | 1017987 |
 | Louro, Casamentos 1669 a 1690 | 53v | 13 | Domingos da Costa e Ângela de Sá, 7/4/1677 | 1017979 |
 | Louro, Batismos 1669 a 1687 | sem número visível | 42 | Maria (da Costa e Sá), 14/4/1686 | 1017969 |
 | Louro, Casamentos 1687 a 1735 | 81 e 81v | 33 e 34 | Pedro de Araújo e Maria da Costa de Sá, 2/1/1714 | 1017980 |
