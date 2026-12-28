@@ -16,6 +16,8 @@ O site é estático: `index.html`, as imagens da carta, os retratos `foto-*.jpg`
 
 Para conversar com a família: `conversa-familia.md`, que separa o que a pessoa viu, ouviu contar e supõe.
 
+Procurar um nome em textos baixados, com todas as formas já vistas: `python3 ferramentas/procura.py livro.txt --nome Louzada`. As formas ficam em `ferramentas/grafias.json`; livro, folha, termo e imagem de cada papel, em `registros.md`.
+
 Diários: `buscas.md` (o que já foi procurado), `auditoria.md` (nota de cada ligação) e `lancamentos.md` (mudanças no FamilySearch).
 
 A checagem e a contagem de origens se inspiram em ideias de [genealogy-toolkit](https://github.com/Tracery-Genealogy/genealogy-toolkit), [autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) e [genealogy-research](https://github.com/sliday/genealogy-research). O limite para fonte lida em trecho veio de [genealogy-agent-skills](https://github.com/ItIsCuthNotCup/genealogy-agent-skills). Nenhum código foi copiado.

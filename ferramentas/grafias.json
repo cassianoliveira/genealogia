@@ -1,0 +1,20 @@
+{
+  "_leia": "Formas de cada nome. vistas: apareceram em registro, índice ou livro (com a fonte do site). testar: hipóteses de leitura, ainda não vistas. Ao achar forma nova, mova para vistas e rode procura.py de novo em tudo. Só falecidos.",
+  "Louzada": {"quem": "Honorina, Mário e Francisco Domingues Louzada", "vistas": {"Louzada": "s92", "Lousada": "s90"}, "testar": ["Lozada", "Louzado", "Lousado", "Lauzada", "Souzada"]},
+  "Innocencia": {"quem": "Innocencia Dourado de Oliveira", "vistas": {"Innocencia": "s92", "Inocência": "s59"}, "testar": ["Ignocencia", "Inocensia", "Innocencio"]},
+  "Dourado": {"quem": "Innocencia e Nazareth Dourado", "vistas": {"Dourado": "s92", "Conrado": "índice do nascimento de Hélia", "Dou Rada": "índice do nascimento de Aida"}, "testar": ["Dourada", "Doirado", "Honrado", "Dourato"]},
+  "Rosalina": {"quem": "Rosalina de Araújo, mulher de José Pedro de Oliveira", "vistas": {"Rozalina": "s136", "Rosalinda": "s135", "Rosalina": "s136"}, "testar": ["Rosolina", "Rasalina", "Rozalinda"]},
+  "Protolina": {"quem": "segundo nome de Rosalina", "vistas": {"Protolina": "s140"}, "testar": ["Petrolina", "Protalina", "Portolina"]},
+  "Egipcíaca": {"quem": "Maria Egipcíaca da Fonseca, a Siciaca", "vistas": {"Egipcíaca": "s125", "Siciaca": "s123", "Ciciaca": "s126"}, "testar": ["Egypciaca", "Egipciana", "Gipciaca"]},
+  "Fonteles": {"quem": "Emílio Fonteles da Silveira e parentes", "vistas": {"Fonteles": "s126", "Fontelles": "s95"}, "testar": ["Fontenelles", "Fontoles", "Fonteneles", "Fantelles"]},
+  "Nice": {"quem": "Maria Nice da Silveira", "vistas": {"Nice": "s93", "Nisse": "s59"}, "testar": ["Nysse", "Niza", "Nize", "Eunice"]},
+  "Zuila": {"quem": "Maria Zuila Neves Monteiro", "vistas": {"Zuila": "perfil do FamilySearch"}, "testar": ["Zoila", "Suila", "Zuleica", "Zuella"]},
+  "Opério": {"quem": "Sílvio Opério da Silveira", "vistas": {"Opério": "s93"}, "testar": ["Operio", "Oporio", "Apério", "Ozório", "Osório"]},
+  "Victalina": {"quem": "Victalina Custódia da Costa Leitão", "vistas": {"Victalina": "s130"}, "testar": ["Vitalina", "Victorina", "Vidalina"]},
+  "Victal": {"quem": "Victal Raimundo da Costa Pinheiro", "vistas": {"Victal": "s130"}, "testar": ["Vital", "Vidal", "Victor"]},
+  "Marfisa": {"quem": "Maria Marfisa de Oliveira", "vistas": {"Marfisa": "s94"}, "testar": ["Marfiza", "Marphisa", "Morfisa"]},
+  "Carrasco": {"quem": "Manoel e Sebastião Vaz Carrasco", "vistas": {"Carrasco": "np"}, "testar": ["Carasco", "Carrasquo", "Garrasco"]},
+  "Holanda": {"quem": "Arnau e Agostinho de Holanda", "vistas": {"Holanda": "np", "Olanda": "s19", "Hollanda": "s131"}, "testar": ["Ollanda", "Olamda"]},
+  "Paiva": {"quem": "Maria de Paiva", "vistas": {"Paiva": "s19"}, "testar": ["Payva", "Pajva"]},
+  "Frasoa": {"quem": "Isabel Frasoa, testemunha", "vistas": {"Frasoa": "s19"}, "testar": ["Frazoa", "Frasão", "Frazão"]}
+}

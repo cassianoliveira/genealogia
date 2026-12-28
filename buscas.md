@@ -118,6 +118,14 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - **Fogueira de 1552.** Artigo de 2025 na revista Word & Image, *Flames of dissent*, trata de uma fogueira de Corpus Christi em Viana e do feitor da alfândega, Manuel Nunes. A página não abriu para o Claude. **Não lido.**
 - **Cuidado:** Pero Dias e António Afonso são nomes comuns. Um nome igual em 1517 só vira pista com rua, ofício, mulher ou outro parente que combine.
 
+### Releitura com a lista de grafias (28/12/2026)
+
+- **Onde:** Vicente Freitas, *Bela Cruz*; lista de inventários do NEDHIS; Enciclopédia do IBGE, vol. 16; Visitação de Pernambuco. Dezessete nomes, com as formas de `ferramentas/grafias.json`.
+- **Achou:** só o que já se sabia. "Ciciaca", no livro de Bela Cruz, é a mesma forma que Nicodemos usa para Maria Egipcíaca. Nenhum parente novo.
+- **Achou, a conferir:** inventário nº 309, de 1800, de Jerônimo da Silveira Dutra.
+- **Não achei:** a Rosalina e a Innocencia da árvore no livro de Bela Cruz. As Rosalinas de lá são outras (Teresa Rosalina de Vasconcelos e Rosalina Freire), e Dourado não aparece. Controle: Lousada aparece no mesmo livro.
+- **Falta:** FamilySearch, Ancestry e Hemeroteca, que dependem do navegador do Cassiano. Começar por Louzada, Innocencia, Dourado e Rosalina.
+
 ## Fila
 
 São duas filas, porque a mesma ligação pesa diferente em cada uma. Para refazer a conta: `python3 ferramentas/confere.py --elos`.

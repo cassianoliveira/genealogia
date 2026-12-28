@@ -1,0 +1,48 @@
+# Registros pelo número
+
+Nome sai errado no índice; livro, folha, termo e imagem quase nunca. Antes de repetir uma busca por nome, veja se o número leva direto ao papel. Só falecidos.
+
+**Como usar**
+
+1. Papel achado: anote livro, folha, termo e imagem aqui.
+2. Olhe os vizinhos: dois ou três termos antes e depois. Irmãos batizados juntos, casamento duplo e registro tardio da família ficam lado a lado.
+3. Duas marcas no mesmo livro dão a conta entre folha e imagem. Daí em diante, a folha citada num livro impresso vira imagem.
+4. O mesmo número no índice dos noivos e no das noivas é o mesmo casamento, mesmo que um dos nomes esteja irreconhecível.
+5. Número igual em livros diferentes não quer dizer nada. Confira livro, paróquia e ano.
+
+## Livros da igreja
+
+| Livro | Folha ou termo | Imagem | Quem | O que o número abre |
+|---|---|---|---|---|
+| Acaraú, casamentos, ago/1843 a fev/1865 (204 imagens) | fl. 9v | 13 | Lucas de Araújo Costa e Ana Joaquina, 1844 | Conta: **imagem = folha + 4**, pelo verso. Vale entre as folhas 9 e 23; adiante, conferir |
+| o mesmo | fl. 23v | 27 | Vicente e Angélica, 1844 | Leva a outros casamentos da Capela de Santa Cruz citados por folha |
+| o mesmo | sem folha anotada | 78 e 79 | João Pedro da Silveira e Caetana, 1856 | Anotar a folha para testar a conta mais adiante |
+| Acaraú, Livro 2 | fl. 22v | não vista | José Pedro de Oliveira e Rozalina, 1866 | Ir direto à folha 22v e ler o original; hoje só há a certidão de 2025 |
+| Acaraú, casamentos, out/1913 a set/1921 (207 imagens) | termo 3 | 153 | Sílvio Opério e Maria José, 1919 | Termos 1 a 6 de 1919: outros casamentos da família no mesmo mês |
+| Acaraú, casamentos, 1924 | p. 133 e 134, termo 12 | link no site | João de Oliveira Araújo e Honorina | Vizinhos do termo 12 |
+| Acaraú, casamentos, 1930 | termo 68 | link no site | José Fontelles e Hélia | Casamentos de irmãos, até o fim de 1930 |
+| Acaraú, batismos, jan/1910 | p. 106, termo 27 | link no site | Mário Louzada, batizado aos cinco anos | Termos 22 a 32: irmãos batizados no mesmo dia, talvez **Honorina** |
+| Bela Cruz, casamentos, 1942 a 1953 | termo 355 | 99 | José Milton e Maria Nice, 1946 | Vizinhos do termo 355 |
+| Tamboril, casamentos, set/1894 a abr/1913 (370 imagens) | termo 31 | 206 | Caetano e Aurélia, 1906 | Termos 30 e 32: o outro casamento do mesmo dia |
+
+## Registro civil
+
+| Livro | Número | Quem | O que o número abre |
+|---|---|---|---|
+| Bela Cruz, 1º Ofício, casamentos, Livro 5, fl. 136 | termo 793 | José Milton e Maria Nice, 1946 | Mesmo casal do termo religioso 355 |
+| Acaraú, nascimentos, lavrados em 1931 | número a anotar | Hélia (1911) e Aida (1913) | Mesmo oficial e mesmo escrevente. Se os termos são seguidos, o irmão **Francisco Aldo** (1910) pode estar ao lado. As imagens decidem entre Dourado e Conrado |
+| Nova Timboteua, Pará, 1926 | termo 198, imagem 99 | Pedro de Araújo Oliveira | |
+
+## Inventários de Sobral (NEDHIS)
+
+O número é a ordem do inventário na lista, por ano. Da árvore: 63, 66, 68, 129, 150, 225, 234, 246, 247, 252, 256, 257, 258, 286, 299, 314, 327, 351, 418, 452 e 463.
+
+- **A conferir, nº 309:** Jerônimo da Silveira Dutra, 1800, com Maria da Conceição como inventariante. Mesmo sobrenome raro de João da Silveira Dutra. Pode ser filho ou irmão. A mulher dele tem o nome da segunda mulher de João, que é comum e já tinha inventário em 1795.
+- Nº 79 falta na lista.
+
+## Próximas consultas, na ordem
+
+1. Hélia e Aida: abrir as imagens, anotar os números e ler os vizinhos.
+2. Batismo de Mário, termo 27: ler do 22 ao 32.
+3. Acaraú, Livro 2, folha 22v.
+4. Tamboril, termos 30 e 32.
