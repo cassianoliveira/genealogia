@@ -148,7 +148,9 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - **Achou:** Diogo Fernandes Santiago, natural de Braga ou do Porto, sem certeza da filha.
 - **Não achei:** nome de avós ou tios. As duas disseram não ter nenhum vivo; Andresa disse não ter conhecido os avós.
 - **Lido também:** genealogia de Briolanja (proc. 9417, fl. 16 e 17). Não conheceu avós nem tios e não diz de onde era o pai.
-- **Falta:** o resto dos três processos, sobretudo o interrogatório de Beatriz sob tormento.
+- **Tormento de Beatriz lido** (fl. 90 a 107). Inês Fernandes é "outra sua irmã mais velha que todas", casada com Baltazar Leitão. Maria de Paiva não é citada.
+- **Conflito:** a morte de Branca Dias, por volta de 1583 pela conta de Beatriz, por volta de 1589 pelo neto Jorge de Sousa.
+- **Falta:** as demais folhas dos três processos.
 
 ### Antônio Bezerra, Notas de Viagem (28/12/2026)
 
