@@ -12,11 +12,13 @@ O site é estático: `index.html`, as imagens da carta, os retratos `foto-*.jpg`
 
 ## Conferir antes de publicar
 
-`python3 ferramentas/confere.py` lê os dados de `index.html` e reprova pai ou fonte inexistente, data impossível, "provado" sem documento e dado de pessoa viva. Alerta de data já examinado fica explicado em `ferramentas/avisos.json`. Com `--elos`, lista as ligações sem prova, das mais pesadas para as mais leves.
+`python3 ferramentas/confere.py` lê os dados de `index.html` e reprova pai ou fonte inexistente, data impossível, "provado" sem documento, "provado" ou "certo" apoiado só em fonte lida em trecho, foto que falta ou que não é imagem, e dado de pessoa viva. Alerta de data já examinado fica explicado em `ferramentas/avisos.json`. Com `--elos`, lista as ligações sem prova, das mais pesadas para as mais leves.
+
+Para conversar com a família: `conversa-familia.md`, que separa o que a pessoa viu, ouviu contar e supõe.
 
 Diários: `buscas.md` (o que já foi procurado), `auditoria.md` (nota de cada ligação) e `lancamentos.md` (mudanças no FamilySearch).
 
-A checagem e a contagem de origens se inspiram em ideias de [genealogy-toolkit](https://github.com/Tracery-Genealogy/genealogy-toolkit), [autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) e [genealogy-research](https://github.com/sliday/genealogy-research). Nenhum código foi copiado.
+A checagem e a contagem de origens se inspiram em ideias de [genealogy-toolkit](https://github.com/Tracery-Genealogy/genealogy-toolkit), [autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) e [genealogy-research](https://github.com/sliday/genealogy-research). O limite para fonte lida em trecho veio de [genealogy-agent-skills](https://github.com/ItIsCuthNotCup/genealogy-agent-skills). Nenhum código foi copiado.
 
 ## O mapa
 

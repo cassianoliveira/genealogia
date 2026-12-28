@@ -4,13 +4,14 @@
 Uso: python3 ferramentas/confere.py [arquivo.html] [--elos]
 
 Reprova (saída 1): pai ou fonte inexistente, sexo trocado, laço, data impossível
-sem explicação em avisos.json, "provado" sem documento, dado de pessoa viva,
-travessão no texto. Com --elos, mostra duas filas de ligações sem prova:
+sem explicação em avisos.json, "provado" sem documento, "provado" ou "certo"
+apoiado só em fonte lida em trecho, dado de pessoa viva, foto que falta ou que
+não é imagem, travessão no texto. Com --elos, mostra duas filas de ligações sem prova:
 a de Branca Dias (quantos caminhos passam pelo elo) e a da árvore inteira
 (quantos antepassados se perdem se o elo cair).
 Precisa do Node, só para ler os dados que estão dentro da página.
 """
-import json, os, subprocess, sys
+import json, os, re, subprocess, sys
 from collections import Counter
 AQUI = os.path.dirname(os.path.abspath(__file__))
 args = [a for a in sys.argv[1:] if not a.startswith('--')]
@@ -41,6 +42,10 @@ def carrega(arq):
     return s, bloco(s, 'const P={'), bloco(s, 'const M=['), {x[0]: x for x in bloco(s, 'const SRC=[')}, bloco(s, 'const Q=[')
 
 def tipo(S, k): return S[k][4] if len(S[k]) > 4 and S[k][4] else 'historiografia'
+
+def so_trecho(S, k):
+    """Fonte que ninguém abriu inteira na página citada: a descrição diz "lido só no trecho" ou parecido."""
+    return bool(re.search(r'\blid[oa]s? (só )?n[oa]s? trechos? (da busca|que a busca)|não foi lid[oa]', S[k][2], re.I))
 
 def nota(P, S, c, l):
     """Mesma regra da página (função passo)."""
@@ -79,6 +84,9 @@ def confere(s, P, M, S, Q):
             if g not in NOTAS: er.append(f'{p["n"]}: nota {g} desconhecida')
             if g == 'provado' and not p.get('viv') and not any(r in S and tipo(S, r) == 'primaria' for r in p.get('r', [])):
                 er.append(f'{p["n"]}: {nome} "provado" sem documento na ficha')
+            rs = [r for r in p.get('r', []) if r in S and r != 'fam']
+            if g in ('provado', 'certo') and rs and all(so_trecho(S, r) for r in rs):
+                er.append(f'{p["n"]}: {nome} "{g}" apoiado só em fonte lida em trecho')
             bx, dx = y(x, 'by'), y(x, 'dy')
             if b and bx and not lo <= b - bx <= hi: al.append((f'{nome}:{k}:{x}', f'{P[x]["n"]} teria {b - bx} anos no nascimento de {p["n"]}'))
             if b and dx and b > dx + (l == 'f'): er.append(f'{p["n"]} nasce depois da morte de {P[x]["n"]}')
@@ -106,7 +114,6 @@ def confere(s, P, M, S, Q):
 def roteiro(s, P, S):
     """Roteiros do mapa: pessoa, fonte, lugar e ligação citados precisam existir."""
     if 'const VIA=[' not in s: return []
-    import re
     PL = bloco(s, 'const PL={'); er = []
     for v in bloco(s, 'const VIA=['):
         for i, c in enumerate(v['c']):
@@ -120,6 +127,21 @@ def roteiro(s, P, S):
             if c.get('de') and c.get('dv') not in ('doc', 'livro', 'ded'): er.append(f'{o}: deslocamento sem tipo de prova')
             vivos = [P[k]['n'] for k in c.get('a', []) if P.get(k, {}).get('viv')]
             if vivos: er.append(f'{o}: pessoa viva no mapa')
+    return er
+
+def fotos(s, P):
+    """Cada imagem citada precisa existir e ser imagem de verdade (site bloqueado devolve página de erro com nome .jpg)."""
+    raiz = os.path.join(AQUI, '..'); er = []
+    nomes = {p['ph'][0] for p in P.values() if p.get('ph')} | set(re.findall(r'(?:src|href)="([\w/-]+\.(?:jpg|png))"', s))
+    if 'const FT={' in s: nomes |= {f'fotos/{k}.jpg' for k in bloco(s, 'const FT={')}
+    for n in sorted(nomes):
+        c = os.path.join(raiz, n)
+        if not os.path.exists(c): er.append(f'foto {n} não existe'); continue
+        with open(c, 'rb') as f: b = f.read()
+        inteira = (b[:3] == b'\xff\xd8\xff' and b'\xff\xd9' in b[-64:]) if n.endswith('.jpg') else b[:8] == b'\x89PNG\r\n\x1a\n'
+        if not inteira: er.append(f'foto {n} não é imagem ou veio cortada')
+    for k, p in P.items():
+        if p.get('viv') and p.get('ph'): er.append(f'{p["n"]}: foto de pessoa viva')
     return er
 
 def acima(P, k, v=None):
@@ -194,12 +216,14 @@ def elos(P, S, G):
 if __name__ == '__main__':
     s, P, M, S, Q = carrega(ARQ)
     er, al = confere(s, P, M, S, Q)
-    er += roteiro(s, P, S)
+    er += roteiro(s, P, S) + fotos(s, P)
+    tr = [k for k in S if so_trecho(S, k)]
     av = json.load(open(os.path.join(AQUI, 'avisos.json'), encoding='utf8'))
     for k, t in al:
         if k not in av: er.append(f'data a explicar [{k}]: {t}')
     velhos = [k for k in av if not k.startswith('_') and k not in dict(al)]
     print(f'{len(P)} pessoas, {len(S)} fontes, {len(al)} alertas de data ({sum(k in av for k, _ in al)} explicados)')
+    print(f'{len(tr)} fontes lidas só em trecho: {", ".join(tr) or "nenhuma"}')
     for k in velhos: print('aviso que já pode sair de avisos.json:', k)
     for e in er: print('ERRO', e)
     if '--elos' in sys.argv:
