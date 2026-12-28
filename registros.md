@@ -50,10 +50,23 @@ Busque pela cota com cinco dígitos, como PT/TT/TSO-IL/028/06321. Pelo nome, o p
 | 6321 | Andresa Jorge | 264 | 89 a 91 |
 | 4580 | Beatriz Fernandes | 266 | 104 a 106 |
 | 9417 | Briolanja Fernandes | 106 | fl. 16 e 17, arquivos m0029 e m0030 |
-| 4273 | Beatriz de Sousa | 124 | a localizar |
-| 11116 | Ana da Costa | 156 | a localizar |
-| 2304 | Catarina Favela | 156 | a localizar |
+| 4273 | Beatriz de Sousa | 124 | 25 e 26 (fl. 13) |
+| 11116 | Ana da Costa | 156 | 33 e 34 |
+| 2304 | Catarina Favela | 156 | 29 e 30 (fl. 15) |
+| 2552 | Jorge de Sousa | 40 | 24 e 25 (fl. 12v e 13) |
 | 7009 | Maria de Sousa | sem imagens | |
+
+## Arquivo Histórico Ultramarino (Projeto Resgate)
+
+| Cota atual | O quê |
+|---|---|
+| Ceará, cx. 8, doc. 504 | Certidão do casamento de Inez e Luís Gonçalves, 1763. Cota antiga: cx. 7, doc. 16, ou cx. 6, doc. 10 |
+| Ceará, cx. 2, doc. 83 | Moradores do Acaraú contra Sebastião de Sá, 1725. Traz assinaturas |
+| Ceará, cx. 4, doc. 252 | Intrigas de Sebastião de Sá contra o cura, 1745 |
+| Ceará, cx. 2, doc. 137 | Ouvidor Loureiro ainda em exercício no Acaraú, 1732 |
+| Pernambuco, cx. 88, doc. 7173 | Patente de Domingos da Cunha Linhares, 1759 |
+| Brasil geral, cx. 19, doc. 1721 | Papéis de serviço de Domingos da Cunha Linhares, 1765 |
+| Ceará, cx. 20, doc. 1148 | Diogo Álvares Linhares, patente, 1806 |
 
 ## Próximas consultas, na ordem
 

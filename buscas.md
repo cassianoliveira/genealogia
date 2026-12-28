@@ -165,6 +165,19 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - **Novos, com fonte local:** Seca Grande (1790), secas de 1915, 1919 e 1958, enchente de 1924, seca em Tamboril, peste em Lisboa.
 - **Deixados de fora:** seca de 1777, 1845 e 1932, porque o livro local diz que pouco afetaram a ribeira. Seca de 1823 a 1825, porque o texto não deixa claro se fala da ribeira ou da província.
 
+### Netas e neto de Branca Dias, Torre do Tombo (28/12/2026)
+
+- **Lido na imagem:** genealogias de Beatriz de Sousa (4273), Ana da Costa (11116), Catarina Favela (2304) e Jorge de Sousa (2552).
+- **Achou:** Jorge conheceu a avó Branca Dias e pôs a morte dela por volta de 1588 ou 1589. Confirma Inês Fernandes como mulher que foi do Leitão.
+- **Não achei:** pais de Branca ou de Diogo. Nenhum neto soube dizer.
+
+### Arquivo Histórico Ultramarino, pelo Digitarq (28/12/2026)
+
+- **Onde:** catálogo com 1.565 papéis baixado e cruzado com a árvore (1.459 do Ceará). Só as descrições; não há imagem ali.
+- **Achou:** certidão do casamento de Inez (Ceará, cx. 8, doc. 504), a mesma que o padre Sadoc citou com cota antiga; patente e serviços de Domingos da Cunha Linhares; petição de 1725 contra o coronel Sebastião de Sá; cartas do ouvidor Loureiro; Diogo Álvares Linhares, 1806.
+- **Não achei:** Vaz Carrasco, Araújo Costa, Silveira Dutra, Leitão, Menescal, Frota.
+- **Falta:** ver as imagens no Projeto Resgate (resgate.bn.gov.br). O site recusou a consulta daqui.
+
 ## Fila
 
 São duas filas, porque a mesma ligação pesa diferente em cada uma. Para refazer a conta: `python3 ferramentas/confere.py --elos`.
