@@ -212,7 +212,9 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - **Ganho:** três gerações novas acima dos irmãos Araújo Costa, com documento. Os pais de José e de Pedro passam de provável a provado.
 - **Folheado inteiro:** batismos de Louro de fevereiro de 1722 a setembro de 1731. **Não achei** o batismo de Manoel, o terceiro irmão. Pode ter nascido antes de 1722.
 - **Leitura em dúvida:** o mês de 1650 (outubro ou dezembro).
-- **Próximo:** batismo de Ângela de Sá e casamento de António de Campos com Maria de Sá, em Louro, antes de 1670 (Batismos 1612 a 1668, registro 1017968); Domingos da Costa em Lemenhe, por volta de 1650; Domingos de Araújo em Nine ou Viatodos, por volta de 1650.
+- **Freguesias vizinhas, mesmo dia:** São Pedro do Monte (casamento de 1613, batismo de 1623) e Lemenhe (casamento de 1645, batismo de 1654).
+- **Não achei:** o batismo de Ângela de Sá em Louro (folheado de 1636 a 1668, sem os anos perdidos entre folhas trocadas) nem o casamento de António de Campos com Maria de Sá.
+- **Próximo:** esse casamento, em Louro, antes de 1660. Para Nathália, o batismo de Dionísio Alves Linhares (1673) em Cossourado de Paredes de Coura: o livro é do Arquivo de Viana (PT/ADVCT/PRQ/PPCR04), e não achei imagem aberta.
 - **Meixomil e Cedros:** os livros de Meixomil (Porto) não têm imagem aberta no Digitarq. O portal dos Açores recusou o acesso automático; dá para abrir no navegador.
 
 ## Fila
