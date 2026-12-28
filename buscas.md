@@ -221,6 +221,29 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - **Próximo:** Para Nathália, o batismo de Dionísio Alves Linhares (1673) em Cossourado de Paredes de Coura: o livro é do Arquivo de Viana (PT/ADVCT/PRQ/PPCR04), e não achei imagem aberta.
 - **Meixomil e Cedros:** os livros de Meixomil (Porto) não têm imagem aberta no Digitarq. O portal dos Açores recusou o acesso automático; dá para abrir no navegador.
 
+### Inquirições de genere de Braga (28/12/2026, à tarde)
+
+São as investigações da família de quem ia ser padre. A ficha do arquivo dá os pais, e a busca lê a ficha inteira.
+
+- **Não achei** nenhum padre filho de um casal da nossa linha. Busquei os pares de pais dos ramos Araújo Costa e Costa e Sá, e vi os candidatos de Louro (49 fichas), Viatodos (31), Lemenhe (26), Monte de Fralães (6) e Nine (28; vi as 25 primeiras).
+- **Pista fraca:** Manoel da Costa Araújo, de Louro, 20/5/1783, filho de Francisco de Araújo e Maria da Costa (registro 1358802). O pai pode ser Francisco, irmão de José e Pedro, batizado em 1728. Os nomes são comuns: só o processo ou o casamento dos pais resolve.
+- **Mendes de Vasconcelos:** há um Mateus Mendes de Vasconcelos Alvim em Refojos de Basto, 11/5/1707, filho de Antônio Leite Pereira e Maria Joana Osório de Vasconcelos (registro 1355333). Não é o nosso, batizado em 1706. Mostra que o nome já existia em Refojos, de onde o capitão se dizia natural.
+- **Linhares:** nenhuma ficha com os pais de Dionísio Alves Linhares nem de Félix da Cunha Linhares. De 42 fichas de Cossourado, vi as 25 primeiras.
+- **Brasil:** nenhuma ficha com Ceará. Pernambuco tem 15 e Maranhão, 4: nada nosso.
+- **Os processos não têm imagem aberta.** A cópia se pede ao arquivo.
+
+### Casamentos de Louro, 1736 a 1781 (registro 1017981)
+
+- **Achei** duas irmãs de José e Pedro: Benta (1742) e Helena (1743). As duas chamam o pai de defunto, o que combina com o óbito de 25/11/1736.
+- **Correção:** a criança de 15/4/1721 é Helena, e não Ana, como eu tinha lido.
+- **Lidas:** imagens 2 a 50, menos a 15 (abril de 1736 a abril de 1760). Não achei o casamento de Francisco.
+
+### OpenTree, opentree.earth (28/12/2026)
+
+- Busquei Branca Dias, Diogo Fernandes, Arnau de Holanda, Pedro de Araújo Costa, Linhares e Cavalcanti: zero em todos.
+- O acervo não tem coleção do Brasil nem de Portugal. São 177 mil nomes, quase todos da Holanda, de Nova York e da Austrália, a maioria do século 19.
+- Voltar quando entrar arquivo brasileiro ou português.
+
 ## Fila
 
 São duas filas, porque a mesma ligação pesa diferente em cada uma. Para refazer a conta: `python3 ferramentas/confere.py --elos`.

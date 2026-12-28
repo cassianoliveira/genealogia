@@ -41,6 +41,8 @@ As imagens abrem de graça em pesquisa.adb.uminho.pt. O número da última colun
 | Viatodos, Batismos 1672 a 1718 | 18v | 19 | Pedro (de Araújo Costa, pai), 30/3/1681 | 1018879 |
 | Louro, Óbitos 1610 a 1669 | sem número visível | 26 | Maria de Sá, mulher de António Campos, de Estrufe, 25/3/1661 | 1017985 |
 | Louro, Óbitos 1669 a 1694 | sem número visível | 10 | António de Campos, de Estrufe, 30/3/1676 | 1017986 |
+| Louro, Casamentos 1736 a 1781 | 15v | 18 | Benta de Sá, filha de Pedro de Araújo, já defunto, e Maria de Sá, com Manoel de Araújo, 24/12/1742 | 1017981 |
+| Louro, Casamentos 1736 a 1781 | 16v | 19 | Helena de Araújo de Sá, filha dos mesmos, com Manoel de Sousa de Oliveira, 15/4/1743 | 1017981 |
 | Louro, Óbitos 1694 a 1737 | sem número visível | 78 | Pedro de Araújo, de Estrufe, 25/11/1736. Não nomeia a mulher | 1017987 |
 | Louro, Óbitos 1694 a 1737 | sem número visível | 77 | Domingos [da Cos]ta, viúvo, de Estrufe, 10/7/1736. Papel rasgado, identificação em dúvida | 1017987 |
 | Louro, Óbitos 1694 a 1737 | sem número visível | 61 | Ana Gomes, mulher de Domingos da Costa, de Estrufe, 9/9/1724. Segundo casamento ou homônimo | 1017987 |
@@ -53,7 +55,7 @@ As imagens abrem de graça em pesquisa.adb.uminho.pt. O número da última colun
 | Louro, Batismos 1705 a 1743 | 39 | 40 | Francisco, o primeiro, 20/8/1716 | 1017971 |
 | Louro, Batismos 1705 a 1743 | 45 | 46 | Maria, 4/3/1718. Padrinho Domingos de Araújo, de Camposinhos | 1017971 |
 | Louro, Batismos 1705 a 1743 | 52 | 53 | Benta, 4/11/1719 | 1017971 |
-| Louro, Batismos 1705 a 1743 | 62 e 62v | 60 e 61 | Ana, 15/4/1721. Padrinho Matias, filho de Domingos de Araújo e Maria da Costa, de Viatodos | 1017971 |
+| Louro, Batismos 1705 a 1743 | 62 e 62v | 60 e 61 | Helena (escrito "Ilena"), 15/4/1721, batizada em 19/4. Padrinho Matias, filho de Domingos de Araújo e Maria da Costa, de Viatodos | 1017971 |
 | Louro, Batismos 1705 a 1743 | 69 | 67 | Pedro de Araújo Costa, nascido em 24/3/1723, batizado em 29/3 | 1017971 |
 | Louro, Batismos 1705 a 1743 | 74 e 74v | 72 e 73 | José de Araújo Costa, nascido em 30/6/1724, batizado em 9/7. Muito apagado | 1017971 |
 | Louro, Batismos 1705 a 1743 | 84v | 83 | Francisco, irmão deles, nascido em 10/2/1728 | 1017971 |
