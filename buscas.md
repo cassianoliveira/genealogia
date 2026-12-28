@@ -206,6 +206,15 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - **Achou:** nomes inteiros de João Carneiro da Costa e Teresa de Jesus Vasconcelos, que estavam cortados na árvore do FamilySearch, e os pais dos dois.
 - **Pista:** Manoel de Araújo Costa (1799) casou em 9/2/1863 com Raimunda Francisca do Nascimento. Pode desfazer a filiação de Manuel de Araújo Costa Júnior que está na árvore. Falta o termo.
 
+### Arquivo Distrital de Braga, livros de Louro e Viatodos (28/12/2026)
+
+- **Achou:** nove termos, listados com folha em `registros.md`. Entre eles o batismo de Pedro de Araújo Costa (1723), que o padre Sadoc não localizou, e os casamentos dos avós dele, de 1677 e 1678.
+- **Ganho:** três gerações novas acima dos irmãos Araújo Costa, com documento. Os pais de José e de Pedro passam de provável a provado.
+- **Folheado inteiro:** batismos de Louro de fevereiro de 1722 a setembro de 1731. **Não achei** o batismo de Manoel, o terceiro irmão. Pode ter nascido antes de 1722.
+- **Leitura em dúvida:** o mês de 1650 (outubro ou dezembro).
+- **Próximo:** batismo de Ângela de Sá e casamento de António de Campos com Maria de Sá, em Louro, antes de 1670 (Batismos 1612 a 1668, registro 1017968); Domingos da Costa em Lemenhe, por volta de 1650; Domingos de Araújo em Nine ou Viatodos, por volta de 1650.
+- **Meixomil e Cedros:** os livros de Meixomil (Porto) não têm imagem aberta no Digitarq. O portal dos Açores recusou o acesso automático; dá para abrir no navegador.
+
 ## Fila
 
 São duas filas, porque a mesma ligação pesa diferente em cada uma. Para refazer a conta: `python3 ferramentas/confere.py --elos`.

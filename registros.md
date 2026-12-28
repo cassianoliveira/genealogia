@@ -25,13 +25,27 @@ Nome sai errado no índice; livro, folha, termo e imagem quase nunca. Antes de r
 | Bela Cruz, casamentos, 1942 a 1953 | termo 355 | 99 | José Milton e Maria Nice, 1946 | Vizinhos do termo 355 |
 | Tamboril, casamentos, set/1894 a abr/1913 (370 imagens) | termo 31 | 206 | Caetano e Aurélia, 1906 | Termos 30 e 32: o outro casamento do mesmo dia |
 
+### Lidos na imagem, Arquivo Distrital de Braga (28/12/2026)
+
+As imagens abrem de graça em pesquisa.adb.uminho.pt. O número da última coluna completa o endereço `https://pesquisa.adb.uminho.pt/descriptions/`.
+
+| Livro | Folha | Imagem | Termo | Registro |
+|---|---|---|---|---|
+| Viatodos, Casamentos 1613 a 1672 | 88 | 17 | Tomé da Costa e Maria Martins, dia 2, outubro ou dezembro de 1650 | 1018890 |
+| Viatodos, Casamentos 1672 a 1741 | 98v | 5 | Domingos de Araújo e Maria da Costa, 7/8/1678 | 1018891 |
+| Viatodos, Batismos 1672 a 1718 | 18v | 19 | Pedro (de Araújo Costa, pai), 30/3/1681 | 1018879 |
+| Louro, Casamentos 1669 a 1690 | 53v | 13 | Domingos da Costa e Ângela de Sá, 7/4/1677 | 1017979 |
+| Louro, Batismos 1669 a 1687 | sem número visível | 42 | Maria (da Costa e Sá), 14/4/1686 | 1017969 |
+| Louro, Casamentos 1687 a 1735 | 81 e 81v | 33 e 34 | Pedro de Araújo e Maria da Costa de Sá, 2/1/1714 | 1017980 |
+| Louro, Batismos 1705 a 1743 | 69 | 67 | Pedro de Araújo Costa, nascido em 24/3/1723, batizado em 29/3 | 1017971 |
+| Louro, Batismos 1705 a 1743 | 74 e 74v | 72 e 73 | José de Araújo Costa, nascido em 30/6/1724, batizado em 9/7. Muito apagado | 1017971 |
+| Louro, Batismos 1705 a 1743 | 84v | 83 | Francisco, irmão deles, nascido em 10/2/1728 | 1017971 |
+
 ### Termos transcritos por Vicente Freitas, com folha (falta ver a imagem)
 
 | Livro | Folha | Termo |
 |---|---|---|
 | Meixomil, Livro Misto nº 2, 1652 a 1707 | 108 | Casamento de Domingos Velho e Maria Ferreira, 7/1/1683 |
-| Santa Lucrécia de Louro, Livro Misto nº 3 | 81 | Casamento de Pedro de Araújo e Maria da Costa e Sá, 1714 |
-| Santa Lucrécia de Louro, Livro Misto nº 4 | 74 | Batismo de José de Araújo Costa, 9/7/1724 |
 | Sobral, casamentos, 1742 a 1779 | 86v | Matheus Mendes e Maria Ferreira Pinto, 19/9/1743 |
 | Acaraú, casamentos, 1741 a 1769 | 104v | José de Araújo Costa e Brites de Vasconcelos, 31/7/1747 |
 | Sobral, óbitos, Livro 3 | 5 | Manoel Vaz Carrasco, 23/11/1753 |
