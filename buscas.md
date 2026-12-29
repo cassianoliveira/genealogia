@@ -377,3 +377,12 @@ Lançados no site no mesmo dia.
 - **Mário Domingues Lousada:** eleito prefeito de Bela Cruz em 3/10/1958, pela UDN, com 1.657 votos.
 - **Pista:** Francisco das Chagas Silveira, vereador eleito em Acaraú em 1947, pela UDN, com 912 votos. O nome é o de um filho de José Lopes, nascido em 1900, mas só o nome e o lugar combinam.
 - João Rodrigues da Fonseca Filho não aparece nas três eleições.
+
+### A foto da prefeitura e a campanha de 1982 (29/12/2026)
+
+- **Foto:** Biblioteca IBGE, registro 34238, sem data. No muro: "Biel nº 1678" e "Vanúsia 16".
+- **Biel:** Gabriel de Assis Vasconcelos, segundo Cassiano. Nas planilhas do TRE-CE: vereador eleito em 1970 (Arena, 221 votos), vice na chapa eleita de Raimundo Jovino em 1972 (Arena 2) e vereador eleito em 1982 (PDS, 501 votos). Fora das listas de 1958, 1962, 1966, 1976 e das municipais de 1988 em diante. Que seja a mesma pessoa vem do nome e da cidade.
+- **Data provável, 1982:** nesse ano os vereadores do PDS tinham quatro dígitos começando em 1 (visto em Fortaleza e Baturité); em 1988 já eram cinco. A lista de Bela Cruz não traz números, então o 1678 não está provado.
+- **Vanúsia 16:** relato da família: quis ser candidata a prefeita em 1982 e não pôde, por ser mulher do prefeito Júlio França; entrou Gerardo Wilson. Falta documento: ata da convenção do PDS ou processo de registro no TRE-CE.
+- **José Milton em 1976:** derrotado pela Arena 2, 1.372 votos contra 2.579 de Júlio França.
+- **1988:** Vanúsia eleita vice-prefeita na chapa de Júlio França (número 25, 5.113 votos).
