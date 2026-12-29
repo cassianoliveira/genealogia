@@ -504,7 +504,7 @@ function openP(id){
   h+=bars(lv(p));if(p.ev)h+='<span class="evb '+p.ev+'">'+EVLP[p.ev]+'</span> ';
   if(g)h+='<span class="dlb">'+(g===1?"Branca Dias, geração I":"descendente de Branca Dias, geração "+roman(g))+'</span>';
   const par=[p.f,p.m].filter(Boolean);if(par.length)h+='<h4>PAIS</h4><p>'+[["f",p.f],["m",p.m]].filter(a=>a[1]).map(a=>plink(a[1])+' '+pgt(passo(id,a[0]))).join("<br>")+'</p>';
-  const cd=cadeia(ROOT,id);if(cd&&cd.g!=="provado")h+='<p class="cad">Ligação com '+esc(P[ROOT].sh||P[ROOT].n)+': '+pgt(cd.g)+'<br><small>passo mais fraco: '+esc(P[cd.c].sh||P[cd.c].n)+' → '+esc(P[cd.x].sh||P[cd.x].n)+'</small></p>';
+  const cd=cadeia(ROOT,id);if(cd)h+='<p class="cad">Ligação com '+esc(P[ROOT].sh||P[ROOT].n)+': '+pgt(cd.g)+(cd.g==="provado"?'':'<br><small>passo mais fraco: '+esc(P[cd.c].sh||P[cd.c].n)+' → '+esc(P[cd.x].sh||P[cd.x].n)+'</small>')+'</p>';
   if(p.sp.length){h+='<h4>'+(p.sp.length>1?"CASAMENTOS":"CASAMENTO")+'</h4>';for(const m of p.sp){const o=m[0]===id?m[1]:m[0];h+='<p>'+(m[6]?"com ":"⚭ ")+plink(o)+(m[3]?", "+esc(m[3]):"")+(m[4]?", "+esc(PL[m[4]][0]):"")+srcl(m[5])+'</p>'}}
   if(p.kids.length)h+='<h4>FILHOS NESTA ÁRVORE</h4><p>'+p.kids.map(plink).join("<br>")+'</p>';
   const sib=new Set();for(const q of par)P[q].kids.forEach(k=>k!==id&&sib.add(k));if(sib.size)h+='<h4>IRMÃOS NESTA ÁRVORE</h4><p>'+[...sib].map(plink).join("<br>")+'</p>';
