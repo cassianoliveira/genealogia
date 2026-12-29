@@ -77,6 +77,8 @@ As imagens abrem de graça em pesquisa.adb.uminho.pt. O número da última colun
 
 ## Registro civil
 
+**Acaraú, Livro 5 de nascimentos, fl. 160:** João Lopes Sobrinho, 5/11/1889, em certidão de 2/8/1918 (habilitações de 1923, caixa 69, pacotilha 8, imagem 380). Os irmãos devem estar nas folhas vizinhas.
+
 | Livro | Número | Quem | O que o número abre |
 |---|---|---|---|
 | Bela Cruz, 1º Ofício, casamentos, Livro 5, fl. 136 | termo 793 | José Milton e Maria Nice, 1946 | Mesmo casal do termo religioso 355 |

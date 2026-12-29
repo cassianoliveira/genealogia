@@ -11,8 +11,8 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | Maria Nice da Silveira | Sílvio Opério e Maria José | provado | Casamentos civil e religioso de 1946 | |
 | Honorina Louzada | Francisco Domingues e Maria | provado | Casamento religioso de 1924 | |
 | Maria José da Silveira | José Lopes e Maria Filomena | provado (era provável) | Casamento religioso de 1919, Acaraú, lido na imagem | |
-| **Maria Filomena da Silveira** | Diogo Lopes de Araújo de Maria | provável (novo na árvore) | Vicente Freitas; registros civis de filhos (1889 e 1917) | Imagem de 1889 e casamento de 12/10/1884, Acaraú |
-| **Maria Filomena da Silveira** | Maria Filomena de Araújo | em conflito (estava "provável") | Vicente Freitas dá Maria Filomena de Araújo; o registro de 1889 dá Maria Benvinda da Conceição | Imagem de 1889 e casamento de 12/10/1884, Acaraú |
+| **Maria Filomena da Silveira** | Diogo Lopes de Araújo de Maria | provável (novo na árvore) | Vicente Freitas; certidão de 1918 e índices de outros filhos | Casamento de 12/10/1884, Acaraú |
+| **Maria Filomena da Silveira** | Maria Filomena de Araújo | em conflito (estava "provável") | Vicente Freitas dá Maria Filomena de Araújo; a certidão de 1918 dá Maria Benvinda da Conceição, que era mulher de Galdino Lopes (batismo de 1865), sogro de José Lopes no primeiro casamento | Casamento de 12/10/1884, livro de Acaraú bloqueado: pedido à Diocese de Sobral |
 | Diogo Lopes de Araújo de Maria | Raimundo Lopes de Araújo Costa e Ignácia Maria de Jesus | provado (novos na árvore) | Casamento de 18/9/1865, lido na imagem | |
 | Maria Filomena de Araújo | Vicente Lopes e Angélica | provado (nova na árvore) | O mesmo termo de 1865 | |
 | **Maria Zuila Neves Monteiro** | Antonio da Costa Monteiro e Maria Iza | sem papel | Perfil do FamilySearch | Nascimento, casamento ou óbito dela |
@@ -22,7 +22,7 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | Raymundo Nonato da Silveira | João Pedro e Caetana (ou Constança) | sem papel | FamilySearch. A dispensa de 1919 (terceiro grau igual) combina, sem provar | Batismo dele, c. 1857, ou casamento, antes de 1890 |
 | João Pedro da Silveira | José da Silveira Dutra e Francisca de Araújo Costa | provado (era sem papel) | Casamento de 1856, lido na imagem | |
 | Caetana Bernardina de Araújo | Bernardino e Maria do Livramento | provado (era sem papel) | O mesmo termo de 1856 | Confirmar que Caetana e Constança são a mesma pessoa |
-| **José Lopes da Silveira** | Vicente Lopes e Angélica | provável | Nicodemos Araújo e outros livros | Batismo de 1854 ou casamento de 12/10/1884, em Acaraú |
+| José Lopes da Silveira | Vicente Lopes e Angélica | provado (era provável) | Certidão de nascimento do filho João, pedida por ele em 1918, lida na imagem | |
 | Angélica Maria de Jesus | José da Silveira Dutra e Francisca de Araújo Costa | provado (era provável) | Casamento de 1844, lido na imagem | |
 | Vicente Lopes de Araújo Costa | Diogo Lopes | provado (era provável) | Batismo de 7/9/1822, lido na imagem. O termo de 1844 não nomeia o pai | |
 | Vicente Lopes de Araújo Costa | Maria Egipcíaca (Siciaca) da Fonseca | provado (era provável) | Casamento de 1844, que o chama filho natural dela | |

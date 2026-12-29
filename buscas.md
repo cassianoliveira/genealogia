@@ -309,7 +309,7 @@ Os três últimos cobrem três gerações seguidas de Nathália. Segunda leva: 2
 
 
 0. Batismo de João de Oliveira Araújo, Acaraú, por volta de 1881, folheando os livros: é o que falta para provar os pais. Depois, óbito de Innocencia em Floriano Peixoto ou Boca do Acre (AM), 1913 a 1924, e as caixas do cartório de 1910 a 1919 com a busca por texto.
-1. José Lopes da Silveira: casamento de 12/10/1884 e batismo de 1854, folheando os livros de Acaraú. É o elo próximo sem prova no caminho mais curto de Cassiano.
+1. Casamento de José Lopes da Silveira e Maria Filomena, 12/10/1884: decide a mãe dela. Pedir à Diocese de Sobral. Os pais dele já estão provados pela certidão de 1918.
 2. Casamento de Victal Raimundo e Teresa Maria de Jesus (Sobral, 16/2/1832, segundo a árvore), para saber se ela era Gomes Parente.
 3. Maria da Penha Menescal: casamento de 31/7/1865 e batismo de 1845, livros de Sobral. É o primeiro elo sem prova do lado de Nathália.
 4. Batismo de Raymundo Nonato da Silveira, c. 1857, Acaraú ou Santa Cruz.
@@ -352,3 +352,17 @@ Os achados entraram no site no mesmo dia, com os elos incertos como "provável".
 | FamilySearch, imagem (3:1:33SQ-GBC2-VST) | Casamento dos pais atribuídos a Maria Filomena da Silveira | achou | imagem | Lagoa do Mato, 18/9/1865: Diogo Lopes de Araújo de Maria, filho de Raimundo Lopes de Araújo Costa e Ignácia Maria de Jesus, com Maria Filomena de Araújo, filha de Vicente Lopes de Araújo Costa e Angélica Francisca da Penha. O livro diz 1875 |
 | FamilySearch, ficha KCWQ-PFM | Avós maternos nos registros dos filhos dela | achou | título da fonte e índice | 1889: Diogo Lopes de Maria e Maria Benvinda da Conceição. 1917: Diogo Lopes e "Maria Bervia da Conceição". O nome da mãe diverge do livro. Falta ler as imagens |
 | FamilySearch | Casamento de José Lopes e Maria Filomena, 12/10/1884 | não localizado | | Não está entre as 22 fontes da ficha dela. Procurar no livro de Acaraú |
+
+### A mãe de Filó e o casamento de 1884 (29/12/2026, à tarde)
+
+Lançados no site no mesmo dia.
+
+| Onde | O que procurei | Resultado | Lido em | Observação |
+|---|---|---|---|---|
+| FamilySearch, imagem (3:1:3Q9M-C339-LQDK) | Nascimento de João Lopes Sobrinho, 5/11/1889 | achou | imagem | Certidão passada em Acaraú em 2/8/1918, a pedido de José Lopes da Silveira, do Livro 5, fl. 160. Está nas habilitações de casamento de 1923, caixa 69, pacotilha 8, imagem 380 de 1.227. Avós paternos: Vicente Lopes de Araújo Costa e Angélica Francisca da Silveira. Maternos: Diogo Lopes de Maria e Maria Benvinda da Conceição. Diz que os pais casaram em Santa Cruz |
+| FamilySearch, registro civil (6V47-RKV3, 6V4W-4KVX, 6V47-RKJT) | Outros filhos do casal | achou | índice | Dão a mesma avó materna, com o nome mal lido. A imagem só abre em centro ou biblioteca afiliada. José Prisco Ribeiro e um Raimundo Ribeiro aparecem na certidão de João e no registro de 6V47-RKV3: devem ter sido registrados na mesma ocasião, então contam como uma origem |
+| FamilySearch, imagem (3:1:33S7-8BZP-WQK) | Batismo de Maria, Acaraú, 1865 | achou | imagem | Filha legítima de Galdino Lopes de Araújo Costa e Maria Benvinda da Conceição, nascida em 25/11/1864. Imagem 16 de 214 |
+| FamilySearch, Matrimônios out/1876 a nov/1885, Acaraú | Casamento de 12/10/1884 | bloqueado | | "Imagem com restrição" na abertura do livro e em outra página pedida. Tentar em centro da FamilySearch ou pedir à Diocese de Sobral |
+| FamilySearch, índice | O mesmo casamento, pelos noivos | zero sem controle | índice | Nenhum casamento de Acaraú dessa época apareceu, nem com outros sobrenomes: o livro não parece indexado |
+
+**Hipótese:** Maria Benvinda era mulher de Galdino, e a filha deles, Benvinda, foi a primeira mulher de José Lopes, segundo Vicente Freitas (que chama a mãe de Maria Raimunda). José Lopes ou o escrivão pode ter trocado as duas sogras. Não está provado: a nota segue "em conflito".
