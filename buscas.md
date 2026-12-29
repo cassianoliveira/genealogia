@@ -283,7 +283,7 @@ Quantos antepassados se perdem se a ligação cair. Dos 200 de Cassiano, só 16 
 
 ### Fila de Branca Dias
 
-**Topo: os quatro elos comuns.** Os sete caminhos (seis de Cassiano, um de Nathália) passam por eles (em 29/12/2026 surgiu um oitavo, pela mãe atribuída a Filó, que está em conflito e não conta), e os livros parecem repetir só Borges da Fonseca.
+**Topo: os quatro elos comuns.** Os oito caminhos (sete de Cassiano, um de Nathália) passam por eles (o sétimo de Cassiano entrou em 29/12/2026, pela mãe da Filó), e os livros parecem repetir só Borges da Fonseca.
 
 | Elo | O que pode decidir | Onde |
 |---|---|---|
@@ -298,7 +298,7 @@ Não se sabe se esses documentos sobreviveram.
 
 | Nº | Ano | Inventariado | Inventariante | O que pode provar |
 |---|---|---|---|---|
-| 225 | 1792 | José de Araújo Costa (Cap.) | Beatriz de Vasconcelos | Diogo Lopes, filho de José e Brites: cinco dos seis caminhos de Cassiano |
+| 225 | 1792 | José de Araújo Costa (Cap.) | Beatriz de Vasconcelos | Diogo Lopes, filho de José e Brites: seis dos sete caminhos de Cassiano |
 | 452 | 1819 | Francisco de Araújo Costa | Rita Maria de Vasconcelos | Maria do Carmo Araújo, filha dos dois |
 | 252 | 1795 | Joaquim dos Reis Gomes | Antônia Maria do Espírito Santo | Rita, filha dos dois |
 | 327 | 1802 | Inês Madeira de Vasconcelos | Antônio Álvares Linhares | Antônia, filha de Inez; resolve a dúvida da mãe aos 51 anos |
