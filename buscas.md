@@ -321,3 +321,23 @@ Os três últimos cobrem três gerações seguidas de Nathália. Segunda leva: 2
   3. António Dias, mercador, 40 anos, natural de Ponte de Lima, preso em 11/6/1556, filho de Afonso Dias e Beatriz Fernandes.
 - **O que procurar:** menções a Violante, Pedro, Branca ou Isabel Dias, António Afonso, Diogo e Jorge Fernandes; nomes judaicos de pais e avós.
 - **Cuidado:** Dias e Isabel são nomes comuns. Só vale parentesco dito no documento.
+
+## Buscas de 29/12/2026: Maria Celsa, João Rodrigues, Pedro Figueiredo, Antonio Monteiro e Maria Filomena
+
+Os achados entraram no site no mesmo dia, com os elos incertos como "provável". Nada foi alterado no FamilySearch.
+
+| Onde | O que procurei | Resultado | Lido em | Observação |
+|---|---|---|---|---|
+| FamilySearch, registro civil (1:1:X9YW-L6LP) | Casamento de Maria Celsa Monteiro, Canindé, 1/5/1911 | achou | índice | Ela com 23 anos, filha de Antonio Alves Monteiro e Anna Maria de Oliveira. Sogros: major Joaquim José de Andrade e Maria Joaquina de Andrade |
+| FamilySearch, imagem (3:1:33S7-9PSC-SVP) | Casamento religioso do mesmo casal, Canindé, 1/5/1911 | achou | imagem | Não nomeia os pais |
+| FamilySearch, ficha LV9J-ZZK | Datas de Maria Celsa | achou | ficha | 11/10/1887, Itatira, a 9/11/1987, Fortaleza. Motivos: "vi num livro de família" e "eu lembro". O batismo de 1885 anexado diverge do ano |
+| FamilySearch, registro civil (6V42-M93H, 6V4K-PW5M, 6V4K-TW9L) | Nascimentos de filhos de Antonio da Costa Monteiro, Marco, 1922 a 1928 | achou | índice | Joaquim Monteiro dos Santos e Angélica Monteiro da Costa aparecem nos três, ao lado dos avós maternos. O índice não diz o papel deles |
+| FamilySearch, imagem (1:1:XSFV-FN1M) | Casamento de Antonio e Maria Isa Neves, Marco, 12/8/1911 | achou | imagem | Não nomeia os pais |
+| FamilySearch, registros da Igreja (6FDG-7GB8) | Batismo de 1/1/1907, pai Antonio da Costa Monteiro | achou | índice | Mãe Maria Izabel Neves, antes do casamento de 1911. Falta saber se é outra esposa ou homônimo |
+| FamilySearch, registros da Igreja (6621-1SW5 e 6621-PRLJ) | Filhos de João Rodrigues da Fonseca e Maria Bezerra | achou | índice | Paulo Wanderillo (13/4/1917) e Cyra (1/6/1918), Lavras da Mangabeira |
+| FamilySearch, ficha L14H-25B | Pais e datas de João Rodrigues da Fonseca Filho | não achei | ficha | Sem datas e sem pais |
+| Blog Lavras da Mangabeira | João Rodrigues da Fonseca Filho | achou | texto | Vereador na lista de 1916 a 1920. Um major João Rodrigues da Fonseca foi nomeado em 1905 |
+| FamilySearch, registros | Pedro Figueiredo com Antônia Bezerra, Aurora | zero sem controle | índice | Um candidato sem prova: Pedro, nascido em 2/3/1894, Aurora, filho de Francisco Bernardo de Figueiredo e Bárbara Maria do Espírito Santo |
+| FamilySearch, imagem (3:1:33SQ-GBC2-VST) | Casamento dos pais atribuídos a Maria Filomena da Silveira | achou | imagem | Lagoa do Mato, 18/9/1865: Diogo Lopes de Araújo de Maria, filho de Raimundo Lopes de Araújo Costa e Ignácia Maria de Jesus, com Maria Filomena de Araújo, filha de Vicente Lopes de Araújo Costa e Angélica Francisca da Penha. O livro diz 1875 |
+| FamilySearch, ficha KCWQ-PFM | Avós maternos nos registros dos filhos dela | achou | título da fonte e índice | 1889: Diogo Lopes de Maria e Maria Benvinda da Conceição. 1917: Diogo Lopes e "Maria Bervia da Conceição". O nome da mãe diverge do livro. Falta ler as imagens |
+| FamilySearch | Casamento de José Lopes e Maria Filomena, 12/10/1884 | não localizado | | Não está entre as 22 fontes da ficha dela. Procurar no livro de Acaraú |

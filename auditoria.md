@@ -11,7 +11,11 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | Maria Nice da Silveira | Sílvio Opério e Maria José | provado | Casamentos civil e religioso de 1946 | |
 | Honorina Louzada | Francisco Domingues e Maria | provado | Casamento religioso de 1924 | |
 | Maria José da Silveira | José Lopes e Maria Filomena | provado (era provável) | Casamento religioso de 1919, Acaraú, lido na imagem | |
+| **Maria Filomena da Silveira** | Diogo Lopes de Araújo de Maria e Maria Filomena de Araújo | provável (novos na árvore) | Vicente Freitas; registros civis de filhos (1889 e 1917). O de 1889 dá outra mãe, Maria Benvinda da Conceição | Imagem de 1889 e casamento de 12/10/1884, Acaraú |
+| Diogo Lopes de Araújo de Maria | Raimundo Lopes de Araújo Costa e Ignácia Maria de Jesus | provado (novos na árvore) | Casamento de 18/9/1865, lido na imagem | |
+| Maria Filomena de Araújo | Vicente Lopes e Angélica | provado (nova na árvore) | O mesmo termo de 1865 | |
 | **Maria Zuila Neves Monteiro** | Antonio da Costa Monteiro e Maria Iza | sem papel | Perfil do FamilySearch | Nascimento, casamento ou óbito dela |
+| Antonio da Costa Monteiro | Joaquim Monteiro dos Santos e Angélica Monteiro da Costa | provável (novos na árvore) | Índice de três nascimentos de filhos, Marco, 1922 a 1928 | Ler a imagem de uma das certidões |
 | **Manoel Olímpio Rios Moreira** | Francisco Inácio e Maria da Conceição | sem papel | Perfil do FamilySearch sem fonte | Nascimento, casamento ou óbito dele |
 | Sílvio Opério da Silveira | Raymundo Nonato e Maria Luiza | provado (era sem papel) | Batismo de 1894 e casamento religioso de 1919, lidos na imagem | |
 | Raymundo Nonato da Silveira | João Pedro e Caetana (ou Constança) | sem papel | FamilySearch. A dispensa de 1919 (terceiro grau igual) combina, sem provar | Batismo dele, c. 1857, ou casamento, antes de 1890 |
@@ -39,6 +43,7 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | Caetano Pinheiro Leitão | Miguel Caetano e Victalina | provado (era sem papel) | Batismo de 20/3/1871, Tamboril, lido na imagem | |
 | Manuel Leiria de Andrade Júnior | Manuel e Maria Celsa | provado | A mesma certidão de 1959 | |
 | Manuel Leiria de Andrade | Joaquim José e Maria Joaquina | provável (estava "provado") | Biografias e Genealogia Sobralense | Batismo de 1889 |
+| Maria Celsa de Andrade | Antonio Alves Monteiro e Anna Maria de Oliveira | provável (novos na árvore) | Índice do casamento civil, Canindé, 1/5/1911 | Ler a imagem do registro |
 | **Murilo Bezerra Rodrigues** | João e Maria | sem papel (estava "provado") | Blog da Família Bezerra | Nascimento ou casamento dele |
 | Antônia Bezerra de Figueiredo | Raimundo Nonato e Vicência | sem papel (estava "provado") | Blog da Família Bezerra | Batismo ou casamento dela |
 
