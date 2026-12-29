@@ -386,3 +386,11 @@ Lançados no site no mesmo dia.
 - **Vanúsia 16:** relato da família: quis ser candidata a prefeita em 1982 e não pôde, por ser mulher do prefeito Júlio França; entrou Gerardo Wilson. Falta documento: ata da convenção do PDS ou processo de registro no TRE-CE.
 - **José Milton em 1976:** derrotado pela Arena 2, 1.372 votos contra 2.579 de Júlio França.
 - **1988:** Vanúsia eleita vice-prefeita na chapa de Júlio França (número 25, 5.113 votos).
+
+### Irmãos e filhos sem ficha (29/12/2026, à noite)
+
+- **O que entrou:** 417 nomes de irmãos e filhos, em 70 listas (`OC`, no `index.html`). Aparecem na ficha e não criam cartão no leque.
+- **De onde:** Vicente Freitas (p. 223 a 340) para Araújo Costa, Lopes, Fonteles, Vasconcelos, Dutra, Carneiro e Vaz Carrasco; livros paroquiais de Louro para os irmãos de José e Pedro; FamilySearch para os demais, sem documento conferido.
+- **Ficaram de fora, no FamilySearch:** Maria Neves Monteiro (1900), porque Maria Iza teria 10 anos; José (1878) e Fernando Domingues Regadas (1894), nascidos depois da morte da mãe atribuída, em 1864; João Rodrigues de Araújo (1815), porque Diogo Lopes Júnior teria 15 anos; Jesuína Frota Nogueira (1825), porque Francisca Ponte teria 5; Marcolino (1851 a 1855), nascido depois da morte do pai; e fichas repetidas.
+- **A conferir:** Raimundo Ocel (1881), quando Maria Luiza de Araújo teria 11 anos.
+- **Pistas de pais ainda sem ficha aqui, só na árvore colaborativa:** Florêncio Moreira Fontenelle e Teresa Maria de Jesus, pais de Joaquim Francisco Moreira; Vicente Alvares Magalhães e Maria Rodrigues de Mesquita, pais de Antonio Alves Monteiro; Antônio da Costa Pinheiro e Isabel Caetana Martins, pais de Victal; Sebastião Martins Leitão, pai de Caetano Martins Leitão.

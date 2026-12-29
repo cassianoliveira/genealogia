@@ -11,13 +11,14 @@ a de Branca Dias (quantos caminhos passam pelo elo) e a da árvore inteira
 (quantos antepassados se perdem se o elo cair).
 Precisa do Node, só para ler os dados que estão dentro da página.
 """
-import json, os, re, subprocess, sys
+import datetime, json, os, re, subprocess, sys
 from collections import Counter
 AQUI = os.path.dirname(os.path.abspath(__file__))
 args = [a for a in sys.argv[1:] if not a.startswith('--')]
 ARQ = args[0] if args else os.path.join(AQUI, '..', 'index.html')
 RAIZES = {'ca': 'Cassiano', 'nt': 'Nathália'}
 TRONCO = 'bd'
+ANO = datetime.date.today().year
 NOTAS = ('provado', 'certo', 'provável', 'família', 'conflito', 'pista')
 
 def bloco(s, cab):
@@ -101,6 +102,21 @@ def confere(s, P, M, S, Q):
     for q in Q:
         for z in q['p']:
             if z not in P: er.append(f'pergunta "{q["t"]}": {z} não existe')
+    if 'const OC=[' in s:
+        for f, m, rs, zs in bloco(s, 'const OC=['):
+            for z in (f, m):
+                if z and z not in P: er.append(f'lista de filhos: {z} não existe')
+            for r in rs:
+                if r not in S: er.append(f'lista de filhos de {f}: fonte {r} não existe')
+            for n, a in zs:
+                an = [int(x) for x in re.findall(r'\d{4}', a)]; mae, pai = y(m, 'dy') if m else None, y(f, 'dy') if f else None
+                nasc = an[0] if an and not a.startswith('–') else None
+                if nasc and '–' not in a and nasc >= ANO - 110: er.append(f'{n}: data de quem pode estar vivo')
+                if nasc and mae and nasc > mae: er.append(f'{n} nasce depois da morte da mãe')
+                if nasc and pai and nasc > pai + 1: er.append(f'{n} nasce depois da morte do pai')
+                for z in (f, m):
+                    bz = y(z, 'by') if z else None
+                    if nasc and bz and not 12 <= nasc - bz <= (75 if z == f else 50): al.append((f'lista:{z}:{n}', f'{P[z]["n"]} teria {nasc - bz} anos no nascimento de {n}'))
     cor = {}
     def laco(k):
         if cor.get(k) == 1: return True
