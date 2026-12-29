@@ -73,7 +73,7 @@ def confere(s, P, M, S, Q):
         if b and dy and dy - b > 100: al.append((f'idade:{k}', f'{p["n"]} viveu {dy - b} anos'))
         for r in p.get('r', []):
             if r not in S: er.append(f'{p["n"]}: fonte {r} não existe')
-        if p.get('viv') and set(p) - {'n', 'sh', 's', 'f', 'm', 'id', 'lp', 'viv', 'vb'}:
+        if p.get('viv') and (set(p) - {'n', 'sh', 's', 'f', 'm', 'id', 'lp', 'viv', 'vb', 'ev'} or p.get('ev') not in (None, 'primaria')):
             er.append(f'{p["n"]}: pessoa viva com dado a mais')
         for l, sx, nome, lo, hi in (('m', 'f', 'mae', 14, 48), ('f', 'm', 'pai', 14, 75)):
             x = p.get(l)
