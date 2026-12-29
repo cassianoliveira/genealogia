@@ -29,6 +29,7 @@ Só falecidos. Nada de gente viva aqui.
 | 21 | 27/12/2026 | GGRT-B4J (Álvaro), M2C8-T12, M2C8-YMS | Fonte anexada: habilitação de casamento de Álvaro, 24/9/1921 | Sem essa fonte; Álvaro não tinha nenhuma | Imagem 3:1:3Q9M-C339-2JJ2 |
 | 22 | 27/12/2026 | GGRY-72M (Pedro), M2C8-T12, M2C8-YMS | Fonte anexada: registro civil de Nova Timboteua, 5/10/1926 | Sem essa fonte; Pedro não tinha nenhuma | Imagem 3:1:3Q9M-CS29-97GW |
 | 23 | 27/12/2026 | G87Z-31F (João de Oliveira Araújo) | Anotação "Filiação provável, falta o batismo" | Sem anotação | |
+| 24 | 29/12/2026 | GG5M-QXR (Francisca Frota Leitão, Dra. Fanca) | Nascimento: 15/5/1930, Parangaba (motivo com a certidão de casamento de 1959) | Nascimento: 8/5/1930, Fortaleza (lançado por João Paulo de Castro, 28/12/2023) | Certidão de casamento de Leiria de Andrade Júnior e Francisca, Cartório Jereissati, Livro B-24, fl. 121, nº 13513 (1959): "nascida no dia 15 de maio de 1930", natural de Parangaba |
 
 Conferidos em 27/12/2026 e já anexados antes por outras pessoas: batismo de Sílvio (1894), casamento de Sílvio e Maria José (1919), batismo de Aurélia (1885), batismo de Caetano (1871) e, nas fichas de João Pedro, Constança e Maria do Livramento, o casamento de 1856.
 
