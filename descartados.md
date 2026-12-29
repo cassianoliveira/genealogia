@@ -17,6 +17,9 @@ Gente e hipóteses que já foram testadas e não servem, com o motivo, para ning
 | Dado | Por que não vale | Onde |
 |---|---|---|
 | Casamento de Diogo Lopes e Maria Filomena de Araújo em 18/9/1875 | O termo, lido na imagem, é de 18/9/1865 | Vicente Freitas, Esboço Genealógico |
+| Nascimento de Maria Filomena da Silveira (Filó) em 1860 | O batismo dá 13/10/1867, e os pais casaram em 1865 | Vicente Freitas |
+| Maria Benvinda da Conceição como mãe da Filó | O termo do casamento de 1884 dá Maria Filomena de Araújo | Certidão de 2/8/1918, pedida pelo marido |
+| Casamento de José Lopes e Filó em Santa Cruz | O termo diz Matriz de Acaraú | A mesma certidão de 1918 |
 | Casamento de Leiria de Andrade Júnior e Francisca em 7/8/1960 | A certidão é de 7/8/1959 | Obituário e FamilySearch |
 | Pais de Manoel Olímpio: Antonio da Costa Monteiro e Maria Iza | São os sogros dele | FamilySearch, vínculo removido em 27/12/2026 |
 | Sílvio Opério nascido em Pernambuco | O batismo de 1894 é da Capela de Santa Cruz | Registro civil dos anos 1940 |

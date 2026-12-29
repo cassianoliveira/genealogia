@@ -309,7 +309,7 @@ Os três últimos cobrem três gerações seguidas de Nathália. Segunda leva: 2
 
 
 0. Batismo de João de Oliveira Araújo, Acaraú, por volta de 1881, folheando os livros: é o que falta para provar os pais. Depois, óbito de Innocencia em Floriano Peixoto ou Boca do Acre (AM), 1913 a 1924, e as caixas do cartório de 1910 a 1919 com a busca por texto.
-1. Casamento de José Lopes da Silveira e Maria Filomena, 12/10/1884: decide a mãe dela. Pedir à Diocese de Sobral. Os pais dele já estão provados pela certidão de 1918.
+1. Casamento de José Lopes da Silveira e Maria Filomena, 12/10/1884: decide a mãe dela. Pedido enviado por e-mail à Diocese de Sobral em 29/12/2026; aguardando resposta. Os pais dele já estão provados pela certidão de 1918.
 2. Casamento de Victal Raimundo e Teresa Maria de Jesus (Sobral, 16/2/1832, segundo a árvore), para saber se ela era Gomes Parente.
 3. Maria da Penha Menescal: casamento de 31/7/1865 e batismo de 1845, livros de Sobral. É o primeiro elo sem prova do lado de Nathália.
 4. Batismo de Raymundo Nonato da Silveira, c. 1857, Acaraú ou Santa Cruz.
@@ -362,7 +362,18 @@ Lançados no site no mesmo dia.
 | FamilySearch, imagem (3:1:3Q9M-C339-LQDK) | Nascimento de João Lopes Sobrinho, 5/11/1889 | achou | imagem | Certidão passada em Acaraú em 2/8/1918, a pedido de José Lopes da Silveira, do Livro 5, fl. 160. Está nas habilitações de casamento de 1923, caixa 69, pacotilha 8, imagem 380 de 1.227. Avós paternos: Vicente Lopes de Araújo Costa e Angélica Francisca da Silveira. Maternos: Diogo Lopes de Maria e Maria Benvinda da Conceição. Diz que os pais casaram em Santa Cruz |
 | FamilySearch, registro civil (6V47-RKV3, 6V4W-4KVX, 6V47-RKJT) | Outros filhos do casal | achou | índice | Dão a mesma avó materna, com o nome mal lido. A imagem só abre em centro ou biblioteca afiliada. José Prisco Ribeiro e um Raimundo Ribeiro aparecem na certidão de João e no registro de 6V47-RKV3: devem ter sido registrados na mesma ocasião, então contam como uma origem |
 | FamilySearch, imagem (3:1:33S7-8BZP-WQK) | Batismo de Maria, Acaraú, 1865 | achou | imagem | Filha legítima de Galdino Lopes de Araújo Costa e Maria Benvinda da Conceição, nascida em 25/11/1864. Imagem 16 de 214 |
-| FamilySearch, Matrimônios out/1876 a nov/1885, Acaraú | Casamento de 12/10/1884 | bloqueado | | "Imagem com restrição" na abertura do livro e em outra página pedida. Tentar em centro da FamilySearch ou pedir à Diocese de Sobral |
+| FamilySearch, Matrimônios out/1876 a nov/1885, Acaraú | Casamento de 12/10/1884 | bloqueado, depois resolvido | | "Imagem com restrição" na primeira imagem. Pedi outra página pelo endereço, mas o site continuou na primeira, então não está provado que o livro inteiro esteja fechado: em outros livros de Acaraú só as primeiras imagens têm cadeado. Falta tentar pelas miniaturas. Tentar em centro da FamilySearch ou pedir à Diocese de Sobral |
 | FamilySearch, índice | O mesmo casamento, pelos noivos | zero sem controle | índice | Nenhum casamento de Acaraú dessa época apareceu, nem com outros sobrenomes: o livro não parece indexado |
+| FamilySearch, texto completo, coleção 2175764 | Casamento de 12/10/1884 | achado | https://www.familysearch.org/ark:/61903/3:1:33S7-LBC2-N65 | Grupo 005190621, item 6, imagem 160 de 217, fl. 145 à direita. Lido na imagem em 29/12/2026. Matriz de Acaraú, meio-dia. José Lopes da Silveira, viúvo de Benvinda Maria da Conceição, com Filomena Maria da Conceição, filha legítima de Diogo Lopes de Maria Araújo e Maria Filomena Maria de Araújo. Dispensados de impedimentos dirimentes (o termo não diz o grau). Testemunhas: Domingos Alves (sobrenome a conferir) e João (sobrenome a conferir) de Araújo Costa |
+| FamilySearch, texto completo, batismos de Acaraú | Batismo de Filomena | achado | https://www.familysearch.org/ark:/61903/3:1:33S7-8BZP-7X7 | Grupo 005190631, item 10, imagem 40 de 213. Filha legítima de Diogo Lopes da Silveira de Maria e Maria Filomena de Araújo. Nascida em 13/10/1867, batizada em 29/1/1868 na capela de Santa Cruz. Padrinhos (só pela transcrição automática, ficam na página seguinte ou no alto da direita): Raimundo Lopes de Araújo Costa e Angélica Francisca da Penha |
+| FamilySearch, texto completo, batismos de Acaraú | Outra Filomena, filha de um Diogo Lopes da Silveira, batizada em 1877 | não aberto | | A busca parou de responder. Não pode ser a noiva de 1884 (teria 7 anos). Falta ver se os pais são os mesmos |
 
-**Hipótese:** Maria Benvinda era mulher de Galdino, e a filha deles, Benvinda, foi a primeira mulher de José Lopes, segundo Vicente Freitas (que chama a mãe de Maria Raimunda). José Lopes ou o escrivão pode ter trocado as duas sogras. Não está provado: a nota segue "em conflito".
+**Hipótese:** Maria Benvinda era mulher de Galdino, e a filha deles, Benvinda, foi a primeira mulher de José Lopes, segundo Vicente Freitas (que chama a mãe de Maria Raimunda). José Lopes ou o escrivão pode ter trocado as duas sogras. A troca não está provada, mas a mãe está: o termo de 1884 dá Maria Filomena de Araújo, e a nota passou a "provado". O pedido à Diocese de Sobral perdeu a razão de ser.
+
+### Planilhas do TRE-CE, 1947, 1958 e 1970 (29/12/2026)
+
+- **Onde:** tre-ce.jus.br/eleicao/resultados, um ZIP por ano. Os dois prefeitos foram lançados no site em 29/12/2026.
+- **José Milton de Oliveira:** eleito prefeito de Bela Cruz em 15/11/1970, pela Arena 1, com 1.653 votos.
+- **Mário Domingues Lousada:** eleito prefeito de Bela Cruz em 3/10/1958, pela UDN, com 1.657 votos.
+- **Pista:** Francisco das Chagas Silveira, vereador eleito em Acaraú em 1947, pela UDN, com 912 votos. O nome é o de um filho de José Lopes, nascido em 1900, mas só o nome e o lugar combinam.
+- João Rodrigues da Fonseca Filho não aparece nas três eleições.

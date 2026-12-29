@@ -11,8 +11,8 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | Maria Nice da Silveira | Sílvio Opério e Maria José | provado | Casamentos civil e religioso de 1946 | |
 | Honorina Louzada | Francisco Domingues e Maria | provado | Casamento religioso de 1924 | |
 | Maria José da Silveira | José Lopes e Maria Filomena | provado (era provável) | Casamento religioso de 1919, Acaraú, lido na imagem | |
-| **Maria Filomena da Silveira** | Diogo Lopes de Araújo de Maria | provável (novo na árvore) | Vicente Freitas; certidão de 1918 e índices de outros filhos | Casamento de 12/10/1884, Acaraú |
-| **Maria Filomena da Silveira** | Maria Filomena de Araújo | em conflito (estava "provável") | Vicente Freitas dá Maria Filomena de Araújo; a certidão de 1918 dá Maria Benvinda da Conceição, que era mulher de Galdino Lopes (batismo de 1865), sogro de José Lopes no primeiro casamento | Casamento de 12/10/1884, livro de Acaraú bloqueado: pedido à Diocese de Sobral |
+| **Maria Filomena da Silveira** | Diogo Lopes de Araújo de Maria | provado (novo na árvore) | Casamento de 12/10/1884, Acaraú, lido na imagem | |
+| **Maria Filomena da Silveira** | Maria Filomena de Araújo | provado (estava "em conflito") | O termo do casamento de 12/10/1884 e o batismo de 29/1/1868, lidos na imagem, dão Maria Filomena de Araújo. A certidão de 1918 dá Maria Benvinda da Conceição, que era mulher de Galdino Lopes (batismo de 1865), sogro de José Lopes no primeiro casamento | |
 | Diogo Lopes de Araújo de Maria | Raimundo Lopes de Araújo Costa e Ignácia Maria de Jesus | provado (novos na árvore) | Casamento de 18/9/1865, lido na imagem | |
 | Maria Filomena de Araújo | Vicente Lopes e Angélica | provado (nova na árvore) | O mesmo termo de 1865 | |
 | **Maria Zuila Neves Monteiro** | Antonio da Costa Monteiro e Maria Iza | sem papel | Perfil do FamilySearch | Nascimento, casamento ou óbito dela |
