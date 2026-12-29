@@ -1,0 +1,33 @@
+# Descartados
+
+Gente e hipóteses que já foram testadas e não servem, com o motivo, para ninguém repetir o caminho. Só falecidos. Se aparecer papel novo, o caso pode voltar: anotar a data e o que mudou.
+
+## Não é a mesma pessoa
+
+| Quem apareceu | Com quem se confunde | Por que não é | Onde |
+|---|---|---|---|
+| Baltasar Leitão, da habilitação TSO-CG 4205 | Baltazar Leitão de Holanda | É de Ponte da Barca, filho de Cristóvão Leitão | Torre do Tombo |
+| Mateus Mendes de Vasconcelos Alvim, 11/5/1707 | Mateus Mendes de Vasconcelos | Filho de Antônio Leite Pereira e Maria Joana Osório de Vasconcelos; o nosso foi batizado em 1706 | Refojos de Basto, registro 1355333 |
+| Vicente Lopes, da p. 333 | Vicente Lopes de Araújo Costa | É de Uruburetama, não de Santa Cruz | Antônio Bezerra, Notas de Viagem |
+| Francisca de Araújo Costa, mulher de José da Silveira Dutra | Francisca de Araújo Costa, filha de José e Brites | É a sobrinha, filha de Pedro de Araújo Costa | Fichas das duas no site |
+| Nicácio de Aguiar de Oliveira, morto em 1761 | Nicácio de Aguiar de Oliveira, o pai | É o filho de mesmo nome | Árvores colaborativas |
+
+## Dados que não valem
+
+| Dado | Por que não vale | Onde |
+|---|---|---|
+| Casamento de Diogo Lopes e Maria Filomena de Araújo em 18/9/1875 | O termo, lido na imagem, é de 18/9/1865 | Vicente Freitas, Esboço Genealógico |
+| Casamento de Leiria de Andrade Júnior e Francisca em 7/8/1960 | A certidão é de 7/8/1959 | Obituário e FamilySearch |
+| Pais de Manoel Olímpio: Antonio da Costa Monteiro e Maria Iza | São os sogros dele | FamilySearch, vínculo removido em 27/12/2026 |
+| Sílvio Opério nascido em Pernambuco | O batismo de 1894 é da Capela de Santa Cruz | Registro civil dos anos 1940 |
+
+## Ainda não descartados
+
+Falham no teste de identidade por falta de uma segunda coincidência. Ficam em nota, sem ligação.
+
+| Quem apareceu | Quem poderia ser | O que falta |
+|---|---|---|
+| Pedro, nascido em 2/3/1894, Aurora, filho de Francisco Bernardo de Figueiredo e Bárbara Maria do Espírito Santo | Pedro Figueiredo, pai de Benita | Certidão de nascimento ou casamento de Benita |
+| Major João Rodrigues da Fonseca, Lavras, 1905 | Pai de João Rodrigues da Fonseca Filho | Batismo ou casamento do filho |
+| Antonio da Costa Monteiro, casado com Maria Izabel Neves em 1907 | Antonio, marido de Maria Iza | Imagem do batismo de 1907 |
+| Os dois Antônio Afonso do rol de 1517, em Viana | Pai de Branca Dias | Ofício ou nome da mulher |

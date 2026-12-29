@@ -5,7 +5,7 @@ Uso: python3 ferramentas/confere.py [arquivo.html] [--elos]
 
 Reprova (saída 1): pai ou fonte inexistente, sexo trocado, laço, data impossível
 sem explicação em avisos.json, "provado" sem documento, "provado" ou "certo"
-apoiado só em fonte lida em trecho, dado de pessoa viva, foto que falta ou que
+apoiado só em fonte lida em trecho, "conflito" sem duas fontes, dado de pessoa viva, foto que falta ou que
 não é imagem, travessão no texto. Com --elos, mostra duas filas de ligações sem prova:
 a de Branca Dias (quantos caminhos passam pelo elo) e a da árvore inteira
 (quantos antepassados se perdem se o elo cair).
@@ -18,7 +18,7 @@ args = [a for a in sys.argv[1:] if not a.startswith('--')]
 ARQ = args[0] if args else os.path.join(AQUI, '..', 'index.html')
 RAIZES = {'ca': 'Cassiano', 'nt': 'Nathália'}
 TRONCO = 'bd'
-NOTAS = ('provado', 'certo', 'provável', 'família', 'pista')
+NOTAS = ('provado', 'certo', 'provável', 'família', 'conflito', 'pista')
 
 def bloco(s, cab):
     i = s.index(cab) + len(cab) - 1
@@ -85,6 +85,7 @@ def confere(s, P, M, S, Q):
             if g == 'provado' and not p.get('viv') and not any(r in S and tipo(S, r) == 'primaria' for r in p.get('r', [])):
                 er.append(f'{p["n"]}: {nome} "provado" sem documento na ficha')
             rs = [r for r in p.get('r', []) if r in S and r != 'fam']
+            if g == 'conflito' and len(rs) < 2: er.append(f'{p["n"]}: {nome} "conflito" sem as duas fontes que se contradizem')
             if g in ('provado', 'certo') and rs and all(so_trecho(S, r) for r in rs):
                 er.append(f'{p["n"]}: {nome} "{g}" apoiado só em fonte lida em trecho')
             bx, dx = y(x, 'by'), y(x, 'dy')

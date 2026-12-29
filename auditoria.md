@@ -1,6 +1,6 @@
 # Auditoria das ligações próximas
 
-Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da pessoa. "Provado" exige um registro lido que cite os pais; índice, livro e transcrição ficam em "provável"; documento da época lido em edição impressa fica em "certo"; árvore colaborativa, blog e memória ficam em "sem papel". As gerações vivas não entram nas tabelas; as ligações entre elas estão provadas por certidões que a família guarda.
+Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da pessoa. "Provado" exige um registro lido que cite os pais; índice, livro e transcrição ficam em "provável"; documento da época lido em edição impressa fica em "certo"; árvore colaborativa, blog e memória ficam em "sem papel". Quando dois registros se contradizem, a nota é "em conflito", mesmo que um deles pareça melhor, até alguém ler o papel que decide. As gerações vivas não entram nas tabelas; as ligações entre elas estão provadas por certidões que a família guarda.
 
 ## Ramo de Cassiano
 
@@ -11,7 +11,8 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | Maria Nice da Silveira | Sílvio Opério e Maria José | provado | Casamentos civil e religioso de 1946 | |
 | Honorina Louzada | Francisco Domingues e Maria | provado | Casamento religioso de 1924 | |
 | Maria José da Silveira | José Lopes e Maria Filomena | provado (era provável) | Casamento religioso de 1919, Acaraú, lido na imagem | |
-| **Maria Filomena da Silveira** | Diogo Lopes de Araújo de Maria e Maria Filomena de Araújo | provável (novos na árvore) | Vicente Freitas; registros civis de filhos (1889 e 1917). O de 1889 dá outra mãe, Maria Benvinda da Conceição | Imagem de 1889 e casamento de 12/10/1884, Acaraú |
+| **Maria Filomena da Silveira** | Diogo Lopes de Araújo de Maria | provável (novo na árvore) | Vicente Freitas; registros civis de filhos (1889 e 1917) | Imagem de 1889 e casamento de 12/10/1884, Acaraú |
+| **Maria Filomena da Silveira** | Maria Filomena de Araújo | em conflito (estava "provável") | Vicente Freitas dá Maria Filomena de Araújo; o registro de 1889 dá Maria Benvinda da Conceição | Imagem de 1889 e casamento de 12/10/1884, Acaraú |
 | Diogo Lopes de Araújo de Maria | Raimundo Lopes de Araújo Costa e Ignácia Maria de Jesus | provado (novos na árvore) | Casamento de 18/9/1865, lido na imagem | |
 | Maria Filomena de Araújo | Vicente Lopes e Angélica | provado (nova na árvore) | O mesmo termo de 1865 | |
 | **Maria Zuila Neves Monteiro** | Antonio da Costa Monteiro e Maria Iza | sem papel | Perfil do FamilySearch | Nascimento, casamento ou óbito dela |

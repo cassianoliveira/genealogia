@@ -13,6 +13,17 @@ O que já foi procurado, onde e com que resultado, para ninguém repetir uma bus
 
 **Antes de descartar alguém pela data:** data de árvore sem documento não descarta ninguém. Entre dois papéis, até uns cinco anos de diferença também não. Abrir a imagem, ler a margem (às vezes está ali com quem a pessoa casou) e olhar pais, cônjuge e lugar. Descartado, anotar o motivo.
 
+**Antes de juntar dois registros numa pessoa só** (teste de identidade, adaptado de TomasVSantos/genealogia-pt):
+
+1. Duas coincidências independentes, e pelo menos uma que não seja o nome: pais, cônjuge, irmãos, ofício, padrinhos, lugar pequeno. Cópia da mesma fonte conta uma vez só.
+2. As idades cabem.
+3. O lugar é plausível para a época.
+4. Nada contradiz. Se um papel dá outra mãe, a nota é "em conflito" até resolver.
+
+Falhou o item 1, é pista e fica em nota, sem ligar. Falhou o 2 ou o 3, é provavelmente outra pessoa: anotar em `descartados.md`.
+
+**Ao anotar uma fonte:** pôr a data da consulta e, quando houver risco de concluir demais, a linha "Não prova" (sexto campo da fonte, no site).
+
 **Antes de marcar "provado" com um documento só:** reler a imagem sem olhar a resposta esperada. Se possível, pedir a leitura a outra pessoa ou a um modelo de outra empresa.
 
 ## Buscas de 27/12/2026
@@ -189,7 +200,7 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - **Achou:** a carta de Jerônimo de Albuquerque ao rei, de 28/8/1555, com quatro imagens abertas (PT/TT/CC/1/96/74). Lida inteira. Nomeia Diogo Fernandes, os companheiros de Viana, o engenho de Santiago, "seis ou sete filhas e dois filhos". Cita também um Bento, que tinha o trato de São Tomé e queria povoar dois engenhos com Diogo. O sobrenome parece Roiz; falta comparar com Bento Dias Santiago.
 - **Corrigido:** o ataque ao engenho foi entre 1553 e agosto de 1555.
 - **Habilitações abertas para testar os elos de Arnau de Holanda até Manoel Vaz Carrasco:** Filipe Paes Barreto (A-C/002-006/0028/00005, 302 imagens; lidas as folhas 60 a 62), António Cavalcanti de Albuquerque (A-C/002-001/0041/00020; o avô paterno era Cristóvão de Holanda), Filipe Cavalcanti de Albuquerque (A-C/002-006/0033/00086). Nenhuma folha lida chega aos nossos. As testemunhas de 1716 chamam os avós de António de cristãos-velhos, sem citar Branca Dias.
-- **Descartado:** o Baltasar Leitão da habilitação TSO-CG 4205 é de Ponte da Barca, filho de Cristóvão Leitão. Não é o nosso.
+- **Descartado** (ver `descartados.md`): o Baltasar Leitão da habilitação TSO-CG 4205 é de Ponte da Barca, filho de Cristóvão Leitão. Não é o nosso.
 
 ### Vicente Freitas, capítulo das famílias-tronco (28/12/2026)
 
@@ -272,7 +283,7 @@ Quantos antepassados se perdem se a ligação cair. Dos 200 de Cassiano, só 16 
 
 ### Fila de Branca Dias
 
-**Topo: os quatro elos comuns.** Os sete caminhos (seis de Cassiano, um de Nathália) passam por eles, e os livros parecem repetir só Borges da Fonseca.
+**Topo: os quatro elos comuns.** Os sete caminhos (seis de Cassiano, um de Nathália) passam por eles (em 29/12/2026 surgiu um oitavo, pela mãe atribuída a Filó, que está em conflito e não conta), e os livros parecem repetir só Borges da Fonseca.
 
 | Elo | O que pode decidir | Onde |
 |---|---|---|

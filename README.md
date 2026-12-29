@@ -14,6 +14,8 @@ O site é estático: `index.html`, as imagens da carta, os retratos `foto-*.jpg`
 
 `python3 ferramentas/confere.py` lê os dados de `index.html` e reprova pai ou fonte inexistente, data impossível, "provado" sem documento, "provado" ou "certo" apoiado só em fonte lida em trecho, foto que falta ou que não é imagem, e dado de pessoa viva. Alerta de data já examinado fica explicado em `ferramentas/avisos.json`. Com `--elos`, lista as ligações sem prova, das mais pesadas para as mais leves.
 
+Quem já foi testado e não é da família, com o motivo: `descartados.md`.
+
 Para conversar com a família: `conversa-familia.md`, que separa o que a pessoa viu, ouviu contar e supõe.
 
 Procurar um nome em textos baixados, com todas as formas já vistas: `python3 ferramentas/procura.py livro.txt --nome Louzada`. As formas ficam em `ferramentas/grafias.json`; livro, folha, termo e imagem de cada papel, em `registros.md`.
