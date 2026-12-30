@@ -394,3 +394,7 @@ Lançados no site no mesmo dia.
 - **Ficaram de fora, no FamilySearch:** Maria Neves Monteiro (1900), porque Maria Iza teria 10 anos; José (1878) e Fernando Domingues Regadas (1894), nascidos depois da morte da mãe atribuída, em 1864; João Rodrigues de Araújo (1815), porque Diogo Lopes Júnior teria 15 anos; Jesuína Frota Nogueira (1825), porque Francisca Ponte teria 5; Marcolino (1851 a 1855), nascido depois da morte do pai; e fichas repetidas.
 - **A conferir:** Raimundo Ocel (1881), quando Maria Luiza de Araújo teria 11 anos.
 - **Pistas de pais ainda sem ficha aqui, só na árvore colaborativa:** Florêncio Moreira Fontenelle e Teresa Maria de Jesus, pais de Joaquim Francisco Moreira; Vicente Alvares Magalhães e Maria Rodrigues de Mesquita, pais de Antonio Alves Monteiro; Antônio da Costa Pinheiro e Isabel Caetana Martins, pais de Victal; Sebastião Martins Leitão, pai de Caetano Martins Leitão.
+
+### Guiomar Fernandes (29/12/2026)
+
+- **Pais, de provável a provado:** Isabel Frasoa, enteada dela, declarou em 6/11/1593 que Guiomar era filha de Branca Dias e de Diogo Fernandes (Denunciações, p. 44, lida na imagem).
