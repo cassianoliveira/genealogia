@@ -616,7 +616,7 @@ function irmaosDe(id){const p=P[id];if(!p.f&&!p.m)return emOrdem(OI.filter(o=>o[
   return emOrdem([...ks.map(k=>comFicha(k,lado(P[k].f,P[k].m))),...OC.filter(o=>p.f&&o[0]===p.f||p.m&&o[1]===p.m).flatMap(o=>soNome(o,lado(o[0],o[1])))])}
 function lista(t,v){if(!v.length)return"";const rs=[...new Set(v.flatMap(x=>x.r||[]))];
   return'<h4>'+t+(v.length>1?' ('+v.length+')':'')+'</h4><ul class="fam">'+v.map(x=>{const q=x.k&&P[x.k],a=q?(q.viv?"":q.by?anos(q):q.dy?"† "+q.dy:""):(x.a||"").replace(/^–/,"† ").replace("–"," a ");return'<li>'+(x.k?plink(x.k):esc(x.n))+(a?' <small>'+esc(a)+'</small>':'')+(x.q?' <small>('+x.q+')</small>':'')+'</li>'}).join("")+'</ul>'+
-    (rs.length?'<p><small>Os nomes sem link não têm ficha aqui. Fontes'+srcl(rs)+(rs.every(k=>SRC[SI[k]-1][4]==="colaborativa")?', de árvore colaborativa, sem documento conferido.':'')+'</small></p>':'')}
+    (rs.length?'<p><small>Os nomes sem link não têm ficha aqui. Fontes'+srcl(rs)+(c=>c===rs.length?', de árvore colaborativa, sem documento conferido.':c?'. Parte dos nomes vem de árvore colaborativa, sem documento conferido.':'')(rs.filter(k=>SRC[SI[k]-1][4]==="colaborativa").length)+'</small></p>':'')}
 /* documento: recorte de obra em domínio público com os nomes marcados, ou desenho da página quando o acervo não deixa publicar a imagem */
 const folha=([lado,y,h])=>{let s='<svg class="folha" viewBox="0 0 240 150" role="img" aria-label="Desenho do livro aberto com o lugar do registro marcado"><rect x="4" y="4" width="114" height="142"/><rect x="122" y="4" width="114" height="142"/>';
   for(const x of[14,132])for(let k=0;k<20;k++)s+='<path d="M'+x+' '+(16+k*6.4)+'h'+(k%5===4?52:94)+'"/>';
