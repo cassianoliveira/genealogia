@@ -398,3 +398,11 @@ Lançados no site no mesmo dia.
 ### Guiomar Fernandes (29/12/2026)
 
 - **Pais, de provável a provado:** Isabel Frasoa, enteada dela, declarou em 6/11/1593 que Guiomar era filha de Branca Dias e de Diogo Fernandes (Denunciações, p. 44, lida na imagem).
+
+### Mais irmãos e filhos, quatro gerações (29/12/2026, à noite)
+
+- **Entraram, sem criar cartão no leque:** dois irmãos de José Crisóstomo (Paceli e Tarcísio), dois de Murilo (Otacílio e José), seis de Maria e Antônia Bezerra, oito de Manuel Leiria, uma de Antonio da Costa Monteiro (Petronila, óbito de 1953, índice), dois de Joaquim José de Andrade, três de Antonio Alves Monteiro e doze de Anna Maria de Oliveira.
+- **João Cesário de Andrade, oftalmologista:** a árvore o dá como irmão de Manuel Leiria, e Newton o chamou de tio-avô no Jornal do Médico (28/8/2023, lido no trecho da busca). As duas origens combinam.
+- **Ficaram de fora:** Manoel Joaquim (1865), Justina (1870) e Joaquim Figueira de Andrade (1874), nascidos antes do casamento de 1876 (a mãe atribuída teria 3 anos em 1865); Maria Leiria Monteiro de Andrade (batizada em 1926), provável repetição de Maria José, porque a família fala em oito filhos; Anna (1906) e Manoel Bezerra da Silva (1909), que não estão na lista do blog e têm pais de nome comum.
+- **Sem resultado:** irmãos de Benita pelo índice, com os pais Pedro Figueiredo e Antônia Bezerra, em Aurora e no Ceará. Os Pedro Figueiredo que aparecem têm outra mulher.
+- **Próximo passo:** ler o casamento de Joaquim José e Maria Joaquina, Fortaleza, 6/9/1876, que pode provar os pais dos dois.

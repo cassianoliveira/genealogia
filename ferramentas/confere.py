@@ -117,6 +117,14 @@ def confere(s, P, M, S, Q):
                 for z in (f, m):
                     bz = y(z, 'by') if z else None
                     if nasc and bz and not 12 <= nasc - bz <= (75 if z == f else 50): al.append((f'lista:{z}:{n}', f'{P[z]["n"]} teria {nasc - bz} anos no nascimento de {n}'))
+    if 'const OI=[' in s:
+        for k, rs, zs in bloco(s, 'const OI=['):
+            if k not in P: er.append(f'lista de irmãos: {k} não existe'); continue
+            if P[k].get('f') or P[k].get('m'): er.append(f'lista de irmãos de {k}: os pais têm ficha, use OC')
+            for r in rs:
+                if r not in S: er.append(f'lista de irmãos de {k}: fonte {r} não existe')
+            for n, a in zs:
+                if re.match(r'\d{4}$', a) and int(a) >= ANO - 110: er.append(f'{n}: data de quem pode estar vivo')
     cor = {}
     def laco(k):
         if cor.get(k) == 1: return True
