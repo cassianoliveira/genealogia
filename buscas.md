@@ -444,3 +444,27 @@ Lançados no site no mesmo dia.
 - **Correções da releitura:** o casamento de Rosa de Andrade Leiria é o termo 82, não 32. O padrinho de Sílvio é Leocádio da Costa Araújo.
 - **Torre do Tombo:** o Regulamento de Reprodução (Despacho 6852/2015) permite publicar com autorização por formulário. Na internet, só miniatura de até 314 x 235 pontos, com marca do arquivo e link, por 3 anos.
 - **Arquivo Distrital de Braga:** é da Universidade do Minho e não achei a regra dele. Falta perguntar.
+
+### Conferência às cegas (30/12/2026)
+
+- **Como foi:** outro leitor releu os 24 registros do FamilySearch sem ver as transcrições. Os 15 últimos foram lidos em captura ampliada da página.
+- **Resultado:** pais, datas e termos bateram em 23. No casamento de 1856, ele leu "do Sacramento" onde está "do Livramento": a palavra, ampliada, começa com "Livra-", e ficou como estava.
+- **Limites:** no casamento de 1924, a segunda leitura só viu a parte final. O de 1866 é cópia da Cúria, não o livro.
+- **Corrigido:** o dia do casamento de Vicente e Angélica é 6/9/1844 (estava em dúvida entre dois e seis). O nome de Rozalina Protolina, no batismo de 1876, estava mal copiado.
+- **Continuam duvidosos:** segundo nome da mãe de Nazareth Dourado (Lucida, Luiza ou Luzia); nº 197 ou 198 no registro de Nova Timboteua; nota na margem do casamento de 1911, com "28-2-" e ano ilegível.
+
+### Homônimos (30/12/2026)
+
+Índice do FamilySearch, com o lugar exato. O índice de Acaraú antes de 1890 é fraco: "ninguém" aqui não prova ausência.
+
+| Pessoa | O que apareceu | Conclusão |
+|---|---|---|
+| José Lopes da Silveira (1854) | Outro, marido de Lourena Maria da Conceição, com filho nascido em 1901, Bela Cruz | Não confundir. O nosso casou com Benvinda e com Filomena. Falta saber se são homens diferentes ou outro casamento |
+| João Pedro da Silveira (c. 1834) | Outro, marido de Maria Regina, com filho de 1921 | Outra época |
+| Caetano Pinheiro Leitão (1871) | O irmão de mesmo nome, de 1869, já anotado | Resolvido |
+| Joaquim José de Andrade | José Joaquim de Andrade, marido de outra Maria Joaquina | Resolvido em 30/12/2026 no FamilySearch |
+| Antonio da Costa Monteiro (1883) | Um batizado em Coreaú em 1894, filho de José e Maria Joanna; outros longe ou de outra época | Nenhum serve. O casamento de 1911 aparece uma vez só |
+| José Pedro de Oliveira (1838) | Um casado em 1947, filho de Manoel Pedro | Outra época |
+| Maria José da Silveira, Pedro de Araújo Oliveira, Diogo Lopes, Vicente Lopes | Ninguém de mesmo nome e época | Não prova ausência |
+
+- **Pista nova:** João "Ferrêdo" de Oliveira, nascido em 1931 e morto em julho de 1950, sepultado em Acaraú, filho de João Oliveira Araújo e "Honorina Conrado Oliveira" (só o índice do óbito). Pode ser irmão de José Milton. Perguntar à família e ler a imagem.

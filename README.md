@@ -16,6 +16,11 @@ O site é estático: `index.html`, as imagens da carta, os retratos `foto-*.jpg`
 
 Toda ligação com nota escolhida à mão tem uma frase que explica o porquê, com a fonte (`MOTIV`). O programa reprova ligação sem motivo, motivo curto demais e "provado" cujo motivo não cita documento.
 
+Antes de dar uma ligação nova como "provado":
+
+1. Outro leitor relê o registro sem saber o que o primeiro concluiu, e só depois se compara.
+2. Procurar um homônimo no mesmo lugar, nascido até cinco anos antes ou depois, e anotar o resultado em `buscas.md`. Se houver um que também sirva, a nota fica em "provável" até um papel separar os dois.
+
 Quem já foi testado e não é da família, com o motivo: `descartados.md`.
 
 Para conversar com a família: `conversa-familia.md`, que separa o que a pessoa viu, ouviu contar e supõe.
