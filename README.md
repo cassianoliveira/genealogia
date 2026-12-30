@@ -14,6 +14,8 @@ O site é estático: `index.html`, as imagens da carta, os retratos `foto-*.jpg`
 
 `python3 ferramentas/confere.py` lê os dados de `index.html` e reprova pai ou fonte inexistente, data impossível, "provado" sem documento, "provado" ou "certo" apoiado só em fonte lida em trecho, foto que falta ou que não é imagem, e dado de pessoa viva. Alerta de data já examinado fica explicado em `ferramentas/avisos.json`. Com `--elos`, lista as ligações sem prova, das mais pesadas para as mais leves.
 
+Toda ligação com nota escolhida à mão tem uma frase que explica o porquê, com a fonte (`MOTIV`). O programa reprova ligação sem motivo, motivo curto demais e "provado" cujo motivo não cita documento.
+
 Quem já foi testado e não é da família, com o motivo: `descartados.md`.
 
 Para conversar com a família: `conversa-familia.md`, que separa o que a pessoa viu, ouviu contar e supõe.
@@ -28,7 +30,7 @@ Procurar um nome em textos baixados, com todas as formas já vistas: `python3 fe
 
 Diários: `buscas.md` (o que já foi procurado), `auditoria.md` (nota de cada ligação) e `lancamentos.md` (mudanças no FamilySearch).
 
-A checagem e a contagem de origens se inspiram em ideias de [genealogy-toolkit](https://github.com/Tracery-Genealogy/genealogy-toolkit), [autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) e [genealogy-research](https://github.com/sliday/genealogy-research). O limite para fonte lida em trecho veio de [genealogy-agent-skills](https://github.com/ItIsCuthNotCup/genealogy-agent-skills). Nenhum código foi copiado.
+A checagem e a contagem de origens se inspiram em ideias de [genealogy-toolkit](https://github.com/Tracery-Genealogy/genealogy-toolkit), [autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) e [genealogy-research](https://github.com/sliday/genealogy-research). O limite para fonte lida em trecho veio de [genealogy-agent-skills](https://github.com/ItIsCuthNotCup/genealogy-agent-skills). A frase do porquê e a conferência às cegas vieram de [family-tree-research](https://github.com/chriswaalberg/family-tree-research). Nenhum código foi copiado.
 
 ## O mapa
 

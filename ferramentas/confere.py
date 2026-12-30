@@ -120,6 +120,20 @@ def confere(s, P, M, S, Q):
                 for z in (f, m):
                     bz = y(z, 'by') if z else None
                     if nasc and bz and not 12 <= nasc - bz <= (75 if z == f else 50): al.append((f'lista:{z}:{n}', f'{P[z]["n"]} teria {nasc - bz} anos no nascimento de {n}'))
+    if 'const MOTIV={' in s:
+        T = bloco(s, 'const MOTIV={')
+        for k in T:
+            if k not in P: er.append(f'motivo de {k}, que não existe')
+        for k, p in P.items():
+            for l in 'fm':
+                g = (p.get('lp') or {}).get(l)
+                if not p.get(l) or not g: continue
+                t = T.get(k); t = t.get(l) if isinstance(t, dict) else t
+                if not t: er.append(f'{p["n"]}: ligação "{g}" sem motivo escrito'); continue
+                if len(t[0]) < 25: er.append(f'{p["n"]}: motivo curto demais')
+                for r in t[1]:
+                    if r not in S: er.append(f'{p["n"]}: motivo cita fonte {r}, que não existe')
+                if g == 'provado' and not any(r in S and tipo(S, r) == 'primaria' for r in t[1]): er.append(f'{p["n"]}: motivo de "provado" sem documento')
     ids = re.findall(r'^"?(\w+)"?:\{ ?"?n"?:', s, re.M)
     for k in sorted({k for k in ids if ids.count(k) > 1}): er.append(f'código de ficha repetido: {k}')
     if 'const OI=[' in s:
