@@ -412,3 +412,13 @@ Lançados no site no mesmo dia.
 - **Filhos de Leiria Júnior e Francisca:** os seis estão completos, com Newton.
 - **Filhos de Murilo e Benita:** três, com Nicia. José Sérgio Figueiredo Rodrigues, citado no blog da Família Bezerra, deve ser primo e ficou de fora.
 - Pessoas vivas entram só com o nome.
+
+### Nomes inteiros dos irmãos, quatro gerações (30/12/2026)
+
+- **Irmãos de Newton:** os cinco com sobrenome, no discurso do deputado João Ananias (Câmara, 29/10/2013).
+- **Irmãos de Célia:** o álbum das primeiras-damas lista nove filhos. Entrou Luís Carlos Oliveira, que faltava, e os outros ganharam o sobrenome.
+- **Irmã de Francisco Domingues Lousada:** Filomena Domingues Louzada, tia que criou Mário (Vicente Freitas, p. 207).
+- **Marieta Louzada:** parteira, irmã de Mário no mesmo livro. Talvez seja Maria Domingues Lousada (1901). Não entrou na lista.
+- **Ainda só com o primeiro nome (16):** Francisco (1850), Alexandrina (1832), José (1833), Maria (1839) e outra Maria (1842) Menescal, Maria (1877), Rita (1842), Manoel (1868), Izabel (1887), Maria (1888), Guilhermina (1892), Manoel (1856), Joaquim (1854), Francisca e José Soeiro, Maria Rios (1849). Ver no FamilySearch se há casamento ou óbito com o nome de adulto.
+- **Sem nenhum irmão conhecido:** Maria Joaquina de Melo Andrade, José Pedro de Oliveira, Anna Joaquina da Conceição, Joaquim Monteiro dos Santos e Angélica Monteiro da Costa.
+- O Chrome não respondeu neste dia, então o FamilySearch não foi consultado.
