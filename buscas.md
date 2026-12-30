@@ -432,6 +432,7 @@ Lançados no site no mesmo dia.
 - **Conferir:** Cunegundes Araújo (1896 a 1968) aparece no índice com os pais João e Ursulina Araújo. A mãe já teria perto de 50 anos, então ficou de fora.
 - **Família de José Vicente Leiria:** o casamento de Rosa de Andrade Leiria (Rio, matriz da Glória, 8/7/1886) dá a mulher dele, Anna Joaquina de Andrade Leiria, e a freguesia, São Mateus, Espírito Santo.
 - **Buscados sem resultado no Espírito Santo, pelo índice:** José Vicente Leiria, e batismo de Joaquim com esse pai, de 1840 a 1862.
-- **Pais de Manuel Leiria, de provável a certo:** batismo em Maceió (5/6/1889) e óbito no Rio (9/12/1935), os dois só no índice.
-- **Divergência:** o índice do batismo dá 25/3/1889 e Maceió; as biografias dão 21/3/1889 e Fortaleza.
-- **Próximos passos:** ler as imagens do batismo de 1889 e do óbito de 1935; livros de São Mateus sem índice; jornal citado pela árvore para a morte de José Vicente, em 29/1/1875 (Hemeroteca, bib 709506, página 10894).
+- **Pais de Manuel Leiria, de provável a provado:** óbito no Rio (9/12/1935), lido na imagem, com os dois pais. O batismo em Maceió (5/6/1889), só no índice, dá os mesmos nomes.
+- **Divergência:** o índice do batismo dá 25/3/1889 e Maceió; as biografias dão 21/3/1889 e Fortaleza. Um segundo índice da mesma página também lê 25 de março, com o ano errado (1880). O óbito diz natural do Ceará.
+- **Imagem do batismo:** só abre em centro do FamilySearch ou biblioteca afiliada. Filme 1365884, grupo 004151424_003_M9S3-CTD, imagem 142.
+- **Próximos passos:** ler o batismo de 1889 em um centro do FamilySearch; livros de São Mateus sem índice; jornal citado pela árvore para a morte de José Vicente, em 29/1/1875 (Hemeroteca, bib 709506, página 10894).

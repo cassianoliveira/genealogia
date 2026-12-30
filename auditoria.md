@@ -43,7 +43,7 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | **Maria da Penha Menescal** | José Menescal da Costa e Maria do Carmo Araújo | provável | Genealogia Sobralense | Batismo de 1845 ou casamento de 31/7/1865, Sobral |
 | Caetano Pinheiro Leitão | Miguel Caetano e Victalina | provado (era sem papel) | Batismo de 20/3/1871, Tamboril, lido na imagem | |
 | Manuel Leiria de Andrade Júnior | Manuel e Maria Celsa | provado | A mesma certidão de 1959 | |
-| Manuel Leiria de Andrade | Joaquim José e Maria Joaquina | provável (estava "provado") | Biografias e Genealogia Sobralense | Batismo de 1889 |
+| Manuel Leiria de Andrade | Joaquim José e Maria Joaquina | provado (30/12/2026) | Óbito de 1935, lido na imagem | Batismo de 1889, na imagem |
 | Maria Celsa de Andrade | Antonio Alves Monteiro e Anna Maria de Oliveira | provável (novos na árvore) | Índice do casamento civil, Canindé, 1/5/1911 | Ler a imagem do registro |
 | **Murilo Bezerra Rodrigues** | João e Maria | sem papel (estava "provado") | Blog da Família Bezerra | Nascimento ou casamento dele |
 | Antônia Bezerra de Figueiredo | Raimundo Nonato e Vicência | sem papel (estava "provado") | Blog da Família Bezerra | Batismo ou casamento dela |

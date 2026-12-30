@@ -136,6 +136,11 @@ Busque pela cota com cinco dígitos, como PT/TT/TSO-IL/028/06321. Pelo nome, o p
 
 - **Casamento, 8/7/1886** (Matrimônios, nov. 1878 a nov. 1903, imagem 132 de 628, termo 32, 3:1:939F-6S92-RT, lida em 30/12/2026): Manuel Pereira da Silva Fontes, viúvo, com Rosa de Andrade Leiria, filha de José Vicente Leiria e de Anna Joaquina de Andrade Leiria, nascida e batizada na freguesia de São Mateus, província do Espírito Santo. Resumo, não transcrição.
 
+## Rio de Janeiro, registro civil
+
+- **Óbito, termo 11.884, 10/12/1935** (Registros de óbito, ago. a dez. 1935, imagem 348 de 365, 3:1:S3HT-D4NS-TWV, lida em 30/12/2026): "Aos dez de Dezembro de mil novecentos trinta e cinco, em cartorio, compareceu Victorino Pires, brasileiro, solteiro, do commercio, com vinte e um annos de idade, residente na Praça da Republica, noventa e um, e, exhibindo um attestado medico firmado pelo Dr. Jorge Soares de Gouvêa, declarou que na Casa de Saude S. José, á rua Macedo Sobrinho, vinte e um, ás dezoito horas e vinte minutos de hontem, falleceu de appendicite, ileus paralyticus, debilitas cordis o 'Dr. Manoel Leiria de Andrade', do sexo masculino, de cor branca, com quarenta e seis annos de idade, advogado e professor de direito, natural do Estado do Ceará, casado com Maria Celso Monteiro e Andrade, filho de Joaquim José de Andrade e de Maria Joaquina de Mello Andrade, era residente na rua Paulo de Frontin, cincoenta e oito, e, cujo corpo vae ser sepultado no cemiterio de São João Baptista. O finado deixa oito filhos sendo seis menores. [...]"
+- Leitura provável: a causa da morte em latim e o nome do médico.
+
 ## Próximas consultas, na ordem
 
 1. Hélia e Aida: abrir as imagens, anotar os números e ler os vizinhos.
