@@ -468,3 +468,15 @@ Lançados no site no mesmo dia.
 | Maria José da Silveira, Pedro de Araújo Oliveira, Diogo Lopes, Vicente Lopes | Ninguém de mesmo nome e época | Não prova ausência |
 
 - **Pista nova:** João "Ferrêdo" de Oliveira, nascido em 1931 e morto em julho de 1950, sepultado em Acaraú, filho de João Oliveira Araújo e "Honorina Conrado Oliveira" (só o índice do óbito). Pode ser irmão de José Milton. Perguntar à família e ler a imagem.
+
+### Ricardo de Souza Neves: dossiê recebido em 30/12/2026
+
+Material reunido por outra IA a partir das Recordações da ficha LRYG-MLF. As transcrições dos trechos que citam Ricardo foram conferidas nas imagens antes de entrar.
+
+- **Leituras resolvidas:** patente registrada na folha 24 (não 14); 2º suplente de Santana, Luiz José de Farias Junior; 1º suplente do Marco, Antonio Acursio de Araujo. O selo parece 360$000, e o dossiê lia 350$000.
+- **Foto de grupo atribuída a 1860 (Wikimedia Commons):** não usar. Em 1860 Ricardo teria 15 anos, e o homem no centro é adulto. Origem sem prova.
+- **Retratos coloridos ou refeitos por IA:** não usar. Cada um mostra uma cor de olhos.
+- **Sem fonte, fora do site:** filiação ao Partido Republicano Conservador e o apelido "Neves" por ser muito branco e loiro (anotações na aba Colaborar).
+- **Falta:** abrir as 20 fontes da ficha, com prioridade para o batismo (Sobral, 1845), o casamento de 28/5/1885 e o óbito (Marco, 1936), que podem confirmar os pais e explicar o sobrenome.
+- **Falta:** descobrir o arquivo de origem dos ofícios e da patente, e o título dos jornais de 1881 e 1891.
+- **Pista:** o Joaquim Pereira de Vasconcellos da carta de 1881 tem o nome do antepassado nascido em 1812, que teria 69 anos. Não ligar sem outra coincidência.
