@@ -155,5 +155,11 @@ Busque pela cota com cinco dígitos, como PT/TT/TSO-IL/028/06321. Pelo nome, o p
 | Casamento, 28/5/1885 | Santana do Acaraú, Matrimônios 1852 a 1885, imagem 298, 33S7-8BZS-JRD | Ricardo, viúvo, com Rita do Carmo d'Araujo, filha legítima de Manoel Joaquim d'Araujo e Maria José d'Assumpção; dispensa de parentesco |
 | Batismo de Maria (Iza), 29/9/1890 | Santana do Acaraú, Batismos 1884 a 1892, imagem 215, 33SQ-GBC2-TK9 | Nascida em 28/7/1890, filha legítima de Ricardo e Dona Rita de Souza Neves |
 | Três registros tardios, 1931 | Marco, só índice: 6V4K-W61Z, 6V4J-SGGL, 6V4K-F3ZC | Avós paternos Reinaldo Gomes da Silva e Maria Souza de Jesus |
+| Batismo de Rita, nov. 1833 | Sobral, Batismos 1832 a 1835, imagem 73, 33SQ-GBCV-ZYL | Filha legítima de Reinaldo Gomes da Silva e Maria Joaquina de Jesus |
+| Casamento de Vicente Gomes da Silva, 14/9/1847 | Sobral, Matrimônios 1842 a 1854, imagem 83, 33S7-9BCL-99W | Mesmos pais. Noiva Innocencia Rita, filha de José Vicente (Moleiro?) e Isabel Vicencia da Silva; 2º grau de consanguinidade |
+| Casamento de Rita Maria da Conceição, abr. 1855 | Acaraú, Matrimônios 1843 a 1865, imagem 68, 33S7-9BC2-JYC | Filha de Reinaldo Gomes da Silva e Maria Joaquina da Conceição |
+| Casamento de Francisco da Silveira, mai. 1867 | Santana, Matrimônios 1852 a 1885, imagem 74, 33S7-9BZS-KNK | A noiva é filha de Reinaldo Gomes da Silva e Maria Joaquina, já falecida |
 
-Ainda por ler, todos ligados às fichas do FamilySearch: casamento de Rita Maria, filha de Reinaldo (33S7-9BC2-JYC), casamento de Maria Joaquina com Francisco da Silveira (33S7-9BZS-KNK), batismo de Rita Maria, 1833 (33SQ-GBCV-ZYL), batismo de Isabel (33S7-LBC2-YDK) e de Manoel (33S7-8BC2-YBV).
+Primeiro casamento de Ricardo (1864): vistas as imagens 51 a 58 do livro de Santana, em tela, só no que coube e no que restou das folhas. Ele não apareceu. Muitas folhas perderam metade do texto, então isso não prova que o termo não existiu.
+
+Ainda por ler: batismo de Isabel (33S7-LBC2-YDK) e de Manoel (33S7-8BC2-YBV), filhos de Ricardo.
