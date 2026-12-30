@@ -406,3 +406,9 @@ Lançados no site no mesmo dia.
 - **Ficaram de fora:** Manoel Joaquim (1865), Justina (1870) e Joaquim Figueira de Andrade (1874), nascidos antes do casamento de 1876 (a mãe atribuída teria 3 anos em 1865); Maria Leiria Monteiro de Andrade (batizada em 1926), provável repetição de Maria José, porque a família fala em oito filhos; Anna (1906) e Manoel Bezerra da Silva (1909), que não estão na lista do blog e têm pais de nome comum.
 - **Sem resultado:** irmãos de Benita pelo índice, com os pais Pedro Figueiredo e Antônia Bezerra, em Aurora e no Ceará. Os Pedro Figueiredo que aparecem têm outra mulher.
 - **Próximo passo:** ler o casamento de Joaquim José e Maria Joaquina, Fortaleza, 6/9/1876, que pode provar os pais dos dois.
+
+### Irmãos informados pela família (29/12/2026)
+
+- **Filhos de Leiria Júnior e Francisca:** os seis estão completos, com Newton.
+- **Filhos de Murilo e Benita:** três, com Nicia. José Sérgio Figueiredo Rodrigues, citado no blog da Família Bezerra, deve ser primo e ficou de fora.
+- Pessoas vivas entram só com o nome.
