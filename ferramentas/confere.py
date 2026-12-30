@@ -151,6 +151,8 @@ def fotos(s, P):
     raiz = os.path.join(AQUI, '..'); er = []
     nomes = {p['ph'][0] for p in P.values() if p.get('ph')} | set(re.findall(r'(?:src|href)="([\w/-]+\.(?:jpg|png))"', s))
     if 'const FT={' in s: nomes |= {f'fotos/{k}.jpg' for k in bloco(s, 'const FT={')}
+    if 'const DC=[' in s: nomes |= {f'fotos/{d["img"][0]}.jpg' for d in bloco(s, 'const DC=[') if d.get('img')}
+    nomes |= {n for n in ('previa.jpg',) if n in s}
     for n in sorted(nomes):
         c = os.path.join(raiz, n)
         if not os.path.exists(c): er.append(f'foto {n} não existe'); continue

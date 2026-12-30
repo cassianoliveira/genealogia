@@ -2,7 +2,7 @@
 
 Árvore genealógica interativa: gráfico em leque, linha do tempo, mapa com viagem guiada, narrativa em capítulos, carta genealógica em A2 e lista de fontes.
 
-O site é estático: `index.html`, as imagens da carta, os retratos `foto-*.jpg` e a pasta `fotos/`. Não há etapa de build.
+O site é estático: `index.html`, as imagens da carta, os retratos `foto-*.jpg` e a pasta `fotos/`. Não há etapa de build. A pasta `p/` tem uma página de entrada por pessoa falecida, só para o link mostrar nome e datas no WhatsApp; ela leva à ficha em `index.html#pessoa/id`. Pessoa viva não tem página ali.
 
 ## Publicar no GitHub Pages
 
@@ -41,5 +41,6 @@ A checagem e a contagem de origens se inspiram em ideias de [genealogy-toolkit](
 
 - Retratos: só de quem já morreu.
 - Lugares e épocas (`fotos/`): cada legenda traz autor, data, licença e link. Quando a imagem é de outra época ou de outra pessoa, a legenda diz.
+- `fotos/doc-*.jpg`: trechos das *Denunciações de Pernambuco* (1593 a 1595), da cópia marcada como domínio público no Internet Archive. As imagens de registros do FamilySearch não são publicadas, porque os termos dele proíbem: a ficha traz a transcrição, um desenho da página e o link.
 - IBGE, *Enciclopédia dos Municípios Brasileiros*, vol. 16 (1959): domínio público. Recortadas, com a trama da impressão suavizada.
 - Wikimedia Commons: imagens reduzidas. As licenças CC BY e CC BY-SA valem para cada foto, não para o resto do site.
