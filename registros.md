@@ -147,3 +147,13 @@ Busque pela cota com cinco dígitos, como PT/TT/TSO-IL/028/06321. Pelo nome, o p
 2. Batismo de Mário, termo 27: ler do 22 ao 32.
 3. Acaraú, Livro 2, folha 22v.
 4. Tamboril, termos 30 e 32.
+
+## Coronel Ricardo de Souza Neves (30/12/2026)
+
+| Registro | Onde | O que diz |
+|---|---|---|
+| Casamento, 28/5/1885 | Santana do Acaraú, Matrimônios 1852 a 1885, imagem 298, 33S7-8BZS-JRD | Ricardo, viúvo, com Rita do Carmo d'Araujo, filha legítima de Manoel Joaquim d'Araujo e Maria José d'Assumpção; dispensa de parentesco |
+| Batismo de Maria (Iza), 29/9/1890 | Santana do Acaraú, Batismos 1884 a 1892, imagem 215, 33SQ-GBC2-TK9 | Nascida em 28/7/1890, filha legítima de Ricardo e Dona Rita de Souza Neves |
+| Três registros tardios, 1931 | Marco, só índice: 6V4K-W61Z, 6V4J-SGGL, 6V4K-F3ZC | Avós paternos Reinaldo Gomes da Silva e Maria Souza de Jesus |
+
+Ainda por ler, todos ligados às fichas do FamilySearch: casamento de Rita Maria, filha de Reinaldo (33S7-9BC2-JYC), casamento de Maria Joaquina com Francisco da Silveira (33S7-9BZS-KNK), batismo de Rita Maria, 1833 (33SQ-GBCV-ZYL), batismo de Isabel (33S7-LBC2-YDK) e de Manoel (33S7-8BC2-YBV).

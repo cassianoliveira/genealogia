@@ -477,6 +477,6 @@ Material reunido por outra IA a partir das Recordações da ficha LRYG-MLF. As t
 - **Foto de grupo atribuída a 1860 (Wikimedia Commons):** não usar. Em 1860 Ricardo teria 15 anos, e o homem no centro é adulto. Origem sem prova.
 - **Retratos coloridos ou refeitos por IA:** não usar. Cada um mostra uma cor de olhos.
 - **Sem fonte, fora do site:** filiação ao Partido Republicano Conservador e o apelido "Neves" por ser muito branco e loiro (anotações na aba Colaborar).
-- **Falta:** abrir as 20 fontes da ficha, com prioridade para o batismo (Sobral, 1845), o casamento de 28/5/1885 e o óbito (Marco, 1936), que podem confirmar os pais e explicar o sobrenome.
+- **As 20 fontes da ficha foram listadas em 30/12/2026.** Não há batismo nem óbito de Ricardo entre elas. O casamento de 1885 e o batismo de Maria Iza foram lidos na imagem; ver `registros.md`.
 - **Falta:** descobrir o arquivo de origem dos ofícios e da patente, e o título dos jornais de 1881 e 1891.
 - **Pista:** o Joaquim Pereira de Vasconcellos da carta de 1881 tem o nome do antepassado nascido em 1812, que teria 69 anos. Não ligar sem outra coincidência.
