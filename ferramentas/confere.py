@@ -120,6 +120,8 @@ def confere(s, P, M, S, Q):
                 for z in (f, m):
                     bz = y(z, 'by') if z else None
                     if nasc and bz and not 12 <= nasc - bz <= (75 if z == f else 50): al.append((f'lista:{z}:{n}', f'{P[z]["n"]} teria {nasc - bz} anos no nascimento de {n}'))
+    ids = re.findall(r'^"?(\w+)"?:\{ ?"?n"?:', s, re.M)
+    for k in sorted({k for k in ids if ids.count(k) > 1}): er.append(f'código de ficha repetido: {k}')
     if 'const OI=[' in s:
         for k, rs, zs in bloco(s, 'const OI=['):
             if k not in P: er.append(f'lista de irmãos: {k} não existe'); continue

@@ -422,3 +422,12 @@ Lançados no site no mesmo dia.
 - **Ainda só com o primeiro nome (16):** Francisco (1850), Alexandrina (1832), José (1833), Maria (1839) e outra Maria (1842) Menescal, Maria (1877), Rita (1842), Manoel (1868), Izabel (1887), Maria (1888), Guilhermina (1892), Manoel (1856), Joaquim (1854), Francisca e José Soeiro, Maria Rios (1849). Ver no FamilySearch se há casamento ou óbito com o nome de adulto.
 - **Sem nenhum irmão conhecido:** Maria Joaquina de Melo Andrade, José Pedro de Oliveira, Anna Joaquina da Conceição, Joaquim Monteiro dos Santos e Angélica Monteiro da Costa.
 - O Chrome não respondeu neste dia, então o FamilySearch não foi consultado.
+
+### FamilySearch, com o Chrome de volta (30/12/2026)
+
+- **Achado:** casamento de 6/9/1876 na Catedral de Fortaleza. Prova José Vicente Leiria como pai de Joaquim José de Andrade, e José Gonçalves de Mello com Anna Isabel de Mello como pais de Maria Joaquina.
+- **Izabel (1887):** é Isabel Araújo, falecida em abril de 1959, em Acaraú (índice do óbito, mesmos pais). O óbito tem dois registros.
+- **Buscados sem resultado, pelo casal de pais:** Guilhermina e Maria Silveira, Manoel Silveira (1856), Alexandrina Martins, José e as duas Marias Menescal, Francisca e José Soeiro, Rita de Araújo, Maria Rios, Maria de Oliveira, irmãos de José Pedro de Oliveira e de Anna Joaquina da Conceição.
+- **Não buscados:** Manoel (1868), só na busca geral dos filhos de João de Araújo e Ursulina; Joaquim (1854) e Francisco (1850).
+- **Conferir:** Cunegundes Araújo (1896 a 1968) aparece no índice com os pais João e Ursulina Araújo. A mãe já teria perto de 50 anos, então ficou de fora.
+- **Próximo passo:** no Espírito Santo, batismo de Joaquim José e família de José Vicente Leiria.
