@@ -298,7 +298,7 @@ Não se sabe se esses documentos sobreviveram.
 
 | Nº | Ano | Inventariado | Inventariante | O que pode provar |
 |---|---|---|---|---|
-| 225 | 1792 | José de Araújo Costa (Cap.) | Beatriz de Vasconcelos | Diogo Lopes, filho de José e Brites: seis dos sete caminhos de Cassiano |
+| 225 | 1792 | José de Araújo Costa (Cap.) | Beatriz de Vasconcelos | Diogo Lopes, filho de José e Brites: os seis caminhos de Cassiano |
 | 452 | 1819 | Francisco de Araújo Costa | Rita Maria de Vasconcelos | Maria do Carmo Araújo, filha dos dois |
 | 252 | 1795 | Joaquim dos Reis Gomes | Antônia Maria do Espírito Santo | Rita, filha dos dois |
 | 327 | 1802 | Inês Madeira de Vasconcelos | Antônio Álvares Linhares | Antônia, filha de Inez; resolve a dúvida da mãe aos 51 anos |
@@ -480,3 +480,11 @@ Material reunido por outra IA a partir das Recordações da ficha LRYG-MLF. As t
 - **As 20 fontes da ficha foram listadas em 30/12/2026.** Não há batismo nem óbito de Ricardo entre elas. O casamento de 1885 e o batismo de Maria Iza foram lidos na imagem; ver `registros.md`.
 - **Falta:** descobrir o arquivo de origem dos ofícios e da patente, e o título dos jornais de 1881 e 1891.
 - **Pista:** o Joaquim Pereira de Vasconcellos da carta de 1881 tem o nome do antepassado nascido em 1812, que teria 69 anos. Não ligar sem outra coincidência.
+
+### Gomes Parente retirados da árvore (30/12/2026)
+
+Saíram oito pessoas acima de Reinaldo Gomes da Silva: Diogo Gomes Parente, Joana Francisca do Espírito Santo, Inácio Gomes Parente, Francisca de Araújo Costa (casada em 1777; segue como filha de José e Brites), Manoel da Silva Sampaio, Antônia Maria da Assunção, Manuel Gomes Parente e Catarina Lopes.
+
+- **Motivo:** a ligação de Reinaldo com Diogo só existe na tradição oral. Quatro registros de igreja, de 1833 a 1867, o chamam de Gomes da Silva.
+- **Efeito:** Cassiano fica com seis caminhos até Branca Dias. Antes eram sete. Os avós paternos dele deixam de ter linha até ela.
+- **O que traria o ramo de volta:** casamento de Reinaldo e Maria Joaquina (Sobral, c. 1828) ou inventário de Diogo Gomes Parente que o cite.
