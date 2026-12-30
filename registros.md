@@ -132,6 +132,10 @@ Busque pela cota com cinco dígitos, como PT/TT/TSO-IL/028/06321. Pelo nome, o p
 - **Casamento, 6/9/1876** (Matrimônios, jun. 1872 a nov. 1878, imagem 227 de 319, lida em 30/12/2026): "Aos seis de Setembro de mil oito centos setenta e seis, na Cathedral, as cinco horas da tarde, em minha presença e das testemunhas João José de Oliveira e João Francisco da Silva Castro, se receberam em matrimonio por palavras de presente [...] Joaquim José de Andrade e Maria Joaquina de Mello, elle filho legitimo de José Vicente Leiria, e ella filha legitima de José Gonçalves de Mello, já fallecido, e Anna Isabel de Mello. O nubente é natural da Provincia do Espirito Santo, e a nubente desta, e ambos moradores neste Curato."
 - O índice do FamilySearch errou o noivo (José de Mello) e lhe deu como mãe Maria José Gonçalves de Mello. Vale a imagem.
 
+## Rio de Janeiro, Nossa Senhora da Glória
+
+- **Casamento, 8/7/1886** (Matrimônios, nov. 1878 a nov. 1903, imagem 132 de 628, termo 32, 3:1:939F-6S92-RT, lida em 30/12/2026): Manuel Pereira da Silva Fontes, viúvo, com Rosa de Andrade Leiria, filha de José Vicente Leiria e de Anna Joaquina de Andrade Leiria, nascida e batizada na freguesia de São Mateus, província do Espírito Santo. Resumo, não transcrição.
+
 ## Próximas consultas, na ordem
 
 1. Hélia e Aida: abrir as imagens, anotar os números e ler os vizinhos.
