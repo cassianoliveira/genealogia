@@ -436,3 +436,11 @@ Lançados no site no mesmo dia.
 - **Divergência:** o índice do batismo dá 25/3/1889 e Maceió; as biografias dão 21/3/1889 e Fortaleza. Um segundo índice da mesma página também lê 25 de março, com o ano errado (1880). O óbito diz natural do Ceará.
 - **Imagem do batismo:** só abre em centro do FamilySearch ou biblioteca afiliada. Filme 1365884, grupo 004151424_003_M9S3-CTD, imagem 142.
 - **Próximos passos:** ler o batismo de 1889 em um centro do FamilySearch; livros de São Mateus sem índice; jornal citado pela árvore para a morte de José Vicente, em 29/1/1875 (Hemeroteca, bib 709506, página 10894).
+
+### Documentos nos cartões (30/12/2026)
+
+- **Entraram 24 registros do FamilySearch**, com transcrição lida na imagem, desenho da página e link. Eram 13 cartões com documento e agora são 65.
+- **Ficaram sem transcrição:** batismo de Vicente (1822), página rasgada e com tinta vazada; batismo de José Pedro (1838), letra difícil. Seguem como fonte, com link.
+- **Correções da releitura:** o casamento de Rosa de Andrade Leiria é o termo 82, não 32. O padrinho de Sílvio é Leocádio da Costa Araújo.
+- **Torre do Tombo:** o Regulamento de Reprodução (Despacho 6852/2015) permite publicar com autorização por formulário. Na internet, só miniatura de até 314 x 235 pontos, com marca do arquivo e link, por 3 anos.
+- **Arquivo Distrital de Braga:** é da Universidade do Minho e não achei a regra dele. Falta perguntar.

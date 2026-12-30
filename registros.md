@@ -134,7 +134,7 @@ Busque pela cota com cinco dígitos, como PT/TT/TSO-IL/028/06321. Pelo nome, o p
 
 ## Rio de Janeiro, Nossa Senhora da Glória
 
-- **Casamento, 8/7/1886** (Matrimônios, nov. 1878 a nov. 1903, imagem 132 de 628, termo 32, 3:1:939F-6S92-RT, lida em 30/12/2026): Manuel Pereira da Silva Fontes, viúvo, com Rosa de Andrade Leiria, filha de José Vicente Leiria e de Anna Joaquina de Andrade Leiria, nascida e batizada na freguesia de São Mateus, província do Espírito Santo. Resumo, não transcrição.
+- **Casamento, 8/7/1886** (Matrimônios, nov. 1878 a nov. 1903, imagem 132 de 628, termo 82, 3:1:939F-6S92-RT, lida em 30/12/2026): Manuel Pereira da Silva Fontes, viúvo, com Rosa de Andrade Leiria, filha de José Vicente Leiria e de Anna Joaquina de Andrade Leiria, nascida e batizada na freguesia de São Mateus, província do Espírito Santo. Resumo, não transcrição.
 
 ## Rio de Janeiro, registro civil
 
