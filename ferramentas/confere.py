@@ -108,6 +108,9 @@ def confere(s, P, M, S, Q):
                 if z and z not in P: er.append(f'lista de filhos: {z} não existe')
             for r in rs:
                 if r not in S: er.append(f'lista de filhos de {f}: fonte {r} não existe')
+            for n, _ in zs:
+                for z in P:
+                    if P[z]['n'].lower() == n.lower() and (f and P[z].get('f') == f or m and P[z].get('m') == m): er.append(f'{n} já tem ficha ({z}) e está repetido na lista')
             for n, a in zs:
                 an = [int(x) for x in re.findall(r'\d{4}', a)]; mae, pai = y(m, 'dy') if m else None, y(f, 'dy') if f else None
                 nasc = an[0] if an and not a.startswith('–') else None
