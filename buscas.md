@@ -538,3 +538,15 @@ Filme 005190603 do FamilySearch (batismos de Sobral). Procura na transcrição a
 
 - Cassiano enviou por e-mail o pedido de fotos das primeiras folhas (título de herdeiros) dos inventários nº 225, 252, 327 e 452, com prioridade para o 225. Aguardando resposta.
 - O texto também pergunta por custo, autorização para publicar a transcrição e atendimento em Sobral.
+
+### Processo de Violante Dias, nº 5775 (31/12/2026)
+
+- **Onde:** Torre do Tombo, PT/TT/TSO-IL/028/05775, 20 imagens no Digitarq. Todas vistas. Antes só a 3 e a 6 tinham sido lidas em parte.
+- **Como:** cada imagem foi tratada no navegador, dividindo a cor de cada ponto pela média do entorno (raio de 22 pontos, canal verde). A mancha quase some e a tinta fica.
+- **Achou, fl. 2 (imagem 3), 21/7/1543:** António Afonso, a palavra seguinte parece mercador; pais Pedro Dias e Branca Dias, cristãos-novos. A leitura bate com a ficha do arquivo, que dá os pais sem colchetes. A ligação passou a "provado".
+- **Achou, na mesma folha:** passagem pela Galiza, dívida com o mestre do navio, esconderijo em Lisboa, e Jorge Fernandes, irmão de um genro que está no Brasil. A palavra genro vem partida em duas linhas.
+- **Achou, fl. 3v e 4 (imagens 6 e 7):** 31/7/1543, "pam vejo e na ley de Moyses creo"; agosto de 1543, Branca, mulher de Diogo Fernandes, vivia junto da mãe em Viana uns oito anos antes. O dia de agosto não está seguro.
+- **Corrigido:** o interrogatório é de julho, não de junho.
+- **Não achou:** avós, tios ou irmãos de Violante; nem frase que diga António Afonso pai de Branca ou de Isabel.
+- **Ilegível:** meio das folhas 2v, 4 e 5, e a petição virada de lado na fl. 8v (imagem 16). Um leitor de letra do século 16 pode tirar mais.
+- **Licença:** o Digitarq mostra CC BY-SA 4.0 nestas imagens. O regulamento de 2015, anotado acima, pedia autorização. Seguimos a licença que aparece hoje junto do arquivo, com crédito.
