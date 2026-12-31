@@ -1,20 +1,27 @@
 #!/usr/bin/env python3
 """Confere os dados da árvore antes de publicar.
 
-Uso: python3 ferramentas/confere.py [arquivo.html] [--elos]
+Uso: python3 ferramentas/confere.py [arquivo.html] [--elos] [--base REF]
 
 Reprova (saída 1): pai ou fonte inexistente, sexo trocado, laço, data impossível
 sem explicação em avisos.json, "provado" sem documento, "provado" ou "certo"
 apoiado só em fonte lida em trecho, "conflito" sem duas fontes, dado de pessoa viva, foto que falta ou que
-não é imagem, travessão no texto. Com --elos, mostra duas filas de ligações sem prova:
+não é imagem, travessão no texto, marca de leitura mal escrita. Com --base HEAD, compara
+com a versão publicada e reprova se sumir pessoa, fonte, pai, mãe, data, foto ou documento,
+ou se uma ligação deixar de ser "provado" ou "certo", sem motivo escrito em retirados.json. Com --elos, mostra duas filas de ligações sem prova:
 a de Branca Dias (quantos caminhos passam pelo elo) e a da árvore inteira
 (quantos antepassados se perdem se o elo cair).
 Precisa do Node, só para ler os dados que estão dentro da página.
 """
-import datetime, json, os, re, subprocess, sys
+import datetime, json, os, re, subprocess, sys, tempfile
 from collections import Counter
 AQUI = os.path.dirname(os.path.abspath(__file__))
 args = [a for a in sys.argv[1:] if not a.startswith('--')]
+BASE = None
+if '--base' in sys.argv:
+    i = sys.argv.index('--base') + 1
+    if i >= len(sys.argv): sys.exit('--base pede uma versão, por exemplo HEAD')
+    BASE = sys.argv[i]; args.remove(BASE)
 ARQ = args[0] if args else os.path.join(AQUI, '..', 'index.html')
 RAIZES = {'ca': 'Cassiano', 'nt': 'Nathália'}
 TRONCO = 'bd'
@@ -190,6 +197,58 @@ def fotos(s, P):
         if p.get('viv') and p.get('ph'): er.append(f'{p["n"]}: foto de pessoa viva')
     return er
 
+def marcas(s):
+    """Colchetes das transcrições: [?palavra], [a|b], [ilegível], [em branco] e […]. Qualquer outro é erro de digitação."""
+    er = []
+    if 'const DC=[' not in s: return er
+    for d in bloco(s, 'const DC=['):
+        q = d.get('q') or ''
+        if q.count('[') != q.count(']'): er.append(f'transcrição "{d["t"]}": colchete sem par')
+        for m in re.findall(r'\[([^\]]*)\]', q):
+            if not re.fullmatch(r'\?[^?|]+|[^?|]+(\|[^?|]+)+|ilegível|em branco|…', m) or not (m[0] == '?' or '|' in m or m in ('ilegível', 'em branco', '…')):
+                er.append(f'transcrição "{d["t"]}": marca [{m}] desconhecida')
+    return er
+
+def buscas(s, P):
+    """Listas de pistas abertas e de buscas sem resultado."""
+    er = []
+    for cab, campos in (('const PA=[', 'pqon'), ('const BS=[', 'pqongd')):
+        if cab not in s: continue
+        for b in bloco(s, cab):
+            falta = [c for c in campos if not b.get(c)]
+            if falta: er.append(f'busca "{b.get("q")}": falta {", ".join(falta)}')
+            for k in b.get('p', []):
+                if k not in P: er.append(f'busca "{b.get("q")}": {k} não existe')
+                elif P[k].get('viv'): er.append(f'busca "{b.get("q")}": {P[k]["n"]} é pessoa viva')
+            if 'g' in campos and b.get('g') not in ('lido', 'perdido', 'parte', 'maquina'): er.append(f'busca "{b.get("q")}": alcance {b.get("g")} desconhecido')
+    return er
+
+def perdas(a, b):
+    """O que existia na versão publicada (a) e não existe mais na nova (b). Devolve {código: frase}."""
+    (sa, Pa, _, Sa, _), (sb, Pb, _, Sb, _) = a, b
+    r = {}
+    for k in Sa:
+        if k not in Sb: r[f'fonte:{k}'] = f'sumiu a fonte {k}, {Sa[k][1]}'
+    for k, p in Pa.items():
+        if k not in Pb: r[f'pessoa:{k}'] = f'sumiu {p["n"]}'; continue
+        n = Pb[k]
+        for l, nome in (('f', 'pai'), ('m', 'mãe')):
+            if not p.get(l): continue
+            ga = nota(Pa, Sa, k, l)
+            if n.get(l) != p[l]:
+                r[f'{nome}:{k}'] = f'{p["n"]}: a ligação com {nome} {Pa[p[l]]["n"] if p[l] in Pa else p[l]} ({ga}) ' + ('foi trocada' if n.get(l) else 'sumiu')
+            elif ga in ('provado', 'certo') and nota(Pb, Sb, k, l) not in ('provado', 'certo'):
+                r[f'nota:{k}:{l}'] = f'{p["n"]}: {nome} era "{ga}" e agora é "{nota(Pb, Sb, k, l)}"'
+        if n.get('viv'): continue
+        for c, nome in (('b', 'nascimento'), ('d', 'morte'), ('ph', 'foto')):
+            if p.get(c) and not n.get(c): r[f'{nome}:{k}'] = f'{p["n"]}: sumiu {nome}'
+    if 'const DC=[' in sa:
+        ch = lambda s: {(d['r'], d['p'][0]): d['t'] for d in bloco(s, 'const DC=[')} if 'const DC=[' in s else {}
+        da, db = ch(sa), ch(sb)
+        for x in da:
+            if x not in db: r[f'documento:{x[0]}:{x[1]}'] = f'sumiu o documento "{da[x]}"'
+    return r
+
 def acima(P, k, v=None):
     v = set() if v is None else v
     if k in v or k not in P: return v
@@ -262,7 +321,20 @@ def elos(P, S, G):
 if __name__ == '__main__':
     s, P, M, S, Q = carrega(ARQ)
     er, al = confere(s, P, M, S, Q)
-    er += roteiro(s, P, S) + fotos(s, P)
+    er += roteiro(s, P, S) + fotos(s, P) + marcas(s) + buscas(s, P)
+    if BASE:
+        g = subprocess.run(['git', '-C', os.path.join(AQUI, '..'), 'show', f'{BASE}:index.html'], capture_output=True, text=True, encoding='utf8')
+        if g.returncode: er.append(f'não consegui ler a versão publicada ({BASE}): sem ela, não dá para saber o que sumiu')
+        else:
+            with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf8') as t: t.write(g.stdout)
+            try: pe = perdas(carrega(t.name), (s, P, M, S, Q))
+            finally: os.remove(t.name)
+            rt = json.load(open(os.path.join(AQUI, 'retirados.json'), encoding='utf8'))
+            for k, q in pe.items():
+                if len(rt.get(k, '')) < 15: er.append(f'perda sem motivo [{k}]: {q}')
+                else: print(f'retirado com motivo [{k}]: {q}')
+            for k in rt:
+                if not k.startswith('_') and k not in pe: print('motivo que já pode sair de retirados.json:', k)
     tr = [k for k in S if so_trecho(S, k)]
     av = json.load(open(os.path.join(AQUI, 'avisos.json'), encoding='utf8'))
     for k, t in al:

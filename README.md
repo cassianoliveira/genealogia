@@ -14,6 +14,12 @@ O site é estático: `index.html`, as imagens da carta, os retratos `foto-*.jpg`
 
 `python3 ferramentas/confere.py` lê os dados de `index.html` e reprova pai ou fonte inexistente, data impossível, "provado" sem documento, "provado" ou "certo" apoiado só em fonte lida em trecho, foto que falta ou que não é imagem, e dado de pessoa viva. Alerta de data já examinado fica explicado em `ferramentas/avisos.json`. Com `--elos`, lista as ligações sem prova, das mais pesadas para as mais leves.
 
+**Trava contra perda.** `python3 ferramentas/confere.py --base HEAD` compara com a última versão publicada e reprova se sumir pessoa, fonte, pai, mãe, data de nascimento ou de morte, foto ou documento, ou se uma ligação deixar de ser "provado" ou "certo". Quando a retirada é de propósito, o motivo vai em `ferramentas/retirados.json`, com o código que o programa mostra. Depois de publicado, a linha sai de lá e o caso fica em `descartados.md`. Roda sozinha antes de cada publicação.
+
+**Marcas nas transcrições.** `[?palavra]` é leitura provável; `[palavra|outra]`, duas leituras possíveis; `[ilegível]`, ninguém leu; `[em branco]`, vazio no original; `[…]`, trecho pulado. A página mostra as dúvidas com pontilhado e uma legenda.
+
+**Buscas no site.** A aba Perguntas tem três listas: perguntas, pistas abertas (`PA` em `index.html`) e buscas sem resultado (`BS`). Só `lido` diz que o registro não está no livro; `maquina` é busca do computador e `parte`, leitura incompleta. O diário completo continua em `buscas.md`.
+
 Toda ligação com nota escolhida à mão tem uma frase que explica o porquê, com a fonte (`MOTIV`). O programa reprova ligação sem motivo, motivo curto demais e "provado" cujo motivo não cita documento.
 
 Antes de dar uma ligação nova como "provado":

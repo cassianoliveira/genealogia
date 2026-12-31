@@ -179,7 +179,7 @@ main>section{display:none}main>section.on{display:block}
 #pan .comum{margin:var(--e-3) 0 0}
 #pan .doc{margin:0 0 var(--e-4)}#pan .doc .rec{position:relative;display:block;margin:var(--e-2) 0;border:1px solid var(--rule);border-radius:var(--r-1);overflow:hidden;background:#fff}#pan .doc .rec img{display:block;width:100%;height:auto}
 #pan .doc i.mk{position:absolute;background:#e0b040;mix-blend-mode:multiply;opacity:.45;border-radius:2px}#pan .doc i.mk.eu{opacity:1}
-#pan .doc blockquote{margin:var(--e-2) 0;padding:0;font-style:italic}#pan .doc figcaption{font-size:var(--t-2);line-height:1.4;color:var(--mute)}
+#pan .dv{border-bottom:2px dotted var(--sig)}#pan .dv sup{font-size:.7em;line-height:0;color:var(--sig)}#pan .dv i{font-style:normal;color:var(--mute)}#pan .dv.il{border:0;color:var(--mute);font-style:normal}#pan .dvl{margin:0 0 var(--e-2);font-size:var(--t-2);color:var(--mute)}#pan .doc blockquote{margin:var(--e-2) 0;padding:0;font-style:italic}#pan .doc figcaption{font-size:var(--t-2);line-height:1.4;color:var(--mute)}
 .pq{margin:var(--e-1) 0 0;font-size:var(--t-2);color:var(--mute)}.pq b{font-weight:600}.maisd>summary{cursor:pointer;min-height:44px;display:list-item;padding:var(--e-2) 0}.folha{display:block;width:min(100%,240px);margin:var(--e-2) 0}.folha.so{width:min(50%,120px)}.folha rect{fill:var(--bg);stroke:var(--gold)}.folha path{stroke:var(--mute);opacity:.45;stroke-width:1.4}.folha .mk{fill:var(--gold);fill-opacity:.4;stroke:var(--gold);stroke-width:2}
 #pan ul.fam{list-style:none;margin:0 0 var(--e-2);padding:0}#pan ul.fam li{margin:2px 0}#pan ul.fam small{color:var(--mute)}
 .pc .pcm{color:var(--mute);font-family:var(--fu);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums;margin-top:2px}
@@ -193,6 +193,7 @@ main>section{display:none}main>section.on{display:block}
 @media(max-width:839px){.modo{top:76px;left:22px;right:auto}.fanwrap:not(.mc) .cart{top:130px}.cardsv{padding:176px var(--e-4) var(--e-5)}.pc .pce span:nth-child(2){display:none}}
 /* perguntas em aberto */
 .qtop h2{margin:0;font-size:var(--t-6)}.qtop p{margin:var(--e-2) 0 var(--e-6);color:var(--mute);font-size:var(--t-3)}
+.qnav{display:flex;flex-wrap:wrap;gap:var(--e-2);margin:0 0 var(--e-5)}.qnav button{min-height:44px;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:var(--r-1);padding:0 var(--e-4);cursor:pointer;font-family:var(--fu);font-size:var(--t-1)}.qnav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.qint{margin:0 0 var(--e-5);color:var(--mute)}
 .qs{list-style:none;margin:0;padding:0}
 .qs>li{padding:var(--e-5) 0;border-top:1px solid var(--rule)}
 .qk{font-family:var(--fu);font-size:var(--t-2);color:var(--mute);display:flex;justify-content:space-between;gap:var(--e-3);flex-wrap:wrap}
@@ -405,9 +406,12 @@ sup{line-height:0}sup button{font-variant-numeric:lining-nums;border:0;backgroun
 .cview img{display:block;width:100%;height:auto;margin:0 auto;max-width:none;user-select:none;-webkit-user-drag:none}
 </style>
 <section id="v-perguntas" aria-label="Perguntas em aberto"><div class="wrap" style="max-width:980px">
-  <div class="qtop"><h2>Perguntas em aberto</h2><p>O que ainda falta provar, e qual registro resolveria cada dúvida.</p></div>
-  <ol class="qs" id="qs"></ol>
-  <div class="qrev" id="qrev"></div>
+  <div class="qtop"><h2>Perguntas em aberto</h2><p>O que ainda falta provar, onde vale procurar e onde já procuramos sem achar.</p></div>
+  <div class="qnav" id="qnav" role="group" aria-label="Escolher a lista"><button data-l="qs" aria-pressed="true">Perguntas</button><button data-l="pal" aria-pressed="false">Pistas abertas</button><button data-l="bsl" aria-pressed="false">Sem resultado</button></div>
+  <div id="s-qs"><ol class="qs" id="qs"></ol>
+  <div class="qrev" id="qrev"></div></div>
+  <div id="s-pal" hidden><p class="qint">Lugares que ainda não foram vistos, ou que não abriram daqui. Quem puder ir a um deles ajuda muito.</p><ol class="qs" id="pal"></ol></div>
+  <div id="s-bsl" hidden><p class="qint">Só “lido até o fim” quer dizer que o registro não está ali. Quando a busca foi do computador, ele pode ter lido o nome errado.</p><ol class="qs" id="bsl"></ol></div>
 </div></section>
 <section id="v-carta" aria-label="Carta genealógica A2"><div class="wrap" style="max-width:1240px">
   <h2>Carta genealógica em A2</h2>
@@ -482,9 +486,9 @@ const DC=[{"p": ["jrg", "mcs"], "t": "Batismo de Francilina, 7/5/1845", "pg": [0
 {"p": ["rsn"], "t": "Suplente do subdelegado, 1888", "pg": [1, 0.25, 0.09, 1], "q": "“175, Ricardo de Souza Neves. (2.º idem do subdelegado de S. Manoel do Marco, do termo de Sant’Anna)”", "x": "Na lista, idem quer dizer suplente. A data, 2/10/1888, é a que o FamilySearch indica.", "r": "s195"},
 {"p": ["rsn"], "t": "Ofício, 10/5/1884", "pg": [1, 0.3, 0.24, 1], "q": "“tendo deixado de juramentar-se o 3.º nomeado Ricardo de Souza Neves”", "x": "O título da imagem no FamilySearch, Suplente de Juiz, faz parecer que ele assumiu. O ofício diz que, até aquele dia, não.", "r": "s194"},
 {"p": ["rsn"], "t": "Carta no jornal, 2/8/1881", "pg": [1, 0.68, 0.09, 1], "q": "“Os nossos amigos de S. Manoel do Marco Joaquim Pereira de Vasconcellos, Ricardo de Souza Neves, Antonio Ferreira de Souza e outros, são cavalheiros bem conhecidos nos circulos politico particular”", "x": "É a menção mais antiga a ele que temos.", "r": "s196"},
-{"p": ["rsn", "rcf", "mjq", "mjf"], "t": "Casamento, 28/5/1885", "pg": [0, 0.46, 0.14], "q": "“contrahio matrimonio Ricardo de Souza Neves, viuvo por fallecimento de Maria José da Silveira, com Rita do Carmo d’Araujo, filha legitima de Manoel Joaquim d’Araujo, e de D. Maria José d’Assumpção, ambos naturaes e moradores nesta freguezia”", "x": "Quarto termo da página, com a data ao lado. Testemunhas: José Romão d’Araujo e José Coriolano da Rocha. Silveira é leitura provável.", "r": "s197"},
+{"p": ["rsn", "rcf", "mjq", "mjf"], "t": "Casamento, 28/5/1885", "pg": [0, 0.46, 0.14], "q": "“contrahio matrimonio Ricardo de Souza Neves, viuvo por fallecimento de Maria José da [?Silveira], com Rita do Carmo d’Araujo, filha legitima de Manoel Joaquim d’Araujo, e de D. Maria José d’Assumpção, ambos naturaes e moradores nesta freguezia”", "x": "Quarto termo da página, com a data ao lado. Testemunhas: José Romão d’Araujo e José Coriolano da Rocha.", "r": "s197"},
 {"p": ["mim", "rsn", "rcf"], "t": "Batismo, 29/9/1890", "pg": [1, 0.13, 0.13], "q": "“Maria, nascida a vinte oito de Julho de mil oito centos e noventa, filha legitima de Ricardo de Souza Neves, e de Dona Rita de Souza Neves, naturaes e baptisados nesta Freguezia”", "x": "Padrinhos: José Romão d’Araujo e Dona Maria dos Anjos d’Araujo. O batizante foi o padre Francisco Theotime de Maria Vasconcellos.", "r": "s198"},
-{"p": ["jrg", "mcs"], "t": "Casamento do filho Vicente, 14/9/1847", "pg": [0, 0.31, 0.2], "q": "“Vicente Gomes da Silva, filho legitimo de Reinaldo Gomes da Silva, e de Maria Joaquina, e […] Innocencia Rita, filha legitima de José Vicente […], e de Isabel Vicencia da Silva, todos desta Freguezia; depois de dispensados do segundo gráo de Consanguinidade”", "x": "Sobral. O sobrenome do pai da noiva é duvidoso, talvez Moleiro.", "r": "s202"},
+{"p": ["jrg", "mcs"], "t": "Casamento do filho Vicente, 14/9/1847", "pg": [0, 0.31, 0.2], "q": "“Vicente Gomes da Silva, filho legitimo de Reinaldo Gomes da Silva, e de Maria Joaquina, e […] Innocencia Rita, filha legitima de José Vicente [?Moleiro], e de Isabel Vicencia da Silva, todos desta Freguezia; depois de dispensados do segundo gráo de Consanguinidade”", "x": "Sobral. O sobrenome do pai da noiva é a palavra em dúvida.", "r": "s202"},
 {"p": ["jrg", "mcs"], "t": "Casamento da filha Rita, abril de 1855", "pg": [1, 0.56, 0.44], "q": "“com Rita Maria da Conceição, filha legitima de Reinaldo Gomes da Silva e Maria Joaquina da Conceição, naturaes e moradores desta Freguesia”", "x": "Acaraú. O noivo era Longuinho Lourenço de Medeiros.", "r": "s203"},
 {"p": ["jrg", "mcs"], "t": "Batismo da filha Rita, nov. 1833", "pg": [1, 0.71, 0.27], "q": "“filha legitima de Reinaldo Gomes da Silva e de Maria Joaquina de Jesus”", "x": "Sobral. É o registro mais antigo do casal que temos.", "r": "s201"},
 {"p": ["jrg", "mcs"], "t": "Casamento de uma filha, maio de 1867", "pg": [1, 0.34, 0.29], "q": "“[…] Joaquina de Jesus, filha legitima de Reinaldo Gomes da Silva, e de Maria Joaquina já fallecida, ambos naturaes, e moradores n’esta Freguezia”", "x": "Santana do Acaraú. A folha está rasgada e o primeiro nome da noiva se perdeu; a árvore diz Maria Joaquina.", "r": "s204"}];
@@ -643,10 +647,13 @@ function porque(id){const p=P[id],m=MOTIV[id],G={"provável":"Nenhum registro qu
   const v=["f","m"].filter(l=>p[l]).map(l=>{const x=m&&(Array.isArray(m)?m:m[l]);return x?[l,x[0],x[1]]:[l,G[passo(id,l)]||"",[]]}).filter(x=>x[1]);if(!v.length)return"";
   const um=v.length<2||v[0][1]===v[1][1];
   return(um?[["",v[0][1],v[0][2]]]:v).map(x=>'<p class="pq"><b>'+(um?"Por quê":x[0]==="f"?"Por quê, o pai":"Por quê, a mãe")+':</b> '+esc(x[1])+srcl(x[2])+'</p>').join("")}
+/* marcas de leitura: [?palavra] provável, [a|b] duas leituras possíveis, [ilegível] */
+const trans=q=>{let n=0;const h=esc(q).replace(/\[\?([^\]]+)\]/g,(_,w)=>(n|=1,'<span class="dv">'+w+'<sup>?</sup></span>')).replace(/\[([^\]|]+(?:\|[^\]|]+)+)\]/g,(_,w)=>(n|=2,'<span class="dv">'+w.split("|").join(" <i>ou</i> ")+'<sup>?</sup></span>')).replace(/\[ilegível\]/g,()=>(n|=4,'<span class="dv il">ilegível</span>'));
+  return'<blockquote>'+h+'</blockquote>'+(n?'<p class="dvl">'+[n&1?"Pontilhado com ? é leitura provável":"",n&2?"com “ou”, são as duas leituras possíveis":"",n&4?"ilegível, ninguém conseguiu ler":""].filter(Boolean).join("; ")+'.</p>':"")};
 function docs(id){const v=DC.filter(d=>d.p.includes(id)).sort((a,b)=>a.p.indexOf(id)-b.p.indexOf(id));if(!v.length)return"";
   const h=v.map(d=>{const s=SRC[SI[d.r]-1],u=d.u||s[3];
     return'<figure class="doc"><b>'+esc(d.t)+'</b>'+(d.img?'<a class="rec" href="'+esc(u)+'" target="_blank" rel="noopener"><img src="fotos/'+d.img[0]+'.jpg" width="'+d.img[1]+'" height="'+d.img[2]+'" loading="lazy" decoding="async" alt="'+(d.l?'Trecho manuscrito':'Trecho impresso')+': '+esc(d.x)+'">'+
-      d.img[3].map(m=>'<i class="mk'+(m[4]===id?" eu":"")+'" style="left:'+m[0]+'%;top:'+m[1]+'%;width:'+m[2]+'%;height:'+m[3]+'%"></i>').join("")+'</a>'+(d.q?'<blockquote>'+esc(d.q)+'</blockquote>':''):folha(d.pg)+'<blockquote>'+esc(d.q)+'</blockquote>')+
+      d.img[3].map(m=>'<i class="mk'+(m[4]===id?" eu":"")+'" style="left:'+m[0]+'%;top:'+m[1]+'%;width:'+m[2]+'%;height:'+m[3]+'%"></i>').join("")+'</a>'+(d.q?trans(d.q):''):folha(d.pg)+trans(d.q))+
       '<figcaption>'+esc(d.x)+' '+(d.img?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(d.c)+'</a>. '+(d.l?'Recorte da imagem do Digitarq, licença <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt" target="_blank" rel="noopener">CC BY-SA 4.0</a>.':'Texto em domínio público.'):'<a href="'+esc(u)+'" target="_blank" rel="noopener">Ver a imagem no FamilySearch</a> (pede conta grátis). O desenho é só um guia: o acervo não permite publicar a foto da página.')+'</figcaption></figure>'}),n=h.length-2;
   return'<h4>'+(v.length>1?"NOS DOCUMENTOS":"NO DOCUMENTO")+'</h4>'+h.slice(0,2).join("")+(n>0?'<details class="maisd"><summary>'+(n>1?'Mais '+n+' documentos':'Mais um documento')+'</summary>'+h.slice(2).join("")+'</details>':'')}
 let VOLTA=null;
@@ -679,6 +686,7 @@ function openP(id){
   if(EV.some(e=>e.p&&e.a.includes(id)))h+='<p><button class="vmap" data-map="'+id+'">Ver os lugares no mapa</button></p>';
   {const an=anomalias(id);if(an.length)h+='<h4>ANOMALIAS</h4><ul>'+an.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul><p><small>Calculado só pelas datas desta ficha. Não prova erro: confira a fonte.</small></p>'}
   if(p.x)h+='<h4>NOTAS</h4>'+p.x.map(t=>'<p>'+esc(t)+'</p>').join("");
+  h+=bcard(id);
   if(p.r)h+='<h4>FONTES</h4>'+p.r.map(k=>'<p><button class="pn" data-s="'+k+'">'+SI[k]+'. '+esc(SRC[SI[k]-1][1])+'</button>'+(SRC[SI[k]-1][4]==="indice"?' <span class="evb indice">lido só no índice</span>':'')+'</p>').join("");
   pan.innerHTML=h;pan.classList.add("on");pan.scrollTop=0;pan.style.outline="none";pan.focus({preventScroll:true});
   document.querySelectorAll("#fan path.sel").forEach(e=>e.classList.remove("sel"));document.querySelectorAll('#fan path[data-p="'+id+'"]').forEach(e=>e.classList.add("sel"));
@@ -1255,7 +1263,47 @@ const Q=[
 {pr:"baixa",p:["bd","aa"],y:1543,pl:"lisboa",t:"O pai de Branca Dias se chamava António Afonso ou Vicente?",d:"Resolvido pela descrição do processo da mãe (proc. 5775): Violante Dias era viúva de António Afonso (dado completado pelo arquivista) e filha de Pedro Dias e Branca Dias. O processo 5736 foi lido inteiro e não nomeia o pai: Branca aparece sempre como filha de Violante Dias. O título abreviado de uma folha, fª de Vio[lan]te Diaz, pode ter sido lido como Vicente Dias. O processo da Inquisição dá António Afonso. Koren de Lima chama Vicente o avô materno de Inês, e o diagrama do dossiê de Nathália traz Vicente Dias.",u:"A sessão de genealogia do processo de Branca na Torre do Tombo, lida no original, e o processo de Inês, se existir."},
 {pr:"baixa",p:["arn"],y:1535,pl:"pe",t:"De onde veio Arnau de Holanda?",d:"Há quatro versões: Utrecht, filho de barão e sobrinho do papa Adriano VI (tradição desde 1712); Brabante (processo de 1635); filho do mercador Jácome de Holanda, talvez de família judaica (Sanches Baena, Dória); ou filho de um bailio de Utrecht (Schalkwijk). Nenhuma tem documento da época dele. Da versão Jácome, ao menos os pais existiram: um processo de 1561 mostra Jácome de Holanda e Leonor Mendes como cristãos-novos de Lisboa.",u:"O processo de Diogo (Salomão) de Holanda, de 1561, já foi lido e não cita Arnau. Restam o processo de 1635 de João Velho Barreto na Torre do Tombo; os depoimentos da família na visitação de 1594; e, nos arquivos de Utrecht, o Arnold filho de Hendrick van Rhijnsburg achado por Schalkwijk."}
 ];
-function drawQs(){
+/* pistas abertas (onde ainda vale procurar) e buscas que não acharam */
+const PA=[
+{"p": ["rsn"], "q": "Batismo do coronel Ricardo", "o": "Batismos de Sobral antes de 1842 e de Acaraú e Santana, 1842 a 1848", "n": "FamilySearch, filme 005190603, item 3, e os livros das duas freguesias. O de Sobral está manchado.", "h": "https://www.familysearch.org/pt/records/images/search-results?page=1&imageGroupNumbers=005190603"},
+{"p": ["rsn"], "q": "Quem era o Ricardo de Souza Neves mais velho", "o": "Casamento com Margarida Ximenes de Aragão e inventário dele, em Sobral", "n": "Se for parente do coronel, explica o sobrenome Neves e pode trazer outros pais."},
+{"p": ["dl", "ja", "bv2"], "q": "Diogo Lopes era filho de José e Brites", "o": "Inventário nº 225, de 1792, no NEDHIS, em Sobral", "n": "Basta foto das primeiras folhas, com a lista de herdeiros."},
+{"p": ["mc2", "fc", "rv"], "q": "Maria do Carmo era filha de Francisco e Rita", "o": "Inventário nº 452, de 1819, no NEDHIS, em Sobral", "n": "Basta foto das primeiras folhas."},
+{"p": ["rv", "am", "jr"], "q": "Rita era filha de Joaquim e Antônia", "o": "Inventário nº 252, de 1795, no NEDHIS, em Sobral", "n": "Basta foto das primeiras folhas."},
+{"p": ["am", "iz"], "q": "Antônia era filha de Inez", "o": "Inventário nº 327, de 1802, no NEDHIS, em Sobral", "n": "Resolve também a dúvida da idade da mãe."},
+{"p": ["mpm"], "q": "Pais de Maria da Penha", "o": "Batismo de 1845 e casamento de 31/7/1865, livros de Sobral", "n": "Os filmes 005190603 e 005190608 do FamilySearch estão abertos. Falta folhear."},
+{"p": ["zu", "mo"], "q": "Casamento de Manoel Olímpio e Maria Zuila", "o": "Cartório de Marco ou de Santana do Acaraú", "n": "Só pedindo a certidão."},
+{"p": ["mla"], "q": "Batismo de Manuel Leiria, 1889", "o": "FamilySearch, filme 1365884, imagem 142", "n": "Só abre em centro do FamilySearch ou biblioteca afiliada."},
+{"p": ["ino"], "q": "Sobrenome de Innocencia nos registros das filhas, 1911 e 1913", "o": "Registro civil de Acaraú, no FamilySearch", "n": "Só abre em centro do FamilySearch ou biblioteca afiliada."},
+{"p": ["dx"], "q": "Batismo de Dionísio Alves Linhares, 1673", "o": "Cossourado, Paredes de Coura: livro de 1591 a 1690", "n": "Sem imagem aberta. Pedir cópia ao Arquivo Distrital de Viana do Castelo.", "h": "https://tombo.pt/f/pcr04"},
+{"p": ["dvc", "mfpv"], "q": "Batismos de Domingos Velho e Maria Ferreira", "o": "Meixomil, batismos de 1578 a 1658 e de 1653 a 1706", "n": "Imagem aberta no Digitarq. Falta folhear.", "h": "https://tombo.pt/f/pfr10"},
+{"p": ["dmv"], "q": "Batismo de Domingos Mendes, para saber quem era o pai", "o": "Travanca, batismos de 1614 a 1666", "n": "Imagem aberta no Digitarq. Falta folhear.", "h": "https://digitarq.arquivos.pt/documentDetails/871ab1894f7b427089a22ab842133460"},
+{"p": ["js"], "q": "Batismo de João da Silveira Dutra, 1719", "o": "Cedros, Ilha do Faial", "n": "O portal dos Açores recusou o acesso. Tentar pelo navegador.", "h": "https://tombo.pt/f/hrt04"},
+{"p": ["iz"], "q": "Certidão do casamento de Inez, 1763", "o": "Projeto Resgate, Ceará, caixa 8, documento 504", "n": "O site recusou a consulta. Tentar pelo navegador."}];
+const BS=[
+{"p": ["rsn"], "q": "Batismo do coronel Ricardo", "o": "Batismos de Sobral, 1842 a 1847", "g": "maquina", "d": "31/12/2026", "n": "De 1842 a 1844 a tinta está clara e a máquina erra muito. O registro ainda pode estar ali."},
+{"p": ["jrg", "mcs"], "q": "Casamento de Reinaldo e Maria Joaquina", "o": "Casamentos de Sobral: 1777 a 1784, 1811 a 1822, 1825 a 1833 e 1839 a 1841", "g": "maquina", "d": "30 e 31/12/2026", "n": "Os anos de 1823 e 1824 não apareceram nos dois volumes, e o volume de 1812 a 1820 não foi visto."},
+{"p": ["rsn"], "q": "Primeiro casamento de Ricardo, por volta de 1864", "o": "Casamentos de Santana do Acaraú, imagens 51 a 58", "g": "parte", "d": "30/12/2026", "n": "Muitas folhas perderam metade do texto."},
+{"p": ["mv"], "q": "Inventário de Manoel Vaz Carrasco", "o": "Lista de inventários de Sobral, no NEDHIS", "g": "lido", "d": "27/12/2026", "n": "O nome não está na lista. O óbito diz que ele morreu sem testamento."},
+{"p": ["bd", "df"], "q": "Pais de Diogo Fernandes e avós das filhas", "o": "Genealogias das filhas e dos netos, na Inquisição de Lisboa", "g": "parte", "d": "28/12/2026", "n": "As filhas disseram não ter conhecido os avós, e nenhum neto soube dizer. As demais folhas dos processos não foram lidas."},
+{"p": ["bd", "df"], "q": "Citação à família na Bahia", "o": "Confissões da Bahia, 1591 a 1592", "g": "maquina", "d": "28/12/2026", "n": "A busca foi testada com 40 nomes do índice do livro e achou 39. Faltam as Denunciações da Bahia."},
+{"p": ["pa", "mx"], "q": "Manoel, o terceiro irmão Araújo Costa", "o": "Batismos de Louro, 1714 a 1731", "g": "lido", "d": "28/12/2026", "n": "O casal batizou oito filhos ali, e nenhum se chama Manoel. Falta procurar em Viatodos."},
+{"p": ["ans"], "q": "Batismo de Ângela de Sá", "o": "Batismos de Louro, 1636 a 1668", "g": "lido", "d": "28/12/2026", "n": "Faltam anos no livro, que tem folhas trocadas."},
+{"p": ["acp", "mds"], "q": "Casamento de António de Campos e Maria de Sá", "o": "Casamentos de Louro", "g": "perdido", "d": "28/12/2026", "n": "O arquivo não tem os casamentos de 1621 a 1669."},
+{"p": ["jo"], "q": "Batismo de João de Oliveira Araújo", "o": "Índice do FamilySearch, Acaraú", "g": "maquina", "d": "27/12/2026", "n": "Só apareceram homônimos. O índice de Acaraú antes de 1890 é fraco: falta folhear os livros."},
+{"p": ["rnsv"], "q": "Pais de Raymundo Nonato da Silveira", "o": "As 21 fontes da ficha dele no FamilySearch", "g": "parte", "d": "27/12/2026", "n": "As que foram abertas são de filhos e não citam os pais dele."},
+{"p": ["jvle"], "q": "José Vicente Leiria no Espírito Santo", "o": "Índice do FamilySearch, 1840 a 1862", "g": "maquina", "d": "30/12/2026", "n": "Os livros de São Mateus não têm índice."}];
+const ALC={lido:"Lido até o fim, não está",perdido:"O livro deve estar perdido",parte:"Lido só em parte",maquina:"Procurado pelo computador"};
+const ondeH=b=>b.h?'<a href="'+esc(b.h)+'" target="_blank" rel="noopener">'+esc(b.o)+'</a>':esc(b.o);
+function bcard(id){const a=PA.filter(b=>b.p.includes(id)),c=BS.filter(b=>b.p.includes(id));if(!a.length&&!c.length)return"";
+  return'<h4>BUSCAS</h4>'+a.map(b=>'<p><b>Falta ver:</b> '+esc(b.q)+'. '+ondeH(b)+'. <small>'+esc(b.n)+'</small></p>').join("")+c.map(b=>'<p><b>Sem resultado:</b> '+esc(b.q)+'. '+esc(b.o)+'. <small>'+ALC[b.g]+', '+esc(b.d)+'. '+esc(b.n)+'</small></p>').join("")}
+function drawBs(){const pes=b=>'<div class="qf"><span class="qb">'+b.p.map(id=>'<button data-p="'+id+'">Ver '+esc(short(P[id]))+'</button>').join("")+'</span></div>';
+  document.getElementById("pal").innerHTML=PA.map(b=>'<li><h3>'+esc(b.q)+'</h3><p class="qq">'+ondeH(b)+'</p><p class="qd">'+esc(b.n)+'</p>'+pes(b)+'</li>').join("");
+  const or={lido:0,perdido:1,parte:2,maquina:3};
+  document.getElementById("bsl").innerHTML=BS.slice().sort((a,b)=>or[a.g]-or[b.g]).map(b=>'<li><div class="qk"><span><b>'+ALC[b.g]+'</b></span><span>'+esc(b.d)+'</span></div><h3>'+esc(b.q)+'</h3><p class="qq">'+esc(b.o)+'</p><p class="qd">'+esc(b.n)+'</p>'+pes(b)+'</li>').join("");
+  const n={qs:Q.length,pal:PA.length,bsl:BS.length};
+  document.querySelectorAll("#qnav button").forEach(e=>{const k=e.dataset.l;e.textContent+=" ("+n[k]+")";e.onclick=()=>{document.querySelectorAll("#qnav button").forEach(x=>x.setAttribute("aria-pressed",x===e));for(const z of["qs","pal","bsl"])document.getElementById("s-"+z).hidden=z!==k}})}
+function drawQs(){drawBs();
   const ord={alta:0,"média":1,baixa:2};
   document.getElementById("qs").innerHTML=Q.slice().sort((a,b)=>ord[a.pr]-ord[b.pr]).map(q=>{const p0=P[q.p[0]];
     return'<li><div class="qk"><span><b>Prioridade '+q.pr+'</b>, '+esc(PL[q.pl][0])+', '+q.y+'</span><span>'+esc(anos(p0))+'</span></div>'+
