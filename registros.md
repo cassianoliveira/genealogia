@@ -64,11 +64,20 @@ As imagens abrem de graça em pesquisa.adb.uminho.pt. O número da última colun
 | Louro, Batismos 1705 a 1743 | 74 e 74v | 72 e 73 | José de Araújo Costa, nascido em 30/6/1724, batizado em 9/7. Muito apagado | 1017971 |
 | Louro, Batismos 1705 a 1743 | 84v | 83 | Francisco, irmão deles, nascido em 10/2/1728 | 1017971 |
 
+### Arquivo Distrital do Porto, lidos na imagem em 31/12/2026
+
+| Livro | Cota | Folha | Imagem | Termo |
+|---|---|---|---|---|
+| Meixomil, Casamentos 1652 a 1706 | PT/ADPRT/PRQ/PPFR10/002/0002 | 108 | 11 | Domingos Velho e Maria Ferreira, 7/1/1683 |
+| Meixomil, Batismos 1653 a 1706 | PT/ADPRT/PRQ/PPFR10/001/0002 | 40v | 44 | Manoel (Ferreira Fonteles), 10/3/1687 |
+| Travanca, Casamentos 1666 a 1692 | PT/ADPRT/PRQ/PAMT36/002/0002 | 76 | 7 | Domingos Mendes e Ana da Silva, 6/11/1673 |
+| Travanca, Batismos 1666 a 1690 | PT/ADPRT/PRQ/PAMT36/001/0002 | 36v | 39 | Ana, 14/7/1680 |
+| Travanca, Batismos 1690 a 1716 | PT/ADPRT/PRQ/PAMT36/001/0003 | folhas soltas | 55 | Matheus (Mendes de Vasconcelos), 15/8/1706 |
+
 ### Termos transcritos por Vicente Freitas, com folha (falta ver a imagem)
 
 | Livro | Folha | Termo |
 |---|---|---|
-| Meixomil, Livro Misto nº 2, 1652 a 1707 | 108 | Casamento de Domingos Velho e Maria Ferreira, 7/1/1683 |
 | Sobral, casamentos, 1742 a 1779 | 86v | Matheus Mendes e Maria Ferreira Pinto, 19/9/1743 |
 | Acaraú, casamentos, 1741 a 1769 | 104v | José de Araújo Costa e Brites de Vasconcelos, 31/7/1747 |
 | Sobral, óbitos, Livro 3 | 5 | Manoel Vaz Carrasco, 23/11/1753 |

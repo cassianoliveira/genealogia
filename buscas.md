@@ -234,9 +234,10 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 - **Freguesias vizinhas, mesmo dia:** São Pedro do Monte (casamento de 1613, batismo de 1623) e Lemenhe (casamento de 1645, batismo de 1654).
 - **Não achei:** o batismo de Ângela de Sá em Louro (folheado de 1636 a 1668, sem os anos perdidos entre folhas trocadas) nem o casamento de António de Campos com Maria de Sá.
 - **Livro que falta:** o arquivo não tem casamentos de Louro entre 1621 e 1669. O de António de Campos com Maria de Sá deve estar perdido.
-- **Matheus Mendes de Vasconcelos:** folheei os batismos de Refojos de Basto de junho de 1705 a novembro de 1706 (registro 1078977) e não há Matheus. Combina com o batismo de 15/8/1706 em Travanca, que ainda não vi na imagem.
+- **Matheus Mendes de Vasconcelos:** folheei os batismos de Refojos de Basto de junho de 1705 a novembro de 1706 (registro 1078977) e não há Matheus. Combina com o batismo de 15/8/1706 em Travanca, lido na imagem em 31/12/2026.
 - **Próximo:** Para Nathália, o batismo de Dionísio Alves Linhares (1673) em Cossourado de Paredes de Coura: o livro é do Arquivo de Viana (PT/ADVCT/PRQ/PPCR04), e não achei imagem aberta.
-- **Meixomil e Cedros:** os livros de Meixomil (Porto) não têm imagem aberta no Digitarq. O portal dos Açores recusou o acesso automático; dá para abrir no navegador.
+- **Cedros:** o portal dos Açores recusou o acesso automático; dá para abrir no navegador.
+- **Correção (31/12/2026):** esta nota dizia que Meixomil não tinha imagem aberta no Digitarq. Estava errada: todos os livros têm. Ver "tombo.pt", abaixo.
 
 ### Inquirições de genere de Braga (28/12/2026, à tarde)
 
@@ -505,3 +506,15 @@ Filme 005190607 do FamilySearch (casamentos de Sobral), aberto pela seção "Ima
 - **Como abrir:** na lista da coleção, os dois livros dão "Imagem com restrição", porque a primeira imagem é fechada. Entrar por `records/images/search-results?imageGroupNumbers=005190607` e começar na imagem 3.
 - **Busca por texto:** nesse dia ela mostrou "0" sem terminar de carregar. Só vale o zero com a frase "Não foi encontrado nenhum resultado". Refazer: Reinaldo Gomes com Ricardo, e Ricardo de Souza com Reinaldo.
 
+### tombo.pt e Digitarq, Meixomil e Travanca (31/12/2026)
+
+- **O que é:** https://tombo.pt lista, por distrito, concelho e freguesia, os livros paroquiais de Portugal e diz quais têm imagem. As imagens ficam nos arquivos (Digitarq e outros). Serve para achar o livro, não é fonte de dado.
+- **Achou, em Meixomil:** o casamento de 1683 (fl. 108) e o batismo de Manoel Ferreira Fonteles, 1687 (fl. 40v). Data, folha e nomes batem com o que Vicente Freitas publicou a partir do padre Sadoc: são duas leituras independentes do mesmo termo.
+- **Achou, em Travanca:** o batismo de Matheus, 1706, o batismo de Ana, 1680, e o casamento de Domingos Mendes e Ana da Silva, 1673 (fl. 76).
+- **Corrigido:** o batismo de Ana é de 14 de julho, não de junho. O termo de cima traz "junho" na mesma letra, e a diferença é clara.
+- **Novo:** a mãe de Matheus era solteira, e o batismo não nomeia o pai. O pai continua provável.
+- **Dúvida aberta:** o termo de 1673 dá Domingos Gaspar como pai do noivo e da noiva. Pode ser descuido do padre. O batismo de Domingos Mendes, antes de 1655, resolveria.
+- **Homônimos:** nas folhas 39v a 41 de Meixomil (maio de 1686 a julho de 1687) há outros meninos chamados Manoel, nenhum com esses pais. Em Travanca, nas páginas que cobrem agosto de 1706, só um Matheus.
+- **Leitura provável:** a madrinha de Manoel em 1687 é Catarina, moça solteira de Fontelo, filha de Maria Antônia, viúva. Seria irmã da mãe dele.
+- **Falta, em Meixomil:** batismos de Domingos Velho e de Maria Ferreira, por volta de 1650 a 1665, e casamentos dos avós. Os livros de 1578 a 1658 e de 1653 a 1706 têm imagem.
+- **Cossourado (Paredes de Coura):** o livro de batismos de 1591 a 1690, onde estaria Dionísio Alves Linhares (1673), aparece no tombo.pt sem imagem.
