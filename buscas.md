@@ -518,3 +518,18 @@ Filme 005190607 do FamilySearch (casamentos de Sobral), aberto pela seção "Ima
 - **Leitura provável:** a madrinha de Manoel em 1687 é Catarina, moça solteira de Fontelo, filha de Maria Antônia, viúva. Seria irmã da mãe dele.
 - **Falta, em Meixomil:** batismos de Domingos Velho e de Maria Ferreira, por volta de 1650 a 1665, e casamentos dos avós. Os livros de 1578 a 1658 e de 1653 a 1706 têm imagem.
 - **Cossourado (Paredes de Coura):** o livro de batismos de 1591 a 1690, onde estaria Dionísio Alves Linhares (1673), aparece no tombo.pt sem imagem.
+
+### Batismo do coronel Ricardo: busca vazia (31/12/2026)
+
+Filme 005190603 do FamilySearch (batismos de Sobral). Procura na transcrição automática de cada página.
+
+| Volume | Imagens vistas | Anos | Resultado |
+|---|---|---|---|
+| Item 4 | 4 a 226, menos a 130, a 131 e a 132 | 1842 a 1844 | Ricardo não apareceu. A máquina lê mal este livro: a tinta está clara |
+| Item 5 | 3 a 187, de 292 | 1845 a 1847, com alguns de 1848 | Ricardo não apareceu. Leitura boa |
+
+- **Nomes tentados:** Ricardo, Reinaldo e formas parecidas com "Gomes", e Souza Neves.
+- **O que mudou:** Francilina, do mesmo casal, nasceu em 3/5/1845, e Maria, em julho de 1843. Ricardo não pode ter nascido deles em 24/2/1845, nem em fevereiro de 1844. Restam 1842 ou antes, 1846 em diante, ou outros pais.
+- **Pista do nome:** já havia em Sobral um Ricardo de Souza Neves adulto, marido de Margarida Ximenes de Aragão, e um padre Antônio de Souza Neves que batizava com licença do vigário entre 1843 e 1848. Procurar o parentesco: o casamento e o inventário desse Ricardo.
+- **Não confundir:** no item 5, imagem 73, Reinaldo Gomes da Silva aparece como padrinho em 13/11/1845, ao lado de Luzia Benvinda do Livramento. Não se sabe se é o mesmo.
+- **Falta ver:** o item 3 e os livros de 1841 e antes, o resto do item 5 e os livros de Acaraú e Santana de 1842 a 1848.

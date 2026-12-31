@@ -37,5 +37,5 @@ Falham no teste de identidade por falta de uma segunda coincidência. Ficam em n
 | Reinaldo Gomes Cardiaes, morto na cadeia de Fortaleza em 18/2/1884 | Reinaldo Gomes da Silva, pai do coronel Ricardo | Qualquer papel que junte os dois nomes. A data de morte saiu do site |
 | Reinaldo Gomes da Silva, marido de Clemência, pai de Alexandrina (1868) | O mesmo Reinaldo, viúvo de Maria desde 1861 | O casamento com Clemência |
 | Ricardo de Souza Neves que casou em 22/9/1903, em Santana, com Maria do Carmo da Conceição | O coronel ou um homônimo | A imagem do casamento. Rita ainda era madrinha com ele em 1921 |
-| Ricardo de Souza Neves, escrivão de órfãos em Sobral, 1856 | O coronel | É outro: em 1856 o coronel teria 11 anos |
+| Ricardo de Souza Neves, escrivão de órfãos em Sobral, 1856 | O coronel | É outro: em 1856 o coronel teria uns 11 anos. Deve ser o marido de Margarida Ximenes de Aragão, padrinho na matriz em 5/7/1845 e, em 12/7/1845, com a filha Raimunda Ximenes de Souza Neves |
 | Reinaldo Gomes Parente, padrinho em Sobral e Coreaú por volta de 1900 (só a transcrição automática) | Reinaldo Gomes da Silva | É de outra geração, mas mostra que existiu um Reinaldo Gomes Parente. A tradição pode ter juntado os dois |

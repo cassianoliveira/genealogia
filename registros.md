@@ -168,6 +168,8 @@ Busque pela cota com cinco dígitos, como PT/TT/TSO-IL/028/06321. Pelo nome, o p
 | Casamento de Vicente Gomes da Silva, 14/9/1847 | Sobral, Matrimônios 1842 a 1854, imagem 83, 33S7-9BCL-99W | Mesmos pais. Noiva Innocencia Rita, filha de José Vicente (Moleiro?) e Isabel Vicencia da Silva; 2º grau de consanguinidade |
 | Casamento de Rita Maria da Conceição, abr. 1855 | Acaraú, Matrimônios 1843 a 1865, imagem 68, 33S7-9BC2-JYC | Filha de Reinaldo Gomes da Silva e Maria Joaquina da Conceição |
 | Casamento de Francisco da Silveira, mai. 1867 | Santana, Matrimônios 1852 a 1885, imagem 74, 33S7-9BZS-KNK | A noiva é filha de Reinaldo Gomes da Silva e Maria Joaquina, já falecida |
+| Batismo de Francilina, 7/5/1845 | Sobral, filme 005190603, item 5, imagem 23, 33S7-8BCK-B8F | Nascida em 3/5/1845, filha legítima de Reinaldo Gomes da Silva e Maria Joaquina de Jesus |
+| Batismo de Maria, 10/8/1843 | Sobral, filme 005190603, item 4, imagem 149, 33SQ-GBCK-B7F | Nascida em julho de 1843, filha legítima de Reinaldo Gomes da Silva; mãe sob a mancha, "[...] de Jesus". Deve ser a Maria dos Anjos da árvore |
 
 Primeiro casamento de Ricardo (1864): vistas as imagens 51 a 58 do livro de Santana, em tela, só no que coube e no que restou das folhas. Ele não apareceu. Muitas folhas perderam metade do texto, então isso não prova que o termo não existiu.
 
