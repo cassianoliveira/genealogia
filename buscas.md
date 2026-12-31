@@ -488,3 +488,20 @@ Saíram oito pessoas acima de Reinaldo Gomes da Silva: Diogo Gomes Parente, Joan
 - **Motivo:** a ligação de Reinaldo com Diogo só existe na tradição oral. Quatro registros de igreja, de 1833 a 1867, o chamam de Gomes da Silva.
 - **Efeito:** Cassiano fica com seis caminhos até Branca Dias. Antes eram sete. Os avós paternos dele deixam de ter linha até ela.
 - **O que traria o ramo de volta:** casamento de Reinaldo e Maria Joaquina (Sobral, c. 1828) ou inventário de Diogo Gomes Parente que o cite.
+
+### Casamento de Reinaldo Gomes da Silva e Maria Joaquina: busca vazia (30 e 31/12/2026)
+
+Filme 005190607 do FamilySearch (casamentos de Sobral), aberto pela seção "Imagens". Procura feita na transcrição automática de cada página, não por leitura humana.
+
+| Volume | Imagens vistas | Anos que aparecem | Resultado |
+|---|---|---|---|
+| Item 11 (1820 a 1834) | 3 a 190, de 239 | 1825 a 1833 | Nada do casal |
+| Item 13 (1777 a 1841) | 3 a 153, de 195 | 1777 a 1784, 1811 a 1822 e 1839 a 1841 | Nada do casal |
+
+- **Nomes tentados:** Reinaldo, Reynaldo, Rinaldo, Renaldo e formas parecidas; noiva Maria Joaquina; José Vicente, Isabel Vicencia e Vicencia.
+- **Não é ele:** Reinaldo José Pereira (c. 1829, filho de Joaquim José Pereira) e Renaldo Gomes, talvez Freire (12/4/1831, com Benedicta Francisca, filho de Jeronimo Gonçalves).
+- **Limite:** a máquina erra muito nome, e as imagens 6 a 10 do item 11 têm pouco texto lido. A busca vazia não prova que o casamento não está ali.
+- **Vazio:** 1823 e 1824 não apareceram em nenhum dos dois. O item 10 (1812 a 1820) não foi visto.
+- **Como abrir:** na lista da coleção, os dois livros dão "Imagem com restrição", porque a primeira imagem é fechada. Entrar por `records/images/search-results?imageGroupNumbers=005190607` e começar na imagem 3.
+- **Busca por texto:** nesse dia ela mostrou "0" sem terminar de carregar. Só vale o zero com a frase "Não foi encontrado nenhum resultado". Refazer: Reinaldo Gomes com Ricardo, e Ricardo de Souza com Reinaldo.
+
