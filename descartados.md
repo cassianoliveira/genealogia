@@ -35,6 +35,7 @@ Falham no teste de identidade por falta de uma segunda coincidência. Ficam em n
 | Major João Rodrigues da Fonseca, Lavras, 1905 | Pai de João Rodrigues da Fonseca Filho | Batismo ou casamento do filho |
 | Antonio da Costa Monteiro, casado com Maria Izabel Neves em 1907 | Antonio, marido de Maria Iza | Imagem do batismo de 1907 |
 | Os dois Antônio Afonso do rol de 1517, em Viana | Pai de Branca Dias | Ofício ou nome da mulher |
+| António Afonso que assina na Câmara de Viana em 1531 e 1533 | Pai de Branca Dias | Ofício, rua ou nome da mulher. Pode ser qualquer um dos dois do rol |
 | Reinaldo Gomes Cardiaes, morto na cadeia de Fortaleza em 18/2/1884 | Reinaldo Gomes da Silva, pai do coronel Ricardo | Qualquer papel que junte os dois nomes. A data de morte saiu do site |
 | Reinaldo Gomes da Silva, marido de Clemência, pai de Alexandrina (1868) | O mesmo Reinaldo, viúvo de Maria desde 1861 | O casamento com Clemência |
 | Ricardo de Souza Neves que casou em 22/9/1903, em Santana, com Maria do Carmo da Conceição | O coronel ou um homônimo | A imagem do casamento. Rita ainda era madrinha com ele em 1921 |

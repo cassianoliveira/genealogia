@@ -130,7 +130,7 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
   - Próximo passo: os livros da Câmara de 1516 a 1518, que trazem ofícios e fiadores. Procurar António Afonso, mercador.
 - **Moradores e fortunas, 1544 a 1550.** Segunda parte de *A população de Viana da Foz do Lima no século XVI*, do mesmo autor (Estudos Regionais, 2.ª série, n.º 7, 2013, p. 183 a 216). Cobre os anos em que Branca saiu da prisão. **Não lido.**
 - **Famílias de 1561.** *As famílias vianesas segundo o rol de inscrição na Confraria do Nome de Jesus* (Cadernos Vianenses, 50, 2016, p. 71 a 250). Já depois da partida de Branca. **Não lido.**
-- **Livros da Câmara, com imagem aberta e sem conta**, no [Arquivo e Memória de Viana do Castelo](https://arquivo.cm-viana-castelo.pt/): 1516, 1517 e 1518 (143 imagens), 1521, 1525, 1526, 1531, 1533, 1538 (138 imagens), 1543 (152 imagens), 1548, 1549 e 1553 em diante. O catálogo não indexa nomes. Teste em duas páginas de 1543: a letra dá para ler, com dúvida em sobrenomes. **Não folheados.** Referência do livro de 1543: buscar por "1543".
+- **Livros da Câmara, com imagem aberta e sem conta**, no [Arquivo e Memória de Viana do Castelo](https://arquivo.cm-viana-castelo.pt/): 1516, 1517 e 1518 (143 imagens), 1521, 1525, 1526, 1531, 1533, 1538 (138 imagens), 1543 (152 imagens), 1548, 1549 e 1553 em diante. O catálogo não indexa nomes. Teste em duas páginas de 1543: a letra dá para ler, com dúvida em sobrenomes. Vistos em parte em 31/12/2026: resultado no fim deste arquivo.
 - **Zero sem valor:** no catálogo, "cristãos-novos" e "judiaria" não voltam nada, mas ele só guarda título e descrição.
 - **Fogueira de 1552.** Artigo de 2025 na revista Word & Image, *Flames of dissent*, trata de uma fogueira de Corpus Christi em Viana e do feitor da alfândega, Manuel Nunes. A página não abriu para o Claude. **Não lido.**
 - **Cuidado:** Pero Dias e António Afonso são nomes comuns. Um nome igual em 1517 só vira pista com rua, ofício, mulher ou outro parente que combine.
@@ -574,3 +574,32 @@ Em 1556 os inquisidores perguntavam por pais, irmãos e tios. Por isso bastou le
 - **Corrigiu:** Manuel não é o marido. É alguém que vinha no navio.
 - **Ilegível:** a linha em que ela diz que é casada e a idade.
 - **Próximo:** cristãos-novos de Viana na Madeira por volta de 1543 (Câmara do Funchal, provedoria da fazenda, visitação de 1591).
+
+### Livros da Câmara de Viana, 1516 a 1543 (31/12/2026)
+
+- **Objetivo:** Pedro Dias, e o ofício, a rua ou a mulher de António Afonso.
+- **Como abrir:** o endereço é `Documento.aspx?DocumentoID=N&AplicacaoID=1`. Os números das imagens não são seguidos: usar sempre a lista que o próprio livro dá, porque um número chutado abre papel de outra pessoa.
+
+| Livro | N | Imagens | Lidas de perto |
+|---|---|---|---|
+| 1516 | 129395 | 141 | 4 a 51; almotacés, quadrilheiros e jurados (80 a 139, com saltos) |
+| 1517 e 1518 | 130825 | 143 | quadrilheiros, gente das tochas de Corpus Christi e avisos do fim |
+| 1521 | 129396 | 138 | 60 a 62; jurados e quadrilheiros |
+| 1525 | 231913 | 20 | só miniaturas; folhas manchadas |
+| 1526 | 129397 | 179 | 23, 28, 81 a 84; jurados, quadrilheiros e tochas |
+| 1531 | 129398 | 162 | 15 a 18, 21, 22, 27, 28, 32 a 35, 46, 48 a 50 |
+| 1533 | 130824 | 127 | 5, 25, 26, 31 a 35, 63 a 65, 93 |
+| 1538 | 130828 | 138 | 25, 29, 34, 35, 59, 84, 85, 88, 93, 96 |
+| 1543 | 130829 | 152 | 24 a 28, 35 a 37, 41, 42, 67, 68, 74 a 77, 104 a 107 |
+
+- **António Afonso:**
+  - 27/5/1526, imagem 84: assinatura, leitura provável.
+  - 26/1/1531, imagem 18: assina "Antonio Aº" entre as pessoas chamadas por pregão para tratar do foral.
+  - 1/1/1533, imagem 5: testemunha, com Bartolomeu Rodrigues, da fiança de uma renda da vila.
+  - 19/7/1533, imagem 65: a mesma assinatura de 1531.
+  - 1538, imagem 35: talvez outro "Antº Aº", com traço diferente.
+- **O que vale:** é pista. O rol de 1517 já dava dois homens com esse nome. Nenhum papel diz ofício, rua ou mulher.
+- **Rua de João Casado, a futura Judiaria:** o quadrilheiro de 1516 é um João Rodrigues, carpinteiro (leitura provável). Em 1517 e 1521 o nome ficou em branco.
+- **Pedro Dias:** não apareceu no que foi lido.
+- **Falta ler:** as atas comuns dos nove livros, fora as do primeiro semestre de 1516.
+- **Imagens:** têm marca do arquivo. Não publicar sem autorização.
