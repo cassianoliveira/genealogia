@@ -326,6 +326,7 @@ Os três últimos cobrem três gerações seguidas de Nathália. Segunda leva: 2
 ### Processos da Inquisição de Viana (anotada em 27/12/2026, a pedido do Cassiano)
 
 - **Objetivo:** achar os pais de Pedro Dias e de Branca Dias, a velha, ou parentes de Violante Dias e António Afonso.
+- **Feito em 31/12/2026:** os três processos da ordem abaixo foram vistos. Nenhum é parente. Resultado no fim deste arquivo.
 - **Quem baixa:** Cassiano, no Digitarq (Inquisição de Lisboa), como fez com os processos 5736, 5775 e 5775-1.
 - **Ordem:**
   1. Maria Dias, viúva, natural do Porto, moradora em Viana, presa em 11/6/1546, filha de Salomão de Almeida.
@@ -550,3 +551,26 @@ Filme 005190603 do FamilySearch (batismos de Sobral). Procura na transcrição a
 - **Não achou:** avós, tios ou irmãos de Violante; nem frase que diga António Afonso pai de Branca ou de Isabel.
 - **Ilegível:** meio das folhas 2v, 4 e 5, e a petição virada de lado na fl. 8v (imagem 16). Um leitor de letra do século 16 pode tirar mais.
 - **Licença:** o Digitarq mostra CC BY-SA 4.0 nestas imagens. O regulamento de 2015, anotado acima, pedia autorização. Seguimos a licença que aparece hoje junto do arquivo, com crédito.
+
+### Outros cristãos-novos de Viana (31/12/2026)
+
+Em 1556 os inquisidores perguntavam por pais, irmãos e tios. Por isso bastou ler as acusações e essas perguntas. As confissões seguintes não foram lidas até o fim.
+
+| Processo | Quem | Família declarada | Resultado |
+|---|---|---|---|
+| 5809, imagens 1 a 22 de 56 | Grácia Dias, 30 anos | Pais Cristóvão Dias, o Quilates, e Isabel Dias, já morta. Tios maternos Duarte, Álvaro e Leonor Dias; paternos Simão, André e Manuel Lopes | outra família |
+| 6373, imagens 1 a 23 de 34 | Maria Dias, velha, viúva, do Porto | Pais judeus, "a Rica" e Salomão de Almeida. Batizada aos 15 anos. Sem irmãos nem tios. Filho Francisco Dias | outra família |
+| 601, imagens 9 a 16 de 37 | António Dias, 40 anos, de Ponte de Lima | Pais Afonso Dias (ficha) e Beatriz Fernandes, mortos. Irmão Francisco. Tias Mécia, Ana e Isabel Dias, de Guimarães e Braga | outra família |
+| 12341, imagens 1 a 12 de 28 | Leonor Dias, 40 anos, de Ponte de Lima | Pais Henrique de Lima e **Branca Dias**, mortos. Irmãos mortos, sem nome | outra Branca Dias |
+
+- **Datas erradas no catálogo:** a ficha do 5809 começa em 1544, mas a folha diz 19/7/1555. A do 6373 dá a prisão em 1546, mas a folha diz 11/6/1556; em 1547 Maria tinha tido outro processo, em Lisboa.
+- **Fora do ar:** as imagens 1 a 8 do processo 601 dão erro no Digitarq.
+- **Vistos só na ficha:** Isabel Dias (4108), Inês (4192), Beatriz Vaz (889), Filipa Vaz (2211 e 2206), Grácia Pires (1270), Briolanja Vaz (9421 e 9419) e outros quatro. Pais com outros nomes.
+
+### Releitura de Isabel Dias, nº 5775-1 (31/12/2026)
+
+- **Onde:** [ficha](https://digitarq.arquivos.pt/documentDetails/519cec84067f402cb992f50d54b3013e), imagens 3 e 4 (fl. 2 e 2v), com a mesma limpeza de mancha.
+- **Achou:** um irmão "na ilha da madeira" (leitura provável, a palavra está abreviada); a dívida de Mestrinho, preso no Porto; a vontade de ir para Flandres.
+- **Corrigiu:** Manuel não é o marido. É alguém que vinha no navio.
+- **Ilegível:** a linha em que ela diz que é casada e a idade.
+- **Próximo:** cristãos-novos de Viana na Madeira por volta de 1543 (Câmara do Funchal, provedoria da fazenda, visitação de 1591).

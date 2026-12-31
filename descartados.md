@@ -10,6 +10,7 @@ Gente e hipóteses que já foram testadas e não servem, com o motivo, para ning
 | Mateus Mendes de Vasconcelos Alvim, 11/5/1707 | Mateus Mendes de Vasconcelos | Filho de Antônio Leite Pereira e Maria Joana Osório de Vasconcelos; o nosso foi batizado em 1706 | Refojos de Basto, registro 1355333 |
 | Vicente Lopes, da p. 333 | Vicente Lopes de Araújo Costa | É de Uruburetama, não de Santa Cruz | Antônio Bezerra, Notas de Viagem |
 | Francisca de Araújo Costa, mulher de José da Silveira Dutra | Francisca de Araújo Costa, filha de José e Brites | É a sobrinha, filha de Pedro de Araújo Costa | Fichas das duas no site |
+| Branca Dias, de Ponte de Lima, mulher de Henrique de Lima | Branca Dias, a velha, mulher de Pedro Dias | Outro marido e outra vila | Inquisição de Lisboa, proc. 12341, 1556 |
 | Nicácio de Aguiar de Oliveira, morto em 1761 | Nicácio de Aguiar de Oliveira, o pai | É o filho de mesmo nome | Árvores colaborativas |
 
 ## Dados que não valem
