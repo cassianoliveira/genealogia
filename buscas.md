@@ -533,3 +533,8 @@ Filme 005190603 do FamilySearch (batismos de Sobral). Procura na transcrição a
 - **Pista do nome:** já havia em Sobral um Ricardo de Souza Neves adulto, marido de Margarida Ximenes de Aragão, e um padre Antônio de Souza Neves que batizava com licença do vigário entre 1843 e 1848. Procurar o parentesco: o casamento e o inventário desse Ricardo.
 - **Não confundir:** no item 5, imagem 73, Reinaldo Gomes da Silva aparece como padrinho em 13/11/1845, ao lado de Luzia Benvinda do Livramento. Não se sabe se é o mesmo.
 - **Falta ver:** o item 3 e os livros de 1841 e antes, o resto do item 5 e os livros de Acaraú e Santana de 1842 a 1848.
+
+### Pedido ao NEDHIS (31/12/2026)
+
+- Cassiano enviou por e-mail o pedido de fotos das primeiras folhas (título de herdeiros) dos inventários nº 225, 252, 327 e 452, com prioridade para o 225. Aguardando resposta.
+- O texto também pergunta por custo, autorização para publicar a transcrição e atendimento em Sobral.
