@@ -603,3 +603,9 @@ Em 1556 os inquisidores perguntavam por pais, irmãos e tios. Por isso bastou le
 - **Pedro Dias:** não apareceu no que foi lido.
 - **Falta ler:** as atas comuns dos nove livros, fora as do primeiro semestre de 1516.
 - **Imagens:** têm marca do arquivo. Não publicar sem autorização.
+
+### Pedido ao Arquivo Distrital de Viana do Castelo (31/12/2026)
+
+- **Enviado:** e-mail do Cassiano para mail.advct@advct.dglab.gov.pt e mail@advct.dglab.gov.pt, os dois endereços que o arquivo divulga.
+- **Pergunta:** notas de tabelião de Viana de 1500 a 1545, outros fundos da época com moradores da vila, índices de nomes e preço da reprodução.
+- **Situação:** aguardando resposta. Outro canal: pedido pelo CRAV, em digitarq.advct.arquivos.pt.
