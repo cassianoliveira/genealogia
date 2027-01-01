@@ -630,11 +630,14 @@ Ideia do repositório [arbol-genealogico](https://github.com/zenekax/arbol-genea
 
 ### Casamentos de Santana do Acaraú, 1839 a 1866 (1/1/2027)
 
-Alvo: o casamento de Manoel Joaquim de Araújo e Maria José (ou Maria Joana) da Rocha Frota. Filme 005190630, item 10, 155 imagens. **Não achado ainda.**
+Alvo: o casamento de Manoel Joaquim de Araújo e Maria José (ou Maria Joana) da Rocha Frota. Filme 005190630, item 10, 155 imagens. **Não achado.**
 
-- **Como está o livro:** as folhas estão fora de ordem. Depois de junho de 1847 (imagem 44) vêm pedaços de 1849, 1848 e 1853. De 1850 em diante a tinta passou de um lado para o outro, e a transcrição erra muito. Uma nota de visita, de outubro de 1853, reclama de muitos casamentos sem lançar.
-- **Lido:** imagens 42 a 66, pela imagem e pela transcrição. Imagens 74, 84, 94, 95, 98 a 101 e 104, só para achar as datas.
-- **Falta:** ler uma a uma da imagem 94 em diante (1850 a 1854). O índice completo desses anos não foi feito.
+- **Como está o livro:** as folhas estão fora de ordem. Depois de junho de 1847 (imagem 44) vêm pedaços de 1849, 1848 e 1853. Em 1850 a tinta passou de um lado para o outro, e a transcrição erra muito. Uma nota de visita, de outubro de 1853, reclama de muitos casamentos sem lançar.
+- **Lido:** imagens 42 a 66, pela imagem e pela transcrição. Imagens 67 a 106, só pela imagem, olhando datas, nomes na margem e noivos.
+- **O que há em cada trecho:** 67 a 94, de 1848 e 1849, fora de ordem (93 e 94 são a mesma folha). 95 a 103, de janeiro a novembro de 1850. 104 em diante, de janeiro de 1858 para a frente.
+- **Falha no livro:** entre a 103 e a 104 faltam os anos de 1851 a 1857. Fora os termos soltos de 1853 já vistos entre as imagens 44 e 66, não achei casamento desses anos. Não sei se as folhas se perderam ou se nunca foram escritas.
+- **Limite da leitura:** nas imagens 95 a 103 parte dos nomes está coberta pela tinta do verso ou pelo rasgo da costura. O casal não aparece no que dá para ler, e isso não prova que não esteja lá. As anotações anteriores de "abril de 1851" (98) e "1852" (104) estavam erradas: são 1850 e 1858.
+- **Falta:** folhear da 107 à 155 (só vistas 107 a 110, 114, 120, 128, 136, 144 e 152). Tentar casamentos de Sobral e de Acaraú de 1851 a 1857, e o batismo de Maria do Carmo (1854) ou de José Tomás (1855), filhos do casal na árvore.
 - **Busca presa ao filme** (`q.groupName=005190630`): funciona, porque `+"Manoel Joaquim de Araújo"` trouxe o casamento de 1885, já conhecido.
 
 Índice da família nos livros de casamento:
