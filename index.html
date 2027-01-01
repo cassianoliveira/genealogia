@@ -1412,11 +1412,12 @@ function drawIni(){
   const idade=p=>{const n=p.dy-p.by,a=dm(p.b),b=dm(p.d);return a&&b?(b<a?[n-1,n-1]:[n,n]):[n-1,n]};
   /* só quem tem fonte primária e nascimento sem dúvida */
   const apr=p=>/dúvida|^c\./.test(p.b||"")||/^c\./.test(p.d||"");
-  const rk=L=>L.map(p=>({p,i:idade(p)})).sort((a,b)=>b.i[0]-a.i[0]||b.i[1]-a.i[1]).slice(0,16);
+  const FORA=new Set(["cmv"]); // datas impossíveis: volta quando forem ao menos prováveis
+  const rk=L=>L.filter(p=>!FORA.has(p.id)).map(p=>({p,i:idade(p)})).sort((a,b)=>b.i[0]-a.i[0]||b.i[1]-a.i[1]).slice(0,16);
   const vel=rk(F.filter(p=>p.by&&p.dy));
   /* idade provada: nascimento e morte com fonte própria (certidão, declaração de óbito, notícia da época) */
   const IDP={bf:"declaração de óbito",ffl:"certidão de casamento e notícia da morte"};
-  const NVM={mca:"datas contadas pela família",cmv:"deve ser erro de data",zu:"falta a certidão"};
+  const NVM={mca:"datas contadas pela família",zu:"falta a certidão"};
   const tabV=L=>'<ol class="vlh">'+L.map(({p,i})=>'<li><span><button data-p="'+p.id+'">'+esc(p.n)+'</button>'+(IDP[p.id]?'<span class="prv" title="'+esc(IDP[p.id])+'">provado</span>':"")+'<small>'+(/^c\./.test(p.b||"")?"c. ":"")+p.by+" a "+(/^c\./.test(p.d||"")?"c. ":"")+p.dy+(NVM[p.id]?", "+NVM[p.id]:"")+'</small></span><b>'+(apr(p)?"cerca de "+i[1]:i[0]===i[1]?i[0]:i[0]+" ou "+i[1])+" anos</b></li>").join("")+"</ol>";
   const g={p:0,h:0,c:0,o:0};F.forEach(p=>g[p.ev==="primaria"||p.ev==="indice"?"p":p.ev==="historiografia"?"h":p.ev==="colaborativa"?"c":"o"]++);
   const SB=[["p","var(--ox)","com registro da época, como batismo, casamento ou processo, lido na imagem ou no índice"],["h","var(--gold)","conhecidas por livros de genealogia e de história"],["c","var(--mute)","só em árvores feitas por outras pessoas. Ainda é preciso provar"],["o","var(--rule)","sem classificação ou a revisar"]];
