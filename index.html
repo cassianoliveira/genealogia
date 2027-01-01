@@ -250,6 +250,12 @@ main>section{display:none}main>section.on{display:block}
 .itb button,.nvl button{border:0;background:none;padding:0;min-height:32px;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
 .nvl{list-style:none;margin:0;padding:0}.nvl li{padding:var(--e-3) 0;border-top:1px solid var(--rule)}
 .nvl small{display:block;color:var(--mute);font-size:var(--t-2);font-variant-numeric:lining-nums}
+.vlh{list-style:none;margin:0;padding:0;columns:2;column-gap:var(--e-6)}
+.vlh li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--e-3);border-top:1px solid var(--rule);padding:var(--e-2) 0;break-inside:avoid}
+.vlh button{border:0;background:none;padding:0;min-height:32px;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.vlh small{display:block;color:var(--mute);font-size:var(--t-2)}.vlh small,.vlh b{font-variant-numeric:lining-nums}.vlh b{white-space:nowrap;padding-top:2px}
+.prv{display:inline-block;margin-left:var(--e-2);padding:0 var(--e-2);border:1px solid var(--gold);border-radius:var(--r-2);font-style:italic;font-size:var(--t-2);line-height:1.4;color:var(--ink);background:var(--card)}.sub .prv{margin:0}
+@media(max-width:839px){.vlh{columns:1}}
 .ini .tdq{display:inline-flex;min-height:44px;align-items:center;margin-top:var(--e-3)}
 @media(max-width:839px){.ini{gap:var(--e-6) 0;padding-top:var(--e-5)}.ini>*{grid-column:1/-1!important}.ini .abre{grid-template-columns:minmax(0,1fr);gap:var(--e-5)}.ini .abre p{font-size:var(--t-4)}.gl2{grid-template-columns:minmax(0,1fr)}.brs li{grid-template-columns:minmax(0,8em) minmax(0,1fr) 2.5em}}
 @media(min-width:600px) and (max-width:839px){.gl2{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -1400,7 +1406,13 @@ function drawIni(){
   const dm=t=>{let m=/^(\d{1,2})\/(\d{1,2})\/\d{4}$/.exec(t||"");if(m)return m[2]*100+ +m[1];m=/até (\d{1,2})º? de ([a-zç]+)/.exec(t||"");return m?(MES.indexOf(m[2])+1)*100+ +m[1]:0};
   const idade=p=>{const n=p.dy-p.by,a=dm(p.b),b=dm(p.d);return a&&b?(b<a?[n-1,n-1]:[n,n]):[n-1,n]};
   /* só quem tem fonte primária e nascimento sem dúvida */
-  const vel=F.filter(p=>p.ev==="primaria"&&p.by&&p.dy&&!/dúvida|^c\./.test(p.b||"")).map(p=>({p,i:idade(p)})).sort((a,b)=>b.i[0]-a.i[0]||b.i[1]-a.i[1]).slice(0,6);
+  const apr=p=>/dúvida|^c\./.test(p.b||"")||/^c\./.test(p.d||"");
+  const rk=L=>L.map(p=>({p,i:idade(p)})).sort((a,b)=>b.i[0]-a.i[0]||b.i[1]-a.i[1]).slice(0,16);
+  const vel=rk(F.filter(p=>p.by&&p.dy));
+  /* idade provada: nascimento e morte com fonte própria (certidão, declaração de óbito, notícia da época) */
+  const IDP={bf:"declaração de óbito",ffl:"certidão de casamento e notícia da morte"};
+  const NVM={mca:"datas contadas pela família",cmv:"deve ser erro de data",zu:"falta a certidão"};
+  const tabV=L=>'<ol class="vlh">'+L.map(({p,i})=>'<li><span><button data-p="'+p.id+'">'+esc(p.n)+'</button>'+(IDP[p.id]?'<span class="prv" title="'+esc(IDP[p.id])+'">provado</span>':"")+'<small>'+(/^c\./.test(p.b||"")?"c. ":"")+p.by+" a "+(/^c\./.test(p.d||"")?"c. ":"")+p.dy+(NVM[p.id]?", "+NVM[p.id]:"")+'</small></span><b>'+(apr(p)?"cerca de "+i[1]:i[0]===i[1]?i[0]:i[0]+" ou "+i[1])+" anos</b></li>").join("")+"</ol>";
   const g={p:0,h:0,c:0,o:0};F.forEach(p=>g[p.ev==="primaria"||p.ev==="indice"?"p":p.ev==="historiografia"?"h":p.ev==="colaborativa"?"c":"o"]++);
   const SB=[["p","var(--ox)","com registro da época, como batismo, casamento ou processo, lido na imagem ou no índice"],["h","var(--gold)","conhecidas por livros de genealogia e de história"],["c","var(--mute)","só em árvores feitas por outras pessoas. Ainda é preciso provar"],["o","var(--rule)","sem classificação ou a revisar"]];
   el.innerHTML=
@@ -1409,10 +1421,10 @@ function drawIni(){
   '<section class="gente"><h2>Gente da família</h2><ul class="gl2">'+DST.map(([id,t])=>{const p=P[id];return'<li><button data-p="'+id+'"><span class="med">'+(p.ph?'<img src="'+p.ph[0]+'" alt="" loading="lazy">':esc(ini2(p)))+'</span><span><b>'+esc(p.n)+'</b><i>'+esc([ligou(id),p.by?(/^c\./.test(p.b||"")?"c. ":"")+p.by+" a "+(/^entre|^c\./.test(p.d||"")?"c. ":"")+p.dy:""].filter(Boolean).join(", "))+(id==="bd"?". Retrato imaginado":"")+'</i><span class="q">'+esc(t)+'</span></span></button></li>'}).join("")+'</ul></section>'+
   '<section class="a6"><h2>Os nomes que mais voltam</h2><p class="sub">Grafias antigas contam juntas: Manoel com Manuel, Anna com Ana.</p><h3>Mulheres</h3>'+barra(f5,mxn)+'<h3>Homens</h3>'+barra(m5,mxn)+'</section>'+
   '<section class="a6"><h2>Onde nasceram</h2><p class="sub">Só '+(F.length-sem)+' das '+F.length+' pessoas falecidas têm lugar de nascimento conhecido.</p>'+barra(rl,rl[0][1])+'</section>'+
-  '<section class="a5"><h2>Quem viveu mais</h2><p class="sub">Só entra quem tem algum registro da época. Quando falta o dia, a idade fica entre dois números.</p><table class="itb">'+vel.map(({p,i})=>{return'<tr><td><button data-p="'+p.id+'">'+esc(p.n)+'</button><br><small>'+p.by+' a '+p.dy+(p.id==="mca"?', datas contadas pela família':'')+'</small></td><td><b>'+(i[0]===i[1]?i[0]:i[0]+' ou '+i[1])+' anos</b></td></tr>'}).join("")+'</table></section>'+
+  '<section class="gente"><h2>Quem viveu mais</h2><p class="sub">A marca <span class="prv">provado</span> é de quem tem fonte para o nascimento e para a morte. As outras idades aguardam comprovação.</p>'+tabV(vel)+'</section>'+
   '<section class="a7"><h2>Como sabemos</h2><p class="sub">A melhor fonte que o site tem para cada uma das '+F.length+' pessoas falecidas.</p><div class="sab" aria-hidden="true">'+SB.map(x=>'<i style="flex:'+g[x[0]]+';background:'+x[1]+'"></i>').join("")+'</div><ul class="sbl">'+SB.map(x=>'<li><i style="background:'+x[1]+'"></i><span><b>'+g[x[0]]+'</b> '+x[2]+'</span></li>').join("")+'</ul></section>'+
-  '<section class="a7"><h2>O que há de novo</h2><ul class="nvl">'+NOV.map(n=>'<li><small>'+n[0]+'</small>'+esc(n[1])+' <button data-p="'+n[2]+'">Ver '+esc(short(P[n[2]]))+'</button></li>').join("")+'</ul></section>'+
-  '<section class="a5"><h2>A pesquisa agora</h2><p class="sub">'+Q.length+' perguntas em aberto, '+PA.length+' pistas por seguir e '+BS.length+' buscas sem resultado.</p><table class="itb">'+ESP.map(e=>'<tr><td><b>'+esc(e[0])+'</b><br>'+esc(e[1])+'</td><td>pedido em<br>'+e[2]+'</td></tr>').join("")+'</table><a class="tdq" href="#perguntas">Ver as perguntas em aberto</a></section>';
+  '<section class="a5"><h2>A pesquisa agora</h2><p class="sub">'+Q.length+' perguntas em aberto, '+PA.length+' pistas por seguir e '+BS.length+' buscas sem resultado.</p><table class="itb">'+ESP.map(e=>'<tr><td><b>'+esc(e[0])+'</b><br>'+esc(e[1])+'</td><td>pedido em<br>'+e[2]+'</td></tr>').join("")+'</table><a class="tdq" href="#perguntas">Ver as perguntas em aberto</a></section>'+
+  '<section class="gente"><h2>O que há de novo</h2><ul class="nvl">'+NOV.map(n=>'<li><small>'+n[0]+'</small>'+esc(n[1])+' <button data-p="'+n[2]+'">Ver '+esc(short(P[n[2]]))+'</button></li>').join("")+'</ul></section>';
 }
 
 /* ---------- linhas de vida ---------- */

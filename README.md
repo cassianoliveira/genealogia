@@ -65,4 +65,4 @@ A aba Início é montada por `drawIni()`. Os números saem dos dados e só conta
 - `DST`: destaques, `[pessoa, frase]`. A frase tem de estar também na ficha ou na narrativa.
 - `NOV`: novidades, a mais nova em cima. Trocar a cada pesquisa publicada.
 - `ESP`: pedidos a arquivos sem resposta. Tirar quando a resposta chegar.
-- "Quem viveu mais" só aceita quem tem fonte primária e nascimento sem dúvida.
+- "Quem viveu mais" é uma lista só, com os 16 mais velhos. A marca "provado" vem de `IDP` e exige fonte para o nascimento **e** para a morte. Ter fonte primária na ficha não basta. `NVM` guarda os avisos curtos.
