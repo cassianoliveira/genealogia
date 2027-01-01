@@ -491,7 +491,7 @@ sup{line-height:0}sup button{font-variant-numeric:lining-nums;border:0;backgroun
 #pan.on{transform:none;visibility:visible}
 #plist{scroll-margin:calc(var(--hh,128px) + 12px) 0 200px}
 @media(max-width:599px){#pan{top:auto;left:0;width:auto;height:72vh;border-left:0;border-top:1px solid var(--rule);border-radius:var(--r-2) var(--r-2) 0 0;transform:translateY(105%)}}
-#pan .x{position:absolute;z-index:3;top:10px;right:10px;width:44px;height:44px;border:0;background:none;font-size:var(--t-5);cursor:pointer}
+#pan .x{position:sticky;z-index:5;top:-14px;display:grid;place-items:center;width:44px;height:44px;margin:-14px -14px -30px auto;padding:0;border:1px solid var(--rule);border-radius:50%;background:var(--card);font:400 26px/1 Arial,sans-serif;color:var(--ink);cursor:pointer}
 #pan h2{font-family:var(--fb);font-weight:700;font-size:var(--t-5);line-height:1.1;margin:var(--e-2) var(--e-7) var(--e-1) 0;letter-spacing:0}
 :is(#pan,.elos) .pg{display:inline-block;white-space:nowrap;font-family:var(--fb);font-style:italic;font-size:var(--t-2);border:1px solid var(--rule);border-radius:var(--r-2);padding:0 var(--e-2);margin-left:var(--e-1);vertical-align:2px}:is(#pan,.elos) .pg.k4,:is(#pan,.elos) .pg.k3{color:var(--ink)}:is(#pan,.elos) .pg.k2{color:var(--goldt)}:is(#pan,.elos) .pg.k1,:is(#pan,.elos) .pg.k0{color:var(--mute);border-style:dashed}#pan .cad{font-size:var(--t-2);margin-top:var(--e-3)}#pan .cad small{color:var(--mute);font-size:var(--t-1)}
 #fan path.cell.k2{opacity:.86}#fan path.cell.k1{opacity:.6}#fan path.cell.k0{opacity:.45}
