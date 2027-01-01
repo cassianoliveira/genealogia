@@ -669,4 +669,7 @@ Alvo: Maria do Carmo (1854) e José Tomás (1855), para ver se o padre anotou os
 - **Dúvida no de 1869:** os nomes dos pais são os mesmos, mas a menina é dita parda, e o menino de 1856, branco. Pode ser outro casal. Não foi para o site.
 - **Homônimos em Sobral:** um Manoel Joaquim de Araújo casado com Francisca Clara (filhos de 1847 a 1858) e outro com Maria Angélica do Nascimento.
 - **Pista para a primeira mulher do coronel Ricardo:** nos batismos de Acaraú de 1872 a 1876 (005190631, item 13) ele é padrinho com "sua mulher Maria José da Conceição". Só na transcrição.
-- **Falta ler folha por folha:** Acaraú, abr/1850 a fev/1857 (005190631, item 6, 177 imagens), e Santana, mar/1839 a dez/1856 (005190620, item 6, 157 imagens).
+- **Lido folha por folha, Acaraú** (005190631, item 6), imagens 61 a 135, de fins de 1853 a agosto de 1856: nome da criança e dos pais em cada termo. O casal não aparece. Leitura incerta nas folhas manchadas, sobretudo 107 a 110, 122 e 123 (julho a dezembro de 1855).
+- **O item 6 do filme 005190620 parece ser de Acaraú, e não de Santana:** os termos são do vigário Antonio Xavier de Castro e Silva e o fecho, de 19/1/1863, foi feito "nesta Villa do Acaracú". Por amostra, vai de 1839 a 1851. De 1852 a 1854 só tem termos avulsos (imagens 155 e 156), e depois vem 1856. O casal não aparece nesses avulsos.
+- **Falha em Santana:** os livros de batismo de Santana no filme param em novembro de 1852 (item 8) e voltam em abril de 1856 (item 9). O irmão de 1856 foi lançado em Santana. Se os outros dois também foram, o registro não está neste filme.
+- **Falta:** Acaraú, imagens 136 a 181 (agosto de 1856 a fevereiro de 1857), para batismo tardio. Sobral folha por folha (005190603), só se surgir pista de que moravam lá.
