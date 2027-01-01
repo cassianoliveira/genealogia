@@ -66,3 +66,5 @@ A aba Início é montada por `drawIni()`. Os números saem dos dados e só conta
 - `NOV`: novidades, a mais nova em cima. Trocar a cada pesquisa publicada.
 - `ESP`: pedidos a arquivos sem resposta. Tirar quando a resposta chegar.
 - "Quem viveu mais" é uma lista só, com os 16 mais velhos. A marca "provado" vem de `IDP` e exige fonte para o nascimento **e** para a morte. Ter fonte primária na ficha não basta. `NVM` guarda os avisos curtos.
+
+O mapa "Onde nasceram" (função `bolhas`) sai sozinho do campo `bp` das pessoas falecidas e dos lugares em `PL`. Bolhas vizinhas se juntam de longe e se separam ao aproximar. Contorno tracejado: só se sabe o estado ou a ilha.

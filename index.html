@@ -256,6 +256,12 @@ main>section{display:none}main>section.on{display:block}
 .vlh small{display:block;color:var(--mute);font-size:var(--t-2)}.vlh small,.vlh b{font-variant-numeric:lining-nums}.vlh b{white-space:nowrap;padding-top:2px}
 .prv{display:inline-block;margin-left:var(--e-2);padding:0 var(--e-2);border:1px solid var(--gold);border-radius:var(--r-2);font-style:italic;font-size:var(--t-2);line-height:1.4;color:var(--ink);background:var(--card)}.sub .prv{margin:0}
 @media(max-width:839px){.vlh{columns:1}}
+.ini #bcx{height:440px;touch-action:pan-y}.ini .bvis{margin:0 0 var(--e-4)}
+#bcam path{vector-effect:non-scaling-stroke;stroke-linejoin:round}#bcam .uf{fill:none;stroke:var(--coast);stroke-width:.8;opacity:.4}
+.bol .i{fill-opacity:.86}.bol text{font-size:16px}.map .seal.bol .lab{dominant-baseline:auto;fill:var(--coast);font:600 17px var(--fb)}.ini #bcx .mbts{left:auto;right:12px;bottom:12px}
+.bsel{margin-top:var(--e-4)}.ini .bsel h3{margin:0 0 var(--e-2);font-variant-numeric:lining-nums}
+.bps{display:flex;flex-wrap:wrap;gap:0 var(--e-4)}.bps button{border:0;background:none;padding:0;min-height:32px;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;font-size:var(--t-2)}.bps small{color:var(--mute);font-variant-numeric:lining-nums}
+@media(max-width:839px){.ini #bcx{height:400px}}
 .ini .tdq{display:inline-flex;min-height:44px;align-items:center;margin-top:var(--e-3)}
 @media(max-width:839px){.ini{gap:var(--e-6) 0;padding-top:var(--e-5)}.ini>*{grid-column:1/-1!important}.ini .abre{grid-template-columns:minmax(0,1fr);gap:var(--e-5)}.ini .abre p{font-size:var(--t-4)}.gl2{grid-template-columns:minmax(0,1fr)}.brs li{grid-template-columns:minmax(0,8em) minmax(0,1fr) 2.5em}}
 @media(min-width:600px) and (max-width:839px){.gl2{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -1399,8 +1405,7 @@ function drawIni(){
   const nomes=sx=>{const c={};F.filter(p=>p.s===sx).forEach(p=>{let n=p.n.split(" ")[0];n=JUN[n]||n;c[n]=(c[n]||0)+1});return Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,5)};
   const barra=(L,mx)=>'<ul class="brs">'+L.map(([n,v])=>'<li><span>'+esc(n)+'</span><u style="width:'+(v/mx*100).toFixed(1)+'%"></u><em>'+v+'</em></li>').join("")+'</ul>';
   const f5=nomes("f"),m5=nomes("m"),mxn=Math.max(f5[0][1],m5[0][1]);
-  const reg=k=>{const c=PL[k];if(!c)return"";if(c[1]>0)return"Portugal e ilhas";return["olinda","cabo","ipojuca","igarassu","goiana","pe"].includes(k)?"Pernambuco":k==="rn"?"Rio Grande do Norte":k==="bahia"?"Bahia":k==="rio"?"Rio de Janeiro":"Ceará"};
-  const R={};let sem=0;F.forEach(p=>{const g=reg(p.bp);if(g)R[g]=(R[g]||0)+1;else sem++});const rl=Object.entries(R).sort((a,b)=>b[1]-a[1]);
+  const NASC={};F.forEach(p=>{if(p.bp&&PL[p.bp])(NASC[p.bp]=NASC[p.bp]||[]).push(p)});const cn=Object.values(NASC).reduce((a,l)=>a+l.length,0);
   /* idade certa só com dia e mês dos dois lados; sem isso, os dois anos possíveis */
   const MES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
   const dm=t=>{let m=/^(\d{1,2})\/(\d{1,2})\/\d{4}$/.exec(t||"");if(m)return m[2]*100+ +m[1];m=/até (\d{1,2})º? de ([a-zç]+)/.exec(t||"");return m?(MES.indexOf(m[2])+1)*100+ +m[1]:0};
@@ -1419,12 +1424,60 @@ function drawIni(){
   '<div class="abre"><div><p>A família de Cassiano e Nathália, de uma cristã-nova presa em Viana do Castelo aos netos do vale do Acaraú.</p><nav class="ir" aria-label="Atalhos"><a href="#arvore">Abrir a árvore</a><a href="#narrativa">Ler a história</a><a href="#lugares">Ver no mapa</a></nav></div>'+
   '<dl class="tot">'+[[Object.keys(P).length,"pessoas"],[com,"antepassados em comum dos dois"],[DC.length,"trechos de documentos"],[SRC.length,"fontes"]].map(x=>'<div><dt>'+x[1]+'</dt><dd>'+nf(x[0])+'</dd></div>').join("")+'</dl></div>'+
   '<section class="gente"><h2>Gente da família</h2><ul class="gl2">'+DST.map(([id,t])=>{const p=P[id];return'<li><button data-p="'+id+'"><span class="med">'+(p.ph?'<img src="'+p.ph[0]+'" alt="" loading="lazy">':esc(ini2(p)))+'</span><span><b>'+esc(p.n)+'</b><i>'+esc([ligou(id),p.by?(/^c\./.test(p.b||"")?"c. ":"")+p.by+" a "+(/^entre|^c\./.test(p.d||"")?"c. ":"")+p.dy:""].filter(Boolean).join(", "))+(id==="bd"?". Retrato imaginado":"")+'</i><span class="q">'+esc(t)+'</span></span></button></li>'}).join("")+'</ul></section>'+
-  '<section class="a6"><h2>Os nomes que mais voltam</h2><p class="sub">Grafias antigas contam juntas: Manoel com Manuel, Anna com Ana.</p><h3>Mulheres</h3>'+barra(f5,mxn)+'<h3>Homens</h3>'+barra(m5,mxn)+'</section>'+
-  '<section class="a6"><h2>Onde nasceram</h2><p class="sub">Só '+(F.length-sem)+' das '+F.length+' pessoas falecidas têm lugar de nascimento conhecido.</p>'+barra(rl,rl[0][1])+'</section>'+
+  '<section class="a5"><h2>Os nomes que mais voltam</h2><p class="sub">Grafias antigas contam juntas: Manoel com Manuel, Anna com Ana.</p><h3>Mulheres</h3>'+barra(f5,mxn)+'<h3>Homens</h3>'+barra(m5,mxn)+'</section>'+
+  '<section class="a7"><h2>Onde nasceram</h2><p class="sub">Quanto maior a bolha, mais gente nasceu ali. Toque para abrir. O lugar é conhecido para '+cn+' das '+F.length+' pessoas falecidas.</p>'+
+  '<div class="seg bvis" id="bvis" role="group" aria-label="Parte do mapa"><button data-v="tudo" aria-pressed="true">Tudo</button><button data-v="ce" aria-pressed="false">Ceará</button><button data-v="pe" aria-pressed="false">Pernambuco</button><button data-v="pt" aria-pressed="false">Portugal</button></div>'+
+  '<div class="map" id="bcx"><svg id="bmap" tabindex="0" role="group" aria-label="Mapa dos lugares de nascimento. Setas movem, mais e menos mudam a aproximação."></svg><div class="mbts"><button class="mbt" id="bmais" aria-label="Aproximar">+</button><button class="mbt" id="bmen" aria-label="Afastar">−</button></div></div>'+
+  '<div class="bsel" id="bsel" aria-live="polite"></div></section>'+
   '<section class="gente"><h2>Quem viveu mais</h2><p class="sub">A marca <span class="prv">provado</span> é de quem tem fonte para o nascimento e para a morte. As outras idades aguardam comprovação.</p>'+tabV(vel)+'</section>'+
   '<section class="a7"><h2>Como sabemos</h2><p class="sub">A melhor fonte que o site tem para cada uma das '+F.length+' pessoas falecidas.</p><div class="sab" aria-hidden="true">'+SB.map(x=>'<i style="flex:'+g[x[0]]+';background:'+x[1]+'"></i>').join("")+'</div><ul class="sbl">'+SB.map(x=>'<li><i style="background:'+x[1]+'"></i><span><b>'+g[x[0]]+'</b> '+x[2]+'</span></li>').join("")+'</ul></section>'+
   '<section class="a5"><h2>A pesquisa agora</h2><p class="sub">'+Q.length+' perguntas em aberto, '+PA.length+' pistas por seguir e '+BS.length+' buscas sem resultado.</p><table class="itb">'+ESP.map(e=>'<tr><td><b>'+esc(e[0])+'</b><br>'+esc(e[1])+'</td><td>pedido em<br>'+e[2]+'</td></tr>').join("")+'</table><a class="tdq" href="#perguntas">Ver as perguntas em aberto</a></section>'+
   '<section class="gente"><h2>O que há de novo</h2><ul class="nvl">'+NOV.map(n=>'<li><small>'+n[0]+'</small>'+esc(n[1])+' <button data-p="'+n[2]+'">Ver '+esc(short(P[n[2]]))+'</button></li>').join("")+'</ul></section>';
+  bolhas(NASC);
+}
+/* mapa de bolhas da página de início: câmera própria, mesmo litoral e projeção da aba Lugares */
+function bolhas(N){
+  const cx=$m("bcx"),sv=$m("bmap"),ks=Object.keys(N),W=(MB[2]-MB[0])*1000,H=(MT-merc(MB[1]))*1000;
+  const VIS={tudo:ks,ce:["acarau","aurora","fortaleza","tamboril"],pe:["rn","cabo","pe"],pt:["cossourado","lisboa","evora","travanca"]};
+  let w=0,h=0,C=null,an=0,vis="tudo",foco=null;
+  sv.innerHTML='<defs><clipPath id="bclip"><rect x="52290" y="80000" width="9000" height="9650"/></clipPath></defs><g id="bcam"><path class="halo1" d="'+MAPS.d+'"/><path class="land" d="'+MAPS.d+'"/><path class="coast" d="'+MAPS.d+'"/>'+'<g clip-path="url(#bclip)">'+Object.values(MAPS.uf).map(d=>'<path class="uf" d="'+d+'"/>').join("")+'</g></g><g id="bbl"></g>';
+  const X=(x,y)=>[(x-C.x)*C.s/1000+w/2,(y-C.y)*C.s/1000+h/2];
+  const cabe=c=>{const m=Math.max(w/(W/1000),h/(H/1000)),z=Math.max(m,Math.min(900,c.s)),a=w/2/z*1000,b=h/2/z*1000;return{s:z,x:Math.max(a,Math.min(W-a,c.x)),y:Math.max(b,Math.min(H-b,c.y))}};
+  const enq=(l,mx)=>{const q=l.map(wpl),xs=q.map(a=>a[0]),ys=q.map(a=>a[1]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);return cabe({s:Math.min(mx||160,(w-150)/Math.max(.02,(x1-x0)/1000),(h-130)/Math.max(.02,(y1-y0)/1000)),x:(x0+x1)/2,y:(y0+y1)/2})};
+  const raio=n=>Math.max(13,6.2*Math.sqrt(n));
+  /* junta as bolhas que ficariam umas sobre as outras */
+  const grupos=()=>{let g=ks.map(k=>{const q=wpl(k),[x,y]=X(q[0],q[1]);return{k:[k],n:N[k].length,x,y}});for(let m=true;m;){m=false;g.sort((a,b)=>b.n-a.n);
+    fora:for(let i=0;i<g.length;i++)for(let j=i+1;j<g.length;j++){const a=g[i],b=g[j];if(Math.hypot(a.x-b.x,a.y-b.y)<(raio(a.n)+raio(b.n))*.8){const n=a.n+b.n;g[i]={k:a.k.concat(b.k),n,x:(a.x*a.n+b.x*b.n)/n,y:(a.y*a.n+b.y*b.n)/n};g.splice(j,1);m=true;break fora}}}return g};
+  const rot=g=>{const k=g.k.slice().sort((a,b)=>N[b].length-N[a].length);return nomeL(k[0])+(k.length>1?" e mais "+(k.length-1):"")};
+  const pinta=()=>{C=cabe(C);const o=X(0,0),z=C.s/1000;$m("bcam").setAttribute("transform","translate("+o[0].toFixed(2)+" "+o[1].toFixed(2)+") scale("+z+")");cx.style.setProperty("--hw","10px");
+    const G=grupos(),oc=G.map(g=>[g.x-raio(g.n),g.y-raio(g.n),g.x+raio(g.n),g.y+raio(g.n)]).concat([[w-64,h-112,w,h]]);
+    $m("bbl").innerHTML=G.map((g,i)=>{const R=raio(g.n),t=rot(g),tw=t.length*7.6+8;let lb="";
+      for(const[dx,an2]of[[R+7,"start"],[-R-7,"end"]]){const x0=an2==="start"?g.x+dx:g.x+dx-tw,cxa=[x0,g.y-10,x0+tw,g.y+10];if(cxa[0]<2||cxa[2]>w-2)continue;if(oc.some((b,j)=>j!==i&&cxa[0]<b[2]&&cxa[2]>b[0]&&cxa[1]<b[3]&&cxa[3]>b[1]))continue;oc.push(cxa);lb='<text class="lab" x="'+(g.x+dx).toFixed(1)+'" y="'+(g.y+5).toFixed(1)+'" style="text-anchor:'+an2+'">'+esc(t)+'</text>';break}
+      const so=g.k.length===1,ar=so&&AREA.has(g.k[0]);
+      return'<g class="seal bol'+(ar?" ar":"")+(foco&&g.k.join()===foco?" on":"")+'" data-g="'+g.k.join()+'" tabindex="0" role="button" aria-label="'+esc(t+", "+g.n+(g.n===1?" pessoa":" pessoas"))+'"><circle class="alvo" cx="'+g.x.toFixed(1)+'" cy="'+g.y.toFixed(1)+'" r="'+Math.max(22,R)+'"/><circle class="o" cx="'+g.x.toFixed(1)+'" cy="'+g.y.toFixed(1)+'" r="'+(R+3)+'"/><circle class="i" cx="'+g.x.toFixed(1)+'" cy="'+g.y.toFixed(1)+'" r="'+R+'"/><text x="'+g.x.toFixed(1)+'" y="'+g.y.toFixed(1)+'">'+g.n+'</text>'+lb+'</g>'}).join("")};
+  const vai=(b,ms=650)=>{cancelAnimationFrame(an);b=cabe(b);if(semMov()||!ms){C=b;pinta();return}const a={...C};let t0=null;const f=t=>{if(t0==null)t0=t;const u=Math.min(1,(t-t0)/ms),e=u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2,z=Math.exp(Math.log(a.s)+(Math.log(b.s)-Math.log(a.s))*e),q=Math.abs(b.s-a.s)<1e-6?e:(1/a.s-1/z)/(1/a.s-1/b.s);C={s:z,x:a.x+(b.x-a.x)*q,y:a.y+(b.y-a.y)*q};pinta();if(u<1)an=requestAnimationFrame(f)};an=requestAnimationFrame(f)};
+  const marca=v=>{vis=v;document.querySelectorAll("#bvis button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v))};
+  const lista=k=>{const l=k.flatMap(x=>N[x].map(p=>[p,x])).sort((a,b)=>(a[0].by||9999)-(b[0].by||9999)),mx=12,it=([p])=>'<button data-p="'+p.id+'">'+esc(p.n)+(p.by?" <small>"+(/^c\./.test(p.b||"")?"c. ":"")+p.by+"</small>":"")+"</button>";
+    const o=k.slice().sort((a,b)=>N[b].length-N[a].length);$m("bsel").innerHTML='<h3>'+o.slice(0,5).map(x=>esc(nomeL(x))+(AREA.has(x)&&x!=="madeira"?", lugar exato não sabido":"")+": "+N[x].length).join(" · ")+(o.length>5?" · e mais "+(o.length-5)+" lugares":"")+'</h3><div class="bps">'+l.slice(0,mx).map(it).join("")+(l.length>mx?'<button class="bmx">Ver mais '+(l.length-mx)+'</button>':"")+"</div>";
+    const m=$m("bsel").querySelector(".bmx");if(m)m.onclick=e=>{e.stopPropagation();m.outerHTML=l.slice(mx).map(it).join("")}};
+  const zoom=(f,qx=w/2,qy=h/2,ms=250)=>{const s2=Math.max(1,C.s*f),c=cabe({...C,s:s2}),wx=C.x+(qx-w/2)/C.s*1000,wy=C.y+(qy-h/2)/C.s*1000;marca("");vai({s:c.s,x:wx-(qx-w/2)/c.s*1000,y:wy-(qy-h/2)/c.s*1000},ms)};
+  const abre=g=>{const k=g.dataset.g.split(",");foco=k.join();lista(k);if(k.length>1){marca("");const b=enq(k,800);vai(b.s<C.s*1.25?{...b,s:C.s*1.8}:b)}else pinta()};
+  $m("bvis").onclick=e=>{const b=e.target.closest("[data-v]");if(!b)return;marca(b.dataset.v);foco=null;vai(enq(VIS[b.dataset.v]))};
+  $m("bmais").onclick=()=>zoom(1.8);$m("bmen").onclick=()=>zoom(1/1.8);
+  const pt=new Map();let mv=0,ini=null;const loc=e=>{const b=cx.getBoundingClientRect();return[e.clientX-b.left,e.clientY-b.top]};
+  cx.addEventListener("pointerdown",e=>{if(e.target.closest(".mbt"))return;pt.set(e.pointerId,loc(e));mv=0;ini={c:{...C},p:[...pt.values()].map(q=>[...q])}});
+  /* no toque, um dedo rola a página e dois movem o mapa; no mouse, arrasta */
+  addEventListener("pointermove",e=>{if(!pt.has(e.pointerId)||!ini)return;pt.set(e.pointerId,loc(e));const q=[...pt.values()];if(q.length<2&&e.pointerType!=="mouse")return;cancelAnimationFrame(an);const p=ini.p;
+    if(q.length>1&&p.length>1){const d=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]),m=(a,b)=>[(a[0]+b[0])/2,(a[1]+b[1])/2],z=ini.c.s*d(q[0],q[1])/Math.max(20,d(p[0],p[1])),a=m(p[0],p[1]),b=m(q[0],q[1]),wx=ini.c.x+(a[0]-w/2)/ini.c.s*1000,wy=ini.c.y+(a[1]-h/2)/ini.c.s*1000,c=cabe({...ini.c,s:z});C={s:c.s,x:wx-(b[0]-w/2)/c.s*1000,y:wy-(b[1]-h/2)/c.s*1000};mv=9}
+    else{const dx=q[0][0]-p[0][0],dy=q[0][1]-p[0][1];mv=Math.max(mv,Math.hypot(dx,dy));if(mv<4)return;cx.classList.add("arr");C={s:ini.c.s,x:ini.c.x-dx/ini.c.s*1000,y:ini.c.y-dy/ini.c.s*1000}}
+    marca("");pinta()});
+  const fim=e=>{if(pt.delete(e.pointerId)){cx.classList.remove("arr");ini=pt.size?{c:{...C},p:[...pt.values()].map(q=>[...q])}:null}};addEventListener("pointerup",fim);addEventListener("pointercancel",fim);
+  cx.addEventListener("click",e=>{const g=e.target.closest("[data-g]");if(g&&mv<6)abre(g)});
+  cx.addEventListener("dblclick",e=>{if(e.target.closest("[data-g],.mbt"))return;const q=loc(e);zoom(2,q[0],q[1])});
+  sv.addEventListener("keydown",e=>{const g=e.target.closest("[data-g]");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();abre(g);return}
+    const d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(d){e.preventDefault();marca("");vai({s:C.s,x:C.x+d[0]*w*.25/C.s*1000,y:C.y+d[1]*h*.25/C.s*1000},200)}else if(e.key==="+"||e.key==="=")zoom(1.8);else if(e.key==="-")zoom(1/1.8)});
+  new ResizeObserver(()=>{const b=cx.getBoundingClientRect();if(!b.width)return;const nw=Math.round(b.width),nh=Math.round(b.height);if(nw===w&&nh===h)return;w=nw;h=nh;sv.setAttribute("viewBox","0 0 "+w+" "+h);C=vis||!C?enq(VIS[vis||"tudo"]):cabe(C);pinta()}).observe(cx);
+  lista([ks.slice().sort((a,b)=>N[b].length-N[a].length)[0]]);
 }
 
 /* ---------- linhas de vida ---------- */
