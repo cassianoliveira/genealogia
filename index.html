@@ -46,6 +46,11 @@ a{color:var(--ox)}
 nav.tabs{max-width:1400px;margin:0 auto;display:flex;gap:var(--e-1);padding:0 var(--e-3) var(--e-2);overflow-x:auto}
 nav.tabs a{flex:none;font-family:var(--fu);font-size:var(--t-1);letter-spacing:.06em;text-decoration:none;color:var(--mute);padding:var(--e-2) var(--e-4);border-radius:var(--r-2);min-height:44px;display:flex;align-items:center}
 nav.tabs a[aria-current]{background:var(--ink);color:var(--bg)}
+/* o destaque desliza de uma aba para a outra; sem script, fica o fundo da própria aba */
+nav.tabs.desliza{position:relative}
+nav.tabs.desliza::before{content:"";position:absolute;top:0;left:0;width:var(--pw);height:var(--ph);transform:translateX(var(--px));border-radius:var(--r-2);background:var(--ink);transition:transform .34s cubic-bezier(.2,.8,.2,1),width .34s cubic-bezier(.2,.8,.2,1)}
+nav.tabs.desliza a{position:relative;transition:color .1s}
+nav.tabs.desliza a[aria-current]{background:none;transition:color .1s .12s}
 #res p{margin:0;padding:var(--e-2) var(--e-4);color:var(--mute);font-size:var(--t-2)}
 @media(max-width:839px){
   #top{top:calc(60px - var(--hh,180px))}
@@ -1572,7 +1577,11 @@ document.querySelector(".temas").addEventListener("click",e=>{const b=e.target.c
 syncTema();
 
 const VIEWS=["inicio","linhas","arvore","tempo","lugares","narrativa","perguntas","carta","fontes"];let drawn={};
-function abaVisivel(){const at=document.querySelector("#tabs a[aria-current]"),nv=document.getElementById("tabs");if(at)nv.scrollLeft=at.offsetLeft-nv.offsetLeft-(nv.clientWidth-at.offsetWidth)/2}
+function abaVisivel(){const at=document.querySelector("#tabs a[aria-current]"),nv=document.getElementById("tabs");if(!at)return;
+  nv.style.setProperty("--pw",at.offsetWidth+"px");nv.style.setProperty("--ph",at.offsetHeight+"px");
+  nv.classList.add("desliza");nv.style.setProperty("--px",at.offsetLeft+"px");
+  nv.scrollLeft=at.offsetLeft-(nv.clientWidth-at.offsetWidth)/2}
+let larg=innerWidth;addEventListener("resize",()=>{if(innerWidth!==larg){larg=innerWidth;abaVisivel()}}); // no celular a barra do navegador só muda a altura
 if(document.fonts)document.fonts.ready.then(()=>{hh();abaVisivel()}); // a fonte chega depois e muda a largura das abas
 function route(){const pid=naUrl(),v=pid?((history.state||{}).v||VA||"arvore"):VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):"inicio";
   if(!pid)closeP();
