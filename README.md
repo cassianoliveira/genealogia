@@ -10,6 +10,10 @@ O site é estático: `index.html`, as imagens da carta, os retratos `foto-*.jpg`
 2. Em **Settings → Pages**, escolha **Deploy from a branch**, branch `main`, pasta `/ (root)`.
 3. O endereço fica `https://<seu-usuário>.github.io/<nome-do-repositório>/`.
 
+## O que não combina
+
+`CONTRA`, logo depois de `MOTIV`, guarda o que pesa contra a ligação de cada pessoa com os pais. Aparece na ficha, embaixo do motivo. Só entra o que foi visto em papel, livro ou na própria árvore.
+
 ## Conferir antes de publicar
 
 `python3 ferramentas/confere.py` lê os dados de `index.html` e reprova pai ou fonte inexistente, data impossível, "provado" sem documento, "provado" ou "certo" apoiado só em fonte lida em trecho, foto que falta ou que não é imagem, e dado de pessoa viva. Alerta de data já examinado fica explicado em `ferramentas/avisos.json`. Com `--elos`, lista as ligações sem prova, das mais pesadas para as mais leves.

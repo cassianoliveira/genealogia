@@ -15,9 +15,12 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | **Maria Filomena da Silveira** | Maria Filomena de Araújo | provado (estava "em conflito") | O termo do casamento de 12/10/1884 e o batismo de 29/1/1868, lidos na imagem, dão Maria Filomena de Araújo. A certidão de 1918 dá Maria Benvinda da Conceição, que era mulher de Galdino Lopes (batismo de 1865), sogro de José Lopes no primeiro casamento | |
 | Diogo Lopes de Araújo de Maria | Raimundo Lopes de Araújo Costa e Ignácia Maria de Jesus | provado (novos na árvore) | Casamento de 18/9/1865, lido na imagem | |
 | Maria Filomena de Araújo | Vicente Lopes e Angélica | provado (nova na árvore) | O mesmo termo de 1865 | |
-| **Maria Zuila Neves Monteiro** | Antonio da Costa Monteiro e Maria Iza | sem papel | Perfil do FamilySearch | Nascimento, casamento ou óbito dela |
+| **Maria Zuila Neves Monteiro** | Antonio da Costa Monteiro e Maria Iza | provado (era sem papel) | Casamento de 23/10/1935, Capela do Marco, lido na imagem em 31/12/2026 | |
 | Antonio da Costa Monteiro | Joaquim Monteiro dos Santos e Angélica Monteiro da Costa | provável (novos na árvore) | Índice de três nascimentos de filhos, Marco, 1922 a 1928 | Ler a imagem de uma das certidões |
-| **Manoel Olímpio Rios Moreira** | Francisco Inácio e Maria da Conceição | sem papel | Perfil do FamilySearch sem fonte | Nascimento, casamento ou óbito dele |
+| **Manoel Olímpio Rios Moreira** | Francisco Inácio e Maria da Conceição | provado (era sem papel) | O mesmo termo de 1935 | |
+| José Inácio Ferreira da Rocha | Manuel Ferreira da Rocha e Maria Joaquina | provado (era sem papel) | Casamento de 20/11/1827, Sobral, lido na imagem | |
+| Rita Reginalda da Vera Cruz | Inácio Gomes da Frota e Ana Maria da Conceição | provado (era sem papel) | O mesmo termo de 1827 | |
+| Maria Joana da Rocha Frota | José Inácio e Rita Reginalda | sem papel | FamilySearch | Casamento dela com Manoel Joaquim, c. 1850 |
 | Sílvio Opério da Silveira | Raymundo Nonato e Maria Luiza | provado (era sem papel) | Batismo de 1894 e casamento religioso de 1919, lidos na imagem | |
 | Raymundo Nonato da Silveira | João Pedro e Caetana (ou Constança) | sem papel | FamilySearch. A dispensa de 1919 (terceiro grau igual) combina, sem provar | Batismo dele, c. 1857, ou casamento, antes de 1890 |
 | João Pedro da Silveira | José da Silveira Dutra e Francisca de Araújo Costa | provado (era sem papel) | Casamento de 1856, lido na imagem | |

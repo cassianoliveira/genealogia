@@ -275,9 +275,9 @@ Quantos antepassados se perdem se a ligação cair. Dos 200 de Cassiano, só 16 
 
 | Peso | Ligação | Nota | O que resolve |
 |---|---|---|---|
-| 58 (Cassiano) | Maria Zuila, filha de Maria Iza | sem papel | Certidão de casamento com Manoel Olímpio, ou o óbito dela (2019). Pedido ao cartório de Marco |
 | 50 (Nathália) | Maria da Penha Menescal, filha de Maria do Carmo | provável | Batismo de 1845 ou casamento de 31/7/1865, livros de Sobral |
-| 46 (Cassiano) | Maria Iza, filha de Rita de Cássia da Frota Araújo | sem papel | Batismo ou casamento de Maria Iza |
+| 20 (Cassiano) | Rita de Cássia, filha de Maria Joana da Rocha Frota | provável | O casamento de 1885 diz Maria José d'Assumpção |
+| 18 (Cassiano) | Maria Joana, filha de José Inácio e Rita Reginalda | sem papel | Casamento com Manoel Joaquim, c. 1850, filme 005190630, item 10 |
 | 38 (Nathália) | Maria do Carmo, filha de Rita Maria | provável | Inventário nº 452, NEDHIS |
 | 34 (Nathália) | Rita Maria, filha de Antônia | provável | Inventário nº 252, NEDHIS |
 | 32 (Nathália) | Antônia, filha de Inez | provável | Inventário nº 327, NEDHIS |
@@ -314,7 +314,7 @@ Os três últimos cobrem três gerações seguidas de Nathália. Segunda leva: 2
 2. Casamento de Victal Raimundo e Teresa Maria de Jesus (Sobral, 16/2/1832, segundo a árvore), para saber se ela era Gomes Parente.
 3. Maria da Penha Menescal: casamento de 31/7/1865 e batismo de 1845, livros de Sobral. É o primeiro elo sem prova do lado de Nathália.
 4. Batismo de Raymundo Nonato da Silveira, c. 1857, Acaraú ou Santa Cruz.
-5. Casamento de Manoel Olímpio e Maria Zuila, Marco ou Santana do Acaraú. A via mais curta é pedir a certidão no cartório de Marco.
+5. Feito em 31/12/2026: casamento de Manoel Olímpio e Maria Zuila, achado. Ver o fim deste arquivo.
 6. "José Pedro", exato, dentro do filme do cartório de Acaraú. Controle: "Innocencia" ou "Hélia" no mesmo filme.
 7. Refazer os zeros de Acaraú sem o filtro de lugar.
 8. Busca por texto completo com os nomes da fila.
@@ -609,3 +609,22 @@ Em 1556 os inquisidores perguntavam por pais, irmãos e tios. Por isso bastou le
 - **Enviado:** e-mail do Cassiano para mail.advct@advct.dglab.gov.pt e mail@advct.dglab.gov.pt, os dois endereços que o arquivo divulga.
 - **Pergunta:** notas de tabelião de Viana de 1500 a 1545, outros fundos da época com moradores da vila, índices de nomes e preço da reprodução.
 - **Situação:** aguardando resposta. Outro canal: pedido pelo CRAV, em digitarq.advct.arquivos.pt.
+
+### Busca por texto completo no FamilySearch (31/12/2026)
+
+Ideia do repositório [arbol-genealogico](https://github.com/zenekax/arbol-genealogico): exigir dois nomes do casal com o sinal de mais, sem lugar e sem ano. O primeiro zero do dia veio de pôr "Acaraú" como palavra obrigatória: sem ela, a mesma busca trouxe o processo já conhecido, que serve de controle.
+
+| Busca | Resultado |
+|---|---|
+| `+"Costa Monteiro" +"Neves Monteiro"` | **Casamento de Manoel Olímpio e Maria Zuila**, 23/10/1935, com os pais dos dois. Filme 005190629, item 6, imagem 91 |
+| `+"Rita Reginalda"` | **Casamento dela com José Ignácio**, Sobral, 20/11/1827, com os pais dos dois. Filme 005190607, item 11, imagem 17. Também o de uma filha, Anna Joaquina, em maio de 1847 |
+| `+"Raymundo Nonato da Silveira" +inventariante +Silvio` | **Arrolamento de 1942**, cartório de Acaraú, imagens 54 a 59. Sílvio declara ser filho. Não cita os pais de Raymundo. A partilha (outras imagens) não foi lida |
+| `+Rosalinda +"Jose Pedro de Oliveira"` | Habilitação de Álvaro (1921), já lida, e outra folha do mesmo maço, não aberta |
+| `+Olimpio +Zuila` | Só homônimos: no termo, a máquina leu Linda |
+| `+Menescal +"Maria da Penha" +Sobral`, `+Galdino +"Maria da Penha" +Menescal` | Filhos do casal em Maranguape e o vigário José Leorne Menescal. Nada sobre os pais dela |
+| `+Menescal +"Rita Maria de Vasconcellos"`, `+"Joaquim dos Reis Gomes"`, `+"Maria do Carmo" +Menescal +Ferreira +Gomes +Sobral` | Só homônimos, nas primeiras páginas |
+| `+"Manoel Joaquim de Araujo" +"Ferreira da Rocha" +"Maria Joanna"`, `+Reginalda +"Manoel Joaquim" +Rocha` | Nada sobre o casal. Da segunda, só a primeira página de cinco |
+| `+"Araújo Costa Junior" +Acaracú` | Zero sem controle |
+| `+"Francisco Ignacio Moreira" +Rios +Anna` | O casal como padrinho, em 1921, e pais de uma filha, por volta de 1907. Falta abrir os casamentos dos filhos |
+
+- **Por que as buscas antigas falharam:** o índice do FamilySearch não trouxe o casal, e o nome da noiva está escrito como Luila ou Zuila. Os sobrenomes dos pais dela, juntos, acharam.
