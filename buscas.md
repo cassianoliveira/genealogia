@@ -276,8 +276,7 @@ Quantos antepassados se perdem se a ligação cair. Dos 200 de Cassiano, só 16 
 | Peso | Ligação | Nota | O que resolve |
 |---|---|---|---|
 | 50 (Nathália) | Maria da Penha Menescal, filha de Maria do Carmo | provável | Batismo de 1845 ou casamento de 31/7/1865, livros de Sobral |
-| 20 (Cassiano) | Rita de Cássia, filha de Maria Joana da Rocha Frota | provável | O casamento de 1885 diz Maria José d'Assumpção |
-| 18 (Cassiano) | Maria Joana, filha de José Inácio e Rita Reginalda | sem papel | Casamento com Manoel Joaquim, c. 1850, filme 005190630, item 10 |
+| 18 (Cassiano) | Maria José da Rocha Frota, filha de José Inácio e Rita Reginalda | sem papel | Casamento com Manoel Joaquim, c. 1850, filme 005190630, item 10 |
 | 38 (Nathália) | Maria do Carmo, filha de Rita Maria | provável | Inventário nº 452, NEDHIS |
 | 34 (Nathália) | Rita Maria, filha de Antônia | provável | Inventário nº 252, NEDHIS |
 | 32 (Nathália) | Antônia, filha de Inez | provável | Inventário nº 327, NEDHIS |
@@ -628,3 +627,27 @@ Ideia do repositório [arbol-genealogico](https://github.com/zenekax/arbol-genea
 | `+"Francisco Ignacio Moreira" +Rios +Anna` | O casal como padrinho, em 1921, e pais de uma filha, por volta de 1907. Falta abrir os casamentos dos filhos |
 
 - **Por que as buscas antigas falharam:** o índice do FamilySearch não trouxe o casal, e o nome da noiva está escrito como Luila ou Zuila. Os sobrenomes dos pais dela, juntos, acharam.
+
+### Casamentos de Santana do Acaraú, 1839 a 1866 (1/1/2027)
+
+Alvo: o casamento de Manoel Joaquim de Araújo e Maria José (ou Maria Joana) da Rocha Frota. Filme 005190630, item 10, 155 imagens. **Não achado ainda.**
+
+- **Como está o livro:** as folhas estão fora de ordem. Depois de junho de 1847 (imagem 44) vêm pedaços de 1849, 1848 e 1853. De 1850 em diante a tinta passou de um lado para o outro, e a transcrição erra muito. Uma nota de visita, de outubro de 1853, reclama de muitos casamentos sem lançar.
+- **Lido:** imagens 42 a 66, pela imagem e pela transcrição. Imagens 74, 84, 94, 95, 98 a 101 e 104, só para achar as datas.
+- **Falta:** ler uma a uma da imagem 94 em diante (1850 a 1854). O índice completo desses anos não foi feito.
+- **Busca presa ao filme** (`q.groupName=005190630`): funciona, porque `+"Manoel Joaquim de Araújo"` trouxe o casamento de 1885, já conhecido.
+
+Índice da família nos livros de casamento:
+
+| Data | Lugar | Noivos | Pais citados | Filme, item, imagem | Leitura |
+|---|---|---|---|---|---|
+| 20/11/1827 | Sobral | José Ignácio Ferreira da Rocha e Rita Reginalda da Vera Cruz | dos dois | 005190607, 11, 17 | imagem |
+| 5/9/1839 | Santana | João Ferreira Gomes e Francisca Reginalda de Jesus, filha de Ignácio Gomes da Frota | dos dois | 005190630, 10, 6 | imagem; o nome da mãe dela, só na transcrição |
+| maio de 1840 | Santana | José Ignácio, viúvo, e Maria Joaquina da Conceição, irmã de Rita | da noiva | 005190630, 10, 12 e 13 | imagem; dia 2 ou 12 |
+| maio de 1847 | Santana | João Ferreira Gomes e Anna Joaquina da Rocha, filha de José Ignácio e Rita | dos dois | 005190630, 10, 42 | imagem |
+| 10/10/1854 | Sobral | João Ferreira da Rocha Frota, filho de José Ignácio e Rita, e Francisca Furtado de Albuquerque | dos dois | 005190608, 3, 69 | imagem; dia pela transcrição |
+| 14/7/1900 | Meruoca | Francisco da Frota Araújo, filho de Manoel Joaquim e Maria José da Assumpção | dele | 005190608, 8, 46 | imagem; falta a folha seguinte |
+| 5/5/1906 | Sobral | João Baptista da Frota Araújo, filho de Manoel Joaquim e Maria José da Rocha | dos dois | 005190608, 8, 177 | imagem |
+
+- **Homônimo:** um Manoel Joaquim de Araújo casou em Sobral em agosto de 1857 com uma Maria Angélica do Nascimento (005190608, item 3, imagem 150). Não é o nosso casal.
+- **Pista:** batismo de 25/12/1879 na capela de Mutambeiras, com Manoel Joaquim de Araújo e Maria José da Rocha [Frota?] de padrinhos (005190620, item 14, imagem 39). O último nome está difícil de ler.

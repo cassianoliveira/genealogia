@@ -20,7 +20,7 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | **Manoel Olímpio Rios Moreira** | Francisco Inácio e Maria da Conceição | provado (era sem papel) | O mesmo termo de 1935 | |
 | José Inácio Ferreira da Rocha | Manuel Ferreira da Rocha e Maria Joaquina | provado (era sem papel) | Casamento de 20/11/1827, Sobral, lido na imagem | |
 | Rita Reginalda da Vera Cruz | Inácio Gomes da Frota e Ana Maria da Conceição | provado (era sem papel) | O mesmo termo de 1827 | |
-| Maria Joana da Rocha Frota | José Inácio e Rita Reginalda | sem papel | FamilySearch | Casamento dela com Manoel Joaquim, c. 1850 |
+| Maria José (na árvore, Maria Joana) da Rocha Frota | José Inácio, provável; a mãe pode ser Rita Reginalda ou a irmã dela, Maria Joaquina | pai provável, mãe sem papel | Casamentos de 1840, 1854 e 1906, lidos na imagem | Casamento dela com Manoel Joaquim, c. 1850 |
 | Sílvio Opério da Silveira | Raymundo Nonato e Maria Luiza | provado (era sem papel) | Batismo de 1894 e casamento religioso de 1919, lidos na imagem | |
 | Raymundo Nonato da Silveira | João Pedro e Caetana (ou Constança) | sem papel | FamilySearch. A dispensa de 1919 (terceiro grau igual) combina, sem provar | Batismo dele, c. 1857, ou casamento, antes de 1890 |
 | João Pedro da Silveira | José da Silveira Dutra e Francisca de Araújo Costa | provado (era sem papel) | Casamento de 1856, lido na imagem | |
