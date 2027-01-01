@@ -276,7 +276,7 @@ Quantos antepassados se perdem se a ligação cair. Dos 200 de Cassiano, só 16 
 | Peso | Ligação | Nota | O que resolve |
 |---|---|---|---|
 | 50 (Nathália) | Maria da Penha Menescal, filha de Maria do Carmo | provável | Batismo de 1845 ou casamento de 31/7/1865, livros de Sobral |
-| 18 (Cassiano) | Maria José da Rocha Frota, filha de José Inácio e Rita Reginalda | sem papel | Casamento com Manoel Joaquim, c. 1850, filme 005190630, item 10 |
+| 18 (Cassiano) | Maria José da Rocha Frota, filha de José Inácio e Rita Reginalda | provável desde 1/1/2027 (batismo de 1856) | Casamento com Manoel Joaquim, c. 1850, filme 005190630, item 10 |
 | 38 (Nathália) | Maria do Carmo, filha de Rita Maria | provável | Inventário nº 452, NEDHIS |
 | 34 (Nathália) | Rita Maria, filha de Antônia | provável | Inventário nº 252, NEDHIS |
 | 32 (Nathália) | Antônia, filha de Inez | provável | Inventário nº 327, NEDHIS |
@@ -654,3 +654,19 @@ Alvo: o casamento de Manoel Joaquim de Araújo e Maria José (ou Maria Joana) da
 
 - **Homônimo:** um Manoel Joaquim de Araújo casou em Sobral em agosto de 1857 com uma Maria Angélica do Nascimento (005190608, item 3, imagem 150). Não é o nosso casal.
 - **Pista:** batismo de 25/12/1879 na capela de Mutambeiras, com Manoel Joaquim de Araújo e Maria José da Rocha [Frota?] de padrinhos (005190620, item 14, imagem 39). O último nome está difícil de ler.
+
+### Batismos dos filhos de Manoel Joaquim e Maria José (1/1/2027)
+
+Alvo: Maria do Carmo (1854) e José Tomás (1855), para ver se o padre anotou os avós. **Não achados.** Busca por texto presa aos filmes 005190620 (Santana), 005190631 (Acaraú) e 005190603 (Sobral).
+
+| Data | Lugar | O que é | Filme, item, imagem | Leitura |
+|---|---|---|---|---|
+| 30/8/1856 | Santa Cruz | Filho de Manoel Joaquim de Araujo e Maria José d'Assumpção, nascido em maio de 1856 (o nome parece Pompeu). Padrinhos: João Ferreira da Rocha Frota e Francisca de Miranda da Rocha | 005190620, 9, 81 | imagem |
+| 4/9/1869 | Santa Cruz | Maria, nascida em 15/7/1869, filha de Manoel Joaquim de Araujo e Maria José da Assumpção, da freguesia de Santana. Padrinhos: Vicente Ferreira da Silveira e Anna Joaquina de Menezes | 005190631, 10, 186 | imagem |
+| 26/8/1886 | Marco | Francisco, filho de Ricardo de Souza Neves e Rita. Padrinhos: Manoel Joaquim de Araujo e Maria José da Annunciação | 005190620, 16, 46 | imagem |
+
+- **O que muda:** José Ignácio casou de novo em maio de 1840. Uma filha desse casamento teria no máximo 15 anos em maio de 1856. A mãe passou de "família" para "provável": Rita Reginalda.
+- **Dúvida no de 1869:** os nomes dos pais são os mesmos, mas a menina é dita parda, e o menino de 1856, branco. Pode ser outro casal. Não foi para o site.
+- **Homônimos em Sobral:** um Manoel Joaquim de Araújo casado com Francisca Clara (filhos de 1847 a 1858) e outro com Maria Angélica do Nascimento.
+- **Pista para a primeira mulher do coronel Ricardo:** nos batismos de Acaraú de 1872 a 1876 (005190631, item 13) ele é padrinho com "sua mulher Maria José da Conceição". Só na transcrição.
+- **Falta ler folha por folha:** Acaraú, abr/1850 a fev/1857 (005190631, item 6, 177 imagens), e Santana, mar/1839 a dez/1856 (005190620, item 6, 157 imagens).
