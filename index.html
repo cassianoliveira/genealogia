@@ -63,7 +63,7 @@ nav.tabs a[aria-current]{background:var(--ink);color:var(--bg)}
     <div class="srch"><input id="q" type="search" placeholder="Buscar pessoa" autocomplete="off" aria-label="Buscar pessoa"><div id="res"></div></div>
   </div>
   <nav class="tabs" id="tabs">
-    <a href="#linhas">Linhas de vida</a><a href="#arvore">Árvore</a><a href="#tempo">Linha do tempo</a><a href="#lugares">Lugares</a><a href="#narrativa">Narrativa</a><a href="#perguntas">Perguntas</a><a href="#carta">Carta A2</a><a href="#fontes">Fontes</a>
+    <a href="#inicio">Início</a><a href="#arvore">Árvore</a><a href="#linhas">Linhas de vida</a><a href="#tempo">Linha do tempo</a><a href="#lugares">Lugares</a><a href="#narrativa">Narrativa</a><a href="#perguntas">Perguntas</a><a href="#carta">Carta A2</a><a href="#fontes">Fontes</a>
   </nav>
 </header>
 
@@ -211,6 +211,49 @@ main>section{display:none}main>section.on{display:block}
 .qrev button{min-height:40px;border:1px solid var(--rule);background:var(--card);border-radius:var(--r-1);padding:0 var(--e-3);cursor:pointer;font-size:var(--t-2)}
 </style>
 <main>
+<style>
+.ini{max-width:1200px;margin:0 auto;padding:var(--e-7) var(--e-4) var(--e-9);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--e-7) var(--e-6)}
+.ini h2{font-size:var(--t-5);margin:0 0 var(--e-3);line-height:1.2}
+.ini .sub{margin:0 0 var(--e-4);color:var(--mute);font-size:var(--t-2);max-width:62ch}
+.ini .abre{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--e-6);align-items:end}
+.ini .abre p{margin:0;font-size:var(--t-5);line-height:1.35;max-width:34ch}
+.ini .ir{display:flex;flex-wrap:wrap;gap:var(--e-2);margin-top:var(--e-5)}
+.ini .ir a{min-height:44px;display:inline-flex;align-items:center;padding:0 var(--e-5);border:1px solid var(--gold);border-radius:var(--r-2);text-decoration:none;color:var(--ink);font-size:var(--t-2);background:var(--card)}
+.ini .ir a:first-child{background:var(--ox);border-color:var(--ox);color:var(--onox)}
+.ini .tot{display:grid;grid-template-columns:1fr 1fr;gap:var(--e-4) var(--e-5);margin:0}
+.ini .tot div{border-top:1px solid var(--gold);padding-top:var(--e-2)}
+.ini .tot dd{margin:0;font-family:var(--fh);font-weight:600;font-size:var(--t-6);line-height:1;font-variant-numeric:lining-nums}
+.ini .tot dt{font-size:var(--t-2);color:var(--mute)}
+.ini .tot div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:var(--e-1)}
+.ini .gente{grid-column:1/-1}
+.gl2{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 var(--e-6)}
+.gl2 li{border-top:1px solid var(--rule)}
+.gl2 button{display:grid;grid-template-columns:64px minmax(0,1fr);gap:var(--e-4);width:100%;height:100%;text-align:left;border:0;background:none;padding:var(--e-4) 0;cursor:pointer;align-items:start;align-content:start}
+.gl2 button:hover b{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.gl2 .med{width:64px;height:64px;border-radius:50%;border:1px solid var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 50%,transparent);outline-offset:2px;overflow:hidden;display:grid;place-items:center;font-family:var(--fh);font-size:var(--t-4);color:var(--goldt);background:var(--card)}
+.gl2 .med img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.gl2 b{display:block;font-size:var(--t-4);line-height:1.2}
+.gl2 i{display:block;color:var(--mute);font-size:var(--t-2)}
+.gl2 span.q{display:block;margin-top:var(--e-1);font-size:var(--t-3);line-height:1.4}
+.ini .a7{grid-column:span 7}.ini .a5{grid-column:span 5}.ini .a6{grid-column:span 6}
+.ini h3{font-family:var(--fb);font-weight:600;font-size:var(--t-3);letter-spacing:0;margin:var(--e-4) 0 var(--e-2);color:var(--goldt)}
+.brs{display:grid;gap:var(--e-2);margin:0;padding:0;list-style:none}
+.brs li{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3em;gap:var(--e-3);align-items:center}
+.brs u{display:block;height:12px;background:var(--gold);text-decoration:none;min-width:2px}
+.brs em{font-style:normal;text-align:right;font-variant-numeric:lining-nums tabular-nums}
+.sab{display:flex;height:20px;gap:2px;margin:0 0 var(--e-4)}.sab i{display:block;min-width:3px}
+.sbl{list-style:none;margin:0;padding:0}.sbl li{display:grid;grid-template-columns:16px minmax(0,1fr);gap:var(--e-3);padding:var(--e-2) 0;border-top:1px solid var(--rule)}
+.sbl li>i{width:16px;height:16px;margin-top:5px}.sbl b{font-variant-numeric:lining-nums}
+.itb{width:100%;border-collapse:collapse;font-variant-numeric:lining-nums}
+.itb td{border-top:1px solid var(--rule);padding:var(--e-2) var(--e-2) var(--e-2) 0;vertical-align:top}.itb td:last-child{text-align:right;padding-right:0;white-space:nowrap}
+.itb button,.nvl button{border:0;background:none;padding:0;min-height:32px;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.nvl{list-style:none;margin:0;padding:0}.nvl li{padding:var(--e-3) 0;border-top:1px solid var(--rule)}
+.nvl small{display:block;color:var(--mute);font-size:var(--t-2);font-variant-numeric:lining-nums}
+.ini .tdq{display:inline-flex;min-height:44px;align-items:center;margin-top:var(--e-3)}
+@media(max-width:839px){.ini{gap:var(--e-6) 0;padding-top:var(--e-5)}.ini>*{grid-column:1/-1!important}.ini .abre{grid-template-columns:minmax(0,1fr);gap:var(--e-5)}.ini .abre p{font-size:var(--t-4)}.gl2{grid-template-columns:minmax(0,1fr)}.brs li{grid-template-columns:minmax(0,8em) minmax(0,1fr) 2.5em}}
+@media(min-width:600px) and (max-width:839px){.gl2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="v-inicio" aria-label="Início"><div class="ini" id="ini"></div></section>
 <section id="v-linhas" aria-label="Linhas de vida"><div class="lw">
   <div class="lhead"><h2>Uma linha para cada vida</h2><p class="lsum" id="lsum"></p><div class="lbtn"><a class="bp" href="#arvore">Ver a árvore</a><a class="bs" href="#perguntas">Perguntas em aberto</a></div></div>
   <svg id="lsv" role="group" aria-label="Linhas de vida: uma linha por pessoa, do nascimento à morte, sobre um eixo de anos. A mais antiga fica embaixo."></svg>
@@ -1318,6 +1361,55 @@ function drawQs(){drawBs();
   document.getElementById("qrev").innerHTML=rv.length?'<h3>Marcados para revisar</h3><p>Dados que vieram de uma fonte só ou que contradizem outra. Toque para ver a nota.</p><ul>'+rv.map(p=>'<li><button data-p="'+p.id+'">'+esc(p.n)+'</button></li>').join("")+'</ul>':"";
 }
 
+/* ---------- início ---------- */
+/* destaques: [pessoa, frase]. A frase tem de estar também na ficha ou na narrativa. */
+const DST=[
+["bd","Presa pela Inquisição em 1543. Solta, atravessou o mar com os filhos e tocou um engenho em Pernambuco."],
+["mv","Pai das Sete Irmãs. Duas delas abrem os dois ramos desta árvore. Virou personagem de reisado."],
+["dl","Vereador em Sobral em 1789. Tratava de graça, com plantas, num pequeno hospital ao lado de casa."],
+["rsn","Coronel da Guarda Nacional em Santana, por decreto de 1891."],
+["mla","Deputado federal, advogado e professor da Faculdade de Direito do Ceará."],
+["mos","Aos dezoito anos, em 1927, foi nomeada agente postal. Depois, foi a primeira primeira-dama de Bela Cruz."],
+["ffl","Médica, a Dra. Fanca. A mais nova de treze irmãos."],
+["la","Oftalmologista. Fundou em 1968 a clínica que virou o Hospital de Olhos Leiria de Andrade."],
+["jm","Prefeito de Bela Cruz de 1971 a 1973. Abriu a primeira biblioteca da cidade."]];
+/* novidades: [data, texto, pessoa]. As mais novas em cima; ficam só seis. */
+const NOV=[
+["31/12/2026","Um António Afonso assina nos livros da Câmara de Viana em 1531 e 1533. Pode ser o marido de Violante.","aa"],
+["31/12/2026","Isabel Dias contou à Inquisição que tinha um irmão na ilha da Madeira.","isd"],
+["31/12/2026","Os pais de Violante Dias passaram a provados: ela mesma disse os nomes, em 1543.","vd"],
+["30/12/2026","A data de nascimento do coronel Ricardo ficou em dúvida: uma irmã nasceu dez semanas depois.","rsn"]];
+/* pedidos feitos a arquivos, ainda sem resposta */
+const ESP=[["Arquivo Distrital de Viana do Castelo","notas de tabelião de 1500 a 1545","31/12/2026"],["NEDHIS, em Sobral","primeiras folhas de quatro inventários","31/12/2026"],["TRE do Ceará","candidaturas em Bela Cruz","29/12/2026"]];
+function drawIni(){
+  const F=Object.values(P).filter(p=>!p.viv),nf=n=>n.toLocaleString("pt-BR"),el=document.getElementById("ini");
+  const sobe=(r,S=new Set())=>{const u=i=>{if(!i||S.has(i)||!P[i])return;S.add(i);u(P[i].f);u(P[i].m)};u(r);return S};
+  const A=sobe("ca"),B=sobe("nt"),com=[...A].filter(x=>B.has(x)).length;
+  const ligou=id=>{const a=parente("ca",id)||parente("nt",id);return a?a.t.replace(/, (mulher|marido) de Cassiano$/,""):""};
+  const ini2=p=>{const w=p.n.split(" ").filter(x=>!/^(de|da|do|dos|das|e|Júnior|Filho)$/.test(x));return w[0][0]+(w.length>1?w[w.length-1][0]:"")};
+  /* grafias antigas contam juntas */
+  const JUN={Manoel:"Manuel",Antonio:"Antônio","António":"Antônio",Anna:"Ana",Luiza:"Luísa","Ignácia":"Inácia","Ignácio":"Inácio",Inez:"Inês"};
+  const nomes=sx=>{const c={};F.filter(p=>p.s===sx).forEach(p=>{let n=p.n.split(" ")[0];n=JUN[n]||n;c[n]=(c[n]||0)+1});return Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,5)};
+  const barra=(L,mx)=>'<ul class="brs">'+L.map(([n,v])=>'<li><span>'+esc(n)+'</span><u style="width:'+(v/mx*100).toFixed(1)+'%"></u><em>'+v+'</em></li>').join("")+'</ul>';
+  const f5=nomes("f"),m5=nomes("m"),mxn=Math.max(f5[0][1],m5[0][1]);
+  const reg=k=>{const c=PL[k];if(!c)return"";if(c[1]>0)return"Portugal e ilhas";return["olinda","cabo","ipojuca","igarassu","goiana","pe"].includes(k)?"Pernambuco":k==="rn"?"Rio Grande do Norte":k==="bahia"?"Bahia":k==="rio"?"Rio de Janeiro":"Ceará"};
+  const R={};let sem=0;F.forEach(p=>{const g=reg(p.bp);if(g)R[g]=(R[g]||0)+1;else sem++});const rl=Object.entries(R).sort((a,b)=>b[1]-a[1]);
+  /* só quem tem fonte primária e nascimento sem dúvida */
+  const vel=F.filter(p=>p.ev==="primaria"&&p.by&&p.dy&&!/dúvida|^c\./.test(p.b||"")).sort((a,b)=>(b.dy-b.by)-(a.dy-a.by)).slice(0,6);
+  const g={p:0,h:0,c:0,o:0};F.forEach(p=>g[p.ev==="primaria"||p.ev==="indice"?"p":p.ev==="historiografia"?"h":p.ev==="colaborativa"?"c":"o"]++);
+  const SB=[["p","var(--ox)","com registro da época, como batismo, casamento ou processo, lido na imagem ou no índice"],["h","var(--gold)","conhecidas por livros de genealogia e de história"],["c","var(--mute)","só em árvores feitas por outras pessoas. Ainda é preciso provar"],["o","var(--rule)","sem classificação ou a revisar"]];
+  el.innerHTML=
+  '<div class="abre"><div><p>A família de Cassiano e Nathália, de uma cristã-nova presa em Viana do Castelo aos netos do vale do Acaraú.</p><nav class="ir" aria-label="Atalhos"><a href="#arvore">Abrir a árvore</a><a href="#narrativa">Ler a história</a><a href="#lugares">Ver no mapa</a></nav></div>'+
+  '<dl class="tot">'+[[Object.keys(P).length,"pessoas"],[com,"antepassados em comum dos dois"],[DC.length,"trechos de documentos"],[SRC.length,"fontes"]].map(x=>'<div><dt>'+x[1]+'</dt><dd>'+nf(x[0])+'</dd></div>').join("")+'</dl></div>'+
+  '<section class="gente"><h2>Gente da família</h2><ul class="gl2">'+DST.map(([id,t])=>{const p=P[id];return'<li><button data-p="'+id+'"><span class="med">'+(p.ph?'<img src="'+p.ph[0]+'" alt="" loading="lazy">':esc(ini2(p)))+'</span><span><b>'+esc(p.n)+'</b><i>'+esc([ligou(id),p.by?(/^c\./.test(p.b||"")?"c. ":"")+p.by+" a "+(/^entre|^c\./.test(p.d||"")?"c. ":"")+p.dy:""].filter(Boolean).join(", "))+(id==="bd"?". Retrato imaginado":"")+'</i><span class="q">'+esc(t)+'</span></span></button></li>'}).join("")+'</ul></section>'+
+  '<section class="a6"><h2>Os nomes que mais voltam</h2><p class="sub">Grafias antigas contam juntas: Manoel com Manuel, Anna com Ana.</p><h3>Mulheres</h3>'+barra(f5,mxn)+'<h3>Homens</h3>'+barra(m5,mxn)+'</section>'+
+  '<section class="a6"><h2>Onde nasceram</h2><p class="sub">Só '+(F.length-sem)+' das '+F.length+' pessoas falecidas têm lugar de nascimento conhecido.</p>'+barra(rl,rl[0][1])+'</section>'+
+  '<section class="a5"><h2>Quem viveu mais</h2><p class="sub">Só entra quem tem registro da época e datas sem dúvida.</p><table class="itb">'+vel.map(p=>{const d=p.dy-p.by;return'<tr><td><button data-p="'+p.id+'">'+esc(p.n)+'</button></td><td>'+p.by+' a '+p.dy+'</td></tr>'}).join("")+'</table></section>'+
+  '<section class="a7"><h2>Como sabemos</h2><p class="sub">A melhor fonte que o site tem para cada uma das '+F.length+' pessoas falecidas.</p><div class="sab" aria-hidden="true">'+SB.map(x=>'<i style="flex:'+g[x[0]]+';background:'+x[1]+'"></i>').join("")+'</div><ul class="sbl">'+SB.map(x=>'<li><i style="background:'+x[1]+'"></i><span><b>'+g[x[0]]+'</b> '+x[2]+'</span></li>').join("")+'</ul></section>'+
+  '<section class="a7"><h2>O que há de novo</h2><ul class="nvl">'+NOV.map(n=>'<li><small>'+n[0]+'</small>'+esc(n[1])+' <button data-p="'+n[2]+'">Ver '+esc(short(P[n[2]]))+'</button></li>').join("")+'</ul></section>'+
+  '<section class="a5"><h2>A pesquisa agora</h2><p class="sub">'+Q.length+' perguntas em aberto, '+PA.length+' pistas por seguir e '+BS.length+' buscas sem resultado.</p><table class="itb">'+ESP.map(e=>'<tr><td><b>'+esc(e[0])+'</b><br>'+esc(e[1])+'</td><td>pedido em<br>'+e[2]+'</td></tr>').join("")+'</table><a class="tdq" href="#perguntas">Ver as perguntas em aberto</a></section>';
+}
+
 /* ---------- linhas de vida ---------- */
 function drawLines(){
   const sv=document.getElementById("lsv"),W=Math.max(320,sv.clientWidth||sv.parentNode.clientWidth),mob=innerWidth<840;
@@ -1397,15 +1489,16 @@ document.querySelector(".temas").addEventListener("click",e=>{const b=e.target.c
   if(document.getElementById("v-linhas").classList.contains("on"))drawLines();if(MODO==="cartoes")drawCards()});
 syncTema();
 
-const VIEWS=["linhas","arvore","tempo","lugares","narrativa","perguntas","carta","fontes"];let drawn={};
+const VIEWS=["inicio","linhas","arvore","tempo","lugares","narrativa","perguntas","carta","fontes"];let drawn={};
 function abaVisivel(){const at=document.querySelector("#tabs a[aria-current]"),nv=document.getElementById("tabs");if(at)nv.scrollLeft=at.offsetLeft-nv.offsetLeft-(nv.clientWidth-at.offsetWidth)/2}
 if(document.fonts)document.fonts.ready.then(()=>{hh();abaVisivel()}); // a fonte chega depois e muda a largura das abas
-function route(){const pid=naUrl(),v=pid?((history.state||{}).v||VA||"arvore"):VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):"linhas";
+function route(){const pid=naUrl(),v=pid?((history.state||{}).v||VA||"arvore"):VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):"inicio";
   if(!pid)closeP();
   if(v===VA){if(pid&&!(SEL===pid&&pan.classList.contains("on")))openP(pid);return}VA=v;
   document.querySelectorAll("main>section").forEach(s=>s.classList.toggle("on",s.id==="v-"+v));
   document.querySelectorAll("#tabs a").forEach(a=>a.getAttribute("href")==="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
   if(v==="arvore"){if(!drawn.f){drawRoots();drawFan();drawn.f=1}fit()}
+  if(v==="inicio"&&!drawn.i){drawIni();drawn.i=1}
   if(v==="linhas")drawLines();
   if(v==="perguntas"&&!drawn.q){drawQs();drawn.q=1}
   if(v==="tempo"&&!drawn.t){drawTL();drawn.t=1}

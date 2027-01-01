@@ -57,3 +57,12 @@ A checagem e a contagem de origens se inspiram em ideias de [genealogy-toolkit](
 - `fotos/doc-*.jpg`: trechos das *Denunciações de Pernambuco* (1593 a 1595), da cópia marcada como domínio público no Internet Archive. As imagens de registros do FamilySearch não são publicadas, porque os termos dele proíbem: a ficha traz a transcrição, um desenho da página e o link.
 - IBGE, *Enciclopédia dos Municípios Brasileiros*, vol. 16 (1959): domínio público. Recortadas, com a trama da impressão suavizada.
 - Wikimedia Commons: imagens reduzidas. As licenças CC BY e CC BY-SA valem para cada foto, não para o resto do site.
+
+## Página de início
+
+A aba Início é montada por `drawIni()`. Os números saem dos dados e só contam pessoas falecidas, fora o total de pessoas.
+
+- `DST`: destaques, `[pessoa, frase]`. A frase tem de estar também na ficha ou na narrativa.
+- `NOV`: novidades, a mais nova em cima. Trocar a cada pesquisa publicada.
+- `ESP`: pedidos a arquivos sem resposta. Tirar quando a resposta chegar.
+- "Quem viveu mais" só aceita quem tem fonte primária e nascimento sem dúvida.
