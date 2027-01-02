@@ -724,7 +724,7 @@ Enviado na mesma conversa de 31/12: inventário ou testamento de Rita Reginalda 
 
 - **Lê-se bem:** Francisco de Araujo Costa, filho legítimo de Pedro de A(raujo); Madeira de Vasconcellos; Dona Antonia Maria do Espirito Santo. Na margem, Rita.
 - **Sob a mancha:** o nome do pai dela. A última palavra parece "Parente", que não é o que os livros dão (Joaquim dos Reis Gomes). Leitura incerta: não mudar o pai por isso.
-- **Notas:** mãe dela "provado"; pai dele "certo"; pai dela e mãe dele em "provável".
+- **Notas:** pai dele "certo"; pais dela e mãe dele em "provável". A mãe dela esteve em "provado" e voltou a "provável" depois da releitura (ver o fim deste arquivo).
 - **Como ler este trecho:** contraste no máximo e brilho um pouco abaixo do meio.
 
 ### Casamento de Antônia Maria do Espírito Santo e Joaquim dos Reis Gomes (2/1/2027)
@@ -766,3 +766,21 @@ Texto completo do FamilySearch, com leitura da máquina, e índice de registros.
 1. Casamento de Inez com Antônio Álvares Linhares, 31/7/1758, livro do Acaraú de 1741 a 1769, folha 36v. A transcrição de Sadoc de Araújo diz que nomeia Manoel Vaz Carrasco e Maria Magdalena. Falta ver a imagem. É agora a ligação de maior peso da Nathália.
 2. Batismos de Sobral de 1760 a 1798: cerca de 7 em cada 10 citam os quatro avós, segundo o guia do Ceará do genealogia-brasil (PR 1426). Alvos: Antônia (1769) e os filhos dela, de 1788 a 1795. Livros S001 a S008 no archive.org.
 3. Segundo casamento de Rita, 20/11/1820.
+
+### Checagem dos termos de 1811, 1827 e 1935 (2/1/2027, Issue 9)
+
+Os três receberam "provado" sem releitura às cegas nem busca de homônimos. As duas foram feitas agora. O leitor viu só os recortes, sem a transcrição.
+
+| Termo | Releitura às cegas | Homônimos | Nota |
+|---|---|---|---|
+| 1811, Rita, s226 | Leu a mãe, Antonia Maria do [?Espirito Santo], e o noivo. Não leu o nome da noiva nem o do pai dela. Do pai do noivo, só "Pedro de [?Araujo]" | Há uma homônima da mãe (abaixo) | **Mãe volta a "provável"** |
+| 1827, José Inácio e Rita Reginalda, s214 | Data, noivos, quatro pais, mãe dele falecida e dispensa: tudo bateu | Nenhum | Continua "provado" |
+| 1935, Manoel Olímpio e Maria Zuila, s213 | Data, lugar e quatro pais: tudo bateu. Confirma "Moura" para o noivo; o segundo nome da noiva segue duvidoso | Nenhum que sirva | Continua "provado" |
+
+- **1811, a homônima:** Antônia Maria do Espírito Santo, filha de José Alves Linhares e mulher de José de Araújo Costa (Os Linhares, p. 24). Aparece como mãe de um Manuel, por volta de 1827, e de uma Rita, por volta de 1831. Só na leitura da máquina: as imagens não foram abertas. Com filhos até essa data, parece nova demais para ser a mãe da noiva de 1811.
+- **1811, outra Rita Madeira de Vasconcelos:** filha de Diogo Alves Linhares e de Ana Ferreira (Os Linhares). A mãe é outra.
+- **1811, o que decide:** o inventário nº 252, pedido ao NEDHIS, ou o batismo de Rita, entre 1788 e 1795.
+- **1827:** os registros achados são do mesmo casal: um batismo de João, por volta de 1830, e o segundo casamento dele, viúvo de Rita Reginalda, em 1840. Um Manoel Ferreira da Rocha pai por volta de 1850, com outra mulher, é de outra época.
+- **1827, limite:** a busca por texto não achou o próprio termo pelos sobrenomes, porque a máquina leu mal a letra. Não prova ausência.
+- **1935, Manoel:** o índice do registro civil tem Manoel Rios Moreira, Marco, 1/7/1912, filho de Francisco Ignacio e Maria da Conceição Moreira. Deve ser ele: os pais são os do termo. Falta abrir a imagem. A árvore diz 1911. Há um Manoel Moreira de 1920, com outra mãe.
+- **1935, Zuila:** aparecem possíveis irmãs, com outros maridos. Os nomes ficam fora daqui, porque podem estar vivas. Os pais seriam os mesmos.

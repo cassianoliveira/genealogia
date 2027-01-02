@@ -46,7 +46,7 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | **Maria da Penha Menescal** | José Menescal da Costa e Maria do Carmo Araújo | certo (era provável) | Batismo de 24/2/1847, Sobral, lido na imagem em 2/1/2027. O termo diz só "Maria" | Casamento ou óbito de 22/4/1932 que dê o nome inteiro e os pais |
 | Maria do Carmo Araújo | Francisco de Araújo Costa e Rita Maria de Vasconcelos | certo (era provável) | Casamento de 24/6/1829, Sobral, folha furada: restam "Costa" e "Rita" | Inventário nº 452, NEDHIS |
 | José Menescal da Costa | Francisco Ferreira Gomes e Maria José de Andrade | pai certo, mãe provável | O mesmo termo: restam "Gomes" e "Mari" | Testamento de Maria José de Andrade |
-| Rita Maria de Vasconcelos | Joaquim dos Reis Gomes e Antônia Maria do Espírito Santo | mãe provada, pai provável | Casamento de 6/8/1811, Sobral, lido na imagem. O nome do pai está sob uma mancha | Inventário nº 252, NEDHIS |
+| Rita Maria de Vasconcelos | Joaquim dos Reis Gomes e Antônia Maria do Espírito Santo | provável (a mãe esteve "provado" em 2/1/2027) | Casamento de 6/8/1811, Sobral, lido na imagem. O nome do pai está sob uma mancha, e o segundo leitor não leu o da noiva | Inventário nº 252, NEDHIS |
 | **Antônia Maria do Espírito Santo Linhares** | Antônio Álvares Linhares e Inez Madeira de Vasconcelos | provado (era provável) | Casamento de 21/6/1787, serra da Meruoca, lido na imagem em 2/1/2027 | |
 | Joaquim dos Reis Gomes | Francisco Lourenço Gomes e Suzana Maria de Araújo | provado (era provável) | O mesmo termo de 1787 | |
 | Francisco de Araújo Costa | Pedro de Araújo Costa e Maria José de Jesus | pai certo, mãe provável | O mesmo termo de 1811 | Inventário nº 286, NEDHIS |
