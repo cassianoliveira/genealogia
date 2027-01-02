@@ -25,7 +25,7 @@ A lista que aparece no site é `ESP`, em `index.html`. Ao chegar resposta, atual
 
 ## Próximas pesquisas
 
-Veja "Fila" em `buscas.md`. As ligações de maior peso ainda sem prova dependem dos inventários pedidos ao NEDHIS.
+Veja "Fila" em `buscas.md`. A ligação sem prova que mais pesa no lado da Nathália é Inez, filha de Manoel Vaz Carrasco: falta ver o casamento de 31/7/1758, no livro do Acaraú. Outras dependem dos inventários pedidos ao NEDHIS.
 
 ## Piloto com várias IAs
 
