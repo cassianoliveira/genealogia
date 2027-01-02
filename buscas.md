@@ -56,7 +56,7 @@ Reconstruído no mesmo dia, depois das buscas. Daqui em diante, cada busca entra
 | FamilySearch, imagem | Batismo de Aurélia, Fortaleza, 1885 | achou | imagem | Pais confirmados |
 | FamilySearch, imagem | Batismo de Caetano, Tamboril, 1871 | achou | imagem | Pais confirmados. Há um irmão homônimo de 1869, só no índice |
 | FamilySearch, registros | Casamento de Aurélia e Caetano, 1903 a 1908, livros da Igreja | zero sem controle | índice | Só pessoas sem relação |
-| FamilySearch, registros | Batismo de Maria da Penha Menescal, 1845 | bloqueado | | O site pediu para diminuir o ritmo. Refazer |
+| FamilySearch, registros | Batismo de Maria da Penha Menescal, 1845 | bloqueado | | Feito em 2/1/2027: achado em 1847. Ver o fim deste arquivo |
 | FamilySearch, registros | Casamento de Galdino e Maria da Penha, 1864 a 1867 | zero sem controle | índice | Refazer nos livros de Sobral, 31/7/1865 |
 | FamilySearch, imagem | Casamento religioso de Sílvio e Maria José, 1919 | achou | imagem | Acaraú, 20/1/1919, com dispensa de terceiro grau igual |
 | FamilySearch, imagem | Batismo de Sílvio, 1894 | achou | imagem | Capela de Santa Cruz. Desmente o nascimento em Pernambuco |
@@ -275,7 +275,6 @@ Quantos antepassados se perdem se a ligação cair. Dos 200 de Cassiano, só 16 
 
 | Peso | Ligação | Nota | O que resolve |
 |---|---|---|---|
-| 50 (Nathália) | Maria da Penha Menescal, filha de Maria do Carmo | provável | Batismo de 1845 ou casamento de 31/7/1865, livros de Sobral |
 | 18 (Cassiano) | Maria José da Rocha Frota, filha de José Inácio e Rita Reginalda | provável desde 1/1/2027 (batismo de 1856) | Casamento com Manoel Joaquim, c. 1850, filme 005190630, item 10 |
 | 38 (Nathália) | Maria do Carmo, filha de Rita Maria | provável | Inventário nº 452, NEDHIS |
 | 34 (Nathália) | Rita Maria, filha de Antônia | provável | Inventário nº 252, NEDHIS |
@@ -311,7 +310,7 @@ Os três últimos cobrem três gerações seguidas de Nathália. Segunda leva: 2
 0. Batismo de João de Oliveira Araújo, Acaraú, por volta de 1881, folheando os livros: é o que falta para provar os pais. Depois, óbito de Innocencia em Floriano Peixoto ou Boca do Acre (AM), 1913 a 1924, e as caixas do cartório de 1910 a 1919 com a busca por texto.
 1. Casamento de José Lopes da Silveira e Maria Filomena, 12/10/1884: decide a mãe dela. Pedido enviado por e-mail à Diocese de Sobral em 29/12/2026; aguardando resposta. Os pais dele já estão provados pela certidão de 1918.
 2. Casamento de Victal Raimundo e Teresa Maria de Jesus (Sobral, 16/2/1832, segundo a árvore), para saber se ela era Gomes Parente.
-3. Maria da Penha Menescal: casamento de 31/7/1865 e batismo de 1845, livros de Sobral. É o primeiro elo sem prova do lado de Nathália.
+3. Maria da Penha Menescal: batismo achado em 2/1/2027, em Sobral, 1847. Ver o fim deste arquivo. Falta o casamento ou o óbito de 1932.
 4. Batismo de Raymundo Nonato da Silveira, c. 1857, Acaraú ou Santa Cruz.
 5. Feito em 31/12/2026: casamento de Manoel Olímpio e Maria Zuila, achado. Ver o fim deste arquivo.
 6. "José Pedro", exato, dentro do filme do cartório de Acaraú. Controle: "Innocencia" ou "Hélia" no mesmo filme.
@@ -696,3 +695,17 @@ Alvo: Maria do Carmo (1854) e José Tomás (1855), para ver se o padre anotou os
 - **Achado:** Maria do Carmo da Purificação, filha de Manoel Joaquim de Araujo e Maria José da Assumpção, casou em Santa Cruz em 17/11/1872 com João Facundo Leitão, filho de Francisco José Leitão, já falecido, e Maria da Penha de Araujo. Foram dispensados de impedimentos; o termo não diz quais. 005190621, item 5, imagens 127 e 128.
 - **Gist danmunz, fontes por país:** nada do Ceará nem de cristãos-novos. Ficam para testar o Arquivo da Madeira e o DIBRARQ.
 
+### Batismo de Maria da Penha Menescal (2/1/2027)
+
+**Achado.** Sobral, batismos 1845 a 1848, filme 005190603, item 5, imagem 149, página direita, último termo. Maria, filha legítima de José Menescal Zózimo da Costa e Maria do Carmo, nascida em 25/1/1847 e batizada em 24/2/1847 (fonte s224).
+
+- **Como se chegou ao ano:** a data do livro, 5/2/1845, não deu resultado. A ficha dela no FamilySearch (KJ5M-517) dá 25/1/1847, sem fonte, e casa melhor com os irmãos de 1845 e 1848. O termo tem exatamente essa data.
+- **Por que "certo" e não "provado":** o termo diz só Maria. O casal já tinha duas com esse nome, de 1839 e 1842.
+- **Lido antes, sem achar:** mesmo item, imagens 9 a 52 (janeiro a agosto de 1845) e 136 a 155, menos a 141 (fins de dezembro de 1846 a julho de 1847). Na 9, o casal é padrinho na Meruoca, em 1/1/1845.
+- **Casamento de 31/7/1865:** não está no livro de Sobral (005190608, item 4, imagens 370 a 379, julho ao começo de setembro de 1865). O de Santana, no filme, para em janeiro de 1861 (005190630, item 10), e dali só recomeça em 1882.
+- **Óbito de 22/4/1932, Porangaba:** não aparece no índice. O óbito da filha Isaura, de 1983, só repete o nome do casal.
+- **Busca por texto:** `+"Menescal da Costa" +"Maria do Carmo"`, sem prender ao filme, trouxe o casal como padrinhos em 1833, 1838 e 1848.
+
+### Complemento ao NEDHIS (2/1/2027)
+
+Enviado na mesma conversa de 31/12: inventário ou testamento de Rita Reginalda da Vera Cruz (morta entre 1827 e maio de 1840) e de José Ignácio Ferreira da Rocha. O pedido dos quatro inventários continua valendo.

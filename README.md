@@ -18,6 +18,8 @@ O site é estático: `index.html`, as imagens da carta, os retratos `foto-*.jpg`
 
 `python3 ferramentas/confere.py` lê os dados de `index.html` e reprova pai ou fonte inexistente, data impossível, "provado" sem documento, "provado" ou "certo" apoiado só em fonte lida em trecho, foto que falta ou que não é imagem, e dado de pessoa viva. Alerta de data já examinado fica explicado em `ferramentas/avisos.json`. Com `--elos`, lista as ligações sem prova, das mais pesadas para as mais leves.
 
+**O que cai se algo estiver errado.** `python3 ferramentas/confere.py --impacto mpm` (código de uma pessoa) ou `--impacto s46` (código de uma fonte) lista as ligações que perdem o apoio, as que ainda têm outra fonte, os antepassados que se soltam e os casamentos, documentos e textos a reler. Não muda nenhum dado. Uma segunda fonte que só copia a primeira conta como apoio, então confira se ela basta.
+
 **Trava contra perda.** `python3 ferramentas/confere.py --base HEAD` compara com a última versão publicada e reprova se sumir pessoa, fonte, pai, mãe, data de nascimento ou de morte, foto ou documento, ou se uma ligação deixar de ser "provado" ou "certo". Quando a retirada é de propósito, o motivo vai em `ferramentas/retirados.json`, com o código que o programa mostra. Depois de publicado, a linha sai de lá e o caso fica em `descartados.md`. Roda sozinha antes de cada publicação.
 
 **Marcas nas transcrições.** `[?palavra]` é leitura provável; `[palavra|outra]`, duas leituras possíveis; `[ilegível]`, ninguém leu; `[em branco]`, vazio no original; `[…]`, trecho pulado. A página mostra as dúvidas com pontilhado e uma legenda.

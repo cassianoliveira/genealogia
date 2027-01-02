@@ -43,7 +43,7 @@ Feita em 27/12/2026. A nota é da ligação entre filho e pai ou mãe, não da p
 | Aurélia Frota Leitão | Galdino e Maria da Penha | provado (era provável) | Batismo de 14/12/1885, Catedral de Fortaleza, lido na imagem | |
 | Miguel Caetano Leitão | Caetano Martins Leitão e Innocencia Maria de Paiva | provado (novos na árvore) | Casamento de 5/4/1864, Tamboril, lido na imagem | |
 | Victalina Custódia da Costa Pinheiro | Victal Raimundo e Teresa Maria de Jesus | provado (novos na árvore) | O mesmo termo de 1864 | |
-| **Maria da Penha Menescal** | José Menescal da Costa e Maria do Carmo Araújo | provável | Genealogia Sobralense | Batismo de 1845 ou casamento de 31/7/1865, Sobral |
+| **Maria da Penha Menescal** | José Menescal da Costa e Maria do Carmo Araújo | certo (era provável) | Batismo de 24/2/1847, Sobral, lido na imagem em 2/1/2027. O termo diz só "Maria" | Casamento ou óbito de 22/4/1932 que dê o nome inteiro e os pais |
 | Caetano Pinheiro Leitão | Miguel Caetano e Victalina | provado (era sem papel) | Batismo de 20/3/1871, Tamboril, lido na imagem | |
 | Manuel Leiria de Andrade Júnior | Manuel e Maria Celsa | provado | A mesma certidão de 1959 | |
 | Manuel Leiria de Andrade | Joaquim José e Maria Joaquina | provado (30/12/2026) | Óbito de 1935, lido na imagem | Batismo de 1889, na imagem |

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Confere os dados da árvore antes de publicar.
 
-Uso: python3 ferramentas/confere.py [arquivo.html] [--elos] [--base REF]
+Uso: python3 ferramentas/confere.py [arquivo.html] [--elos] [--base REF] [--impacto CÓDIGO]
 
 Reprova (saída 1): pai ou fonte inexistente, sexo trocado, laço, data impossível
 sem explicação em avisos.json, "provado" sem documento, "provado" ou "certo"
@@ -10,7 +10,8 @@ não é imagem, travessão no texto, marca de leitura mal escrita. Com --base HE
 com a versão publicada e reprova se sumir pessoa, fonte, pai, mãe, data, foto ou documento,
 ou se uma ligação deixar de ser "provado" ou "certo", sem motivo escrito em retirados.json. Com --elos, mostra duas filas de ligações sem prova:
 a de Branca Dias (quantos caminhos passam pelo elo) e a da árvore inteira
-(quantos antepassados se perdem se o elo cair).
+(quantos antepassados se perdem se o elo cair). Com --impacto mpm ou --impacto s46,
+mostra o que cai se aquela pessoa ou fonte estiver errada. Não muda nada.
 Precisa do Node, só para ler os dados que estão dentro da página.
 """
 import datetime, json, os, re, subprocess, sys, tempfile
@@ -22,6 +23,11 @@ if '--base' in sys.argv:
     i = sys.argv.index('--base') + 1
     if i >= len(sys.argv): sys.exit('--base pede uma versão, por exemplo HEAD')
     BASE = sys.argv[i]; args.remove(BASE)
+IMP = None
+if '--impacto' in sys.argv:
+    i = sys.argv.index('--impacto') + 1
+    if i >= len(sys.argv): sys.exit('--impacto pede o código de uma pessoa ou de uma fonte, por exemplo mpm ou s46')
+    IMP = sys.argv[i]; args.remove(IMP)
 ARQ = args[0] if args else os.path.join(AQUI, '..', 'index.html')
 RAIZES = {'ca': 'Cassiano', 'nt': 'Nathália'}
 TRONCO = 'bd'
@@ -318,6 +324,62 @@ def elos(P, S, G):
                 if g not in ('provado', 'certo'): L.append((n[(k, l)], len(acima(P, x)), k, l, x, g))
     return tot, sorted(L, key=lambda t: (-t[0], -t[1], t[2]))
 
+def sem(P, r, cortes):
+    """Antepassados de r que continuam ligados depois de tirar as ligações em cortes (e as pessoas em cortes)."""
+    v = set(); fila = [r]
+    while fila:
+        z = fila.pop()
+        if z in v or z not in P or z in cortes: continue
+        v.add(z)
+        fila += [P[z][q] for q in 'fm' if P[z].get(q) and (z, q) not in cortes]
+    return v
+
+def impacto(s, P, M, S, x):
+    """O que depende de uma pessoa ou de uma fonte. Olha os códigos, não os nomes escritos nos textos."""
+    nome = lambda k: P[k]['n']
+    T = bloco(s, 'const MOTIV={') if 'const MOTIV={' in s else {}
+    fila = []
+    if x in P:
+        fila.append(f'Se {nome(x)} não for quem se pensa:')
+        cortes = {x}; firme = []
+    elif x in S:
+        fila.append(f'Se a fonte {x} estiver errada ou falar de outra pessoa: {S[x][1]}')
+        cortes, firme = set(), []
+        for k, p in P.items():
+            if p.get('viv'): continue
+            for l in 'fm':
+                if p.get(l) not in P: continue
+                t = T.get(k); t = t.get(l) if isinstance(t, dict) else t
+                cita = set(t[1]) if t else set(p.get('r', []))
+                if x not in cita: continue
+                g = nota(P, S, k, l); resto = [r for r in cita if r != x and r in S]
+                # "provado" precisa de documento; as outras notas, de outra fonte que não seja só árvore colaborativa
+                vale = [r for r in resto if tipo(S, r) == 'primaria'] if g == 'provado' else [r for r in resto if tipo(S, r) != 'colaborativa']
+                txt = f'{nome(k)} <- {nome(p[l])} | {g}'
+                if g == 'certo' and vale and tipo(S, x) == 'primaria' and not any(tipo(S, r) == 'primaria' for r in resto): fila.append(f'  deixa de ser "certo": {txt} | só sobra livro ou índice: {", ".join(sorted(vale))}')
+                elif vale: firme.append(f'{txt} | outras fontes, conferir se bastam: {", ".join(sorted(vale))}')
+                else: cortes.add((k, l)); fila.append(f'  perde o apoio: {txt}' + (f' | sobra {", ".join(sorted(resto))}' if resto else ''))
+    else: sys.exit(f'não conheço {x}: use o código de uma pessoa ou de uma fonte')
+    for t in firme: fila.append('  ainda tem apoio: ' + t)
+    for r in RAIZES:
+        if r not in P: continue
+        a = acima(P, r); b = sem(P, r, cortes); fora = sorted(a - b, key=lambda k: P[k].get('by') or 0, reverse=True)
+        if not fora: fila.append(f'{RAIZES[r]}: nenhum antepassado perdido'); continue
+        fila.append(f'{RAIZES[r]}: perde {len(fora)} de {len(a) - 1} antepassados: ' + ', '.join(map(nome, fora[:12])) + (f' e mais {len(fora) - 12}' if len(fora) > 12 else ''))
+        if TRONCO in a: fila.append('  Branca Dias ' + ('continua ligada por outro caminho' if TRONCO in b else 'deixa de estar ligada'))
+    casa = [f'{nome(m[0])} e {nome(m[1])}' for m in M if m[0] in P and m[1] in P and (x in m[:2] or x in (m[5] if len(m) > 5 and m[5] else []))]
+    if casa: fila.append('Casamentos a rever: ' + '; '.join(casa))
+    docs = [d['t'] for d in bloco(s, 'const DC=[') if x == d.get('r') or x in d.get('p', [])] if 'const DC=[' in s else []
+    if docs: fila.append('Documentos a rever: ' + '; '.join(docs))
+    if x in S:
+        fichas = [nome(k) for k, p in P.items() if x in p.get('r', [])]
+        if fichas: fila.append(f'Fichas que citam a fonte: {len(fichas)}: ' + ', '.join(fichas[:20]) + (f' e mais {len(fichas) - 20}' if len(fichas) > 20 else ''))
+    # textos: a narrativa e a linha do tempo citam {pessoa} e [fonte]
+    marca = '{' + x + '}' if x in P else '[' + x + ']'
+    n = [i for i, t in enumerate(s.split('\n'), 1) if marca in t and len(t) > 120]
+    if n: fila.append(f'Textos a reler: {len(n)} trechos, nas linhas {", ".join(map(str, n[:15]))} do arquivo')
+    return fila
+
 if __name__ == '__main__':
     s, P, M, S, Q = carrega(ARQ)
     er, al = confere(s, P, M, S, Q)
@@ -355,5 +417,6 @@ if __name__ == '__main__':
             if r not in P: continue
             print(f'\nFila da árvore, {RAIZES[r]}: {len(acima(P, r)) - 1} antepassados, {firmes(P, S, r)} ligados só por elos provados ou certos')
             for n, a, b, g in fila_arvore(P, S, r)[:8]: print(f'perde {n} | {a} <- {b} | {g}')
+    if IMP: print('\n' + '\n'.join(impacto(s, P, M, S, IMP)))
     print('OK' if not er else f'{len(er)} erro(s)')
     sys.exit(1 if er else 0)
