@@ -36,7 +36,7 @@ O Cassiano pode mudar o papel em uma tarefa.
 3. Crie uma branch a partir da `main` atualizada, com a IA e o número: `claude/12-ajuste-mapa`.
 4. **Só um pull request aberto por vez pode mexer em `index.html`.** A árvore inteira está em poucas linhas enormes, e duas alterações paralelas dão conflito difícil de resolver. Se já houver um aberto, espere.
 5. Rode a conferência (abaixo).
-6. Abra o pull request com: número da Issue, o que mudou, o que foi conferido e as dúvidas.
+6. Abra o pull request com: `Closes #12` (em inglês, com o número da Issue, para ela fechar sozinha), o que mudou, o que foi conferido e as dúvidas. O que foi além do pedido também entra em dúvidas.
 7. O Cassiano aprova e junta. Nenhuma IA grava direto na `main` nem junta o próprio pull request. O que entra na `main` vai ao ar.
 
 Se conseguir enviar a branch, mas não abrir o pull request, mande ao Cassiano o link da branch para ele abrir.
@@ -51,6 +51,8 @@ Precisa de Python 3 e Node. Rode na raiz do repositório:
 git fetch origin main
 python3 ferramentas/confere.py --base origin/main
 ```
+
+O GitHub repete essa conferência em cada pull request (`.github/workflows/confere.yml`). Rode antes mesmo assim. Com reprovação lá, o pull request não está pronto.
 
 Tem de terminar com `OK`. Se reprovar, corrija a causa. Não afrouxe o `confere.py` nem use `avisos.json` ou `retirados.json` só para passar. O programa não confere aparência: se mudou a página, abra no celular e no computador.
 
