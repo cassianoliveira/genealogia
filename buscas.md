@@ -673,3 +673,26 @@ Alvo: Maria do Carmo (1854) e José Tomás (1855), para ver se o padre anotou os
 - **O item 6 do filme 005190620 parece ser de Acaraú, e não de Santana:** os termos são do vigário Antonio Xavier de Castro e Silva e o fecho, de 19/1/1863, foi feito "nesta Villa do Acaracú". Por amostra, vai de 1839 a 1851. De 1852 a 1854 só tem termos avulsos (imagens 155 e 156), e depois vem 1856. O casal não aparece nesses avulsos.
 - **Falha em Santana:** os livros de batismo de Santana no filme param em novembro de 1852 (item 8) e voltam em abril de 1856 (item 9). O irmão de 1856 foi lançado em Santana. Se os outros dois também foram, o registro não está neste filme.
 - **Falta:** Acaraú, imagens 136 a 181 (agosto de 1856 a fevereiro de 1857), para batismo tardio. Sobral folha por folha (005190603), só se surgir pista de que moravam lá.
+
+### Inventários de José Ignácio e Rita Reginalda, e casamentos de Acaraú (1/1/2027)
+
+- **Resultado:** nenhum dos dois inventários apareceu, nem o casamento de Manoel Joaquim com Maria José.
+- **Onde estão as caixas do Arquivo Público do Ceará no FamilySearch:** em Explorar imagens, lugar Ceará (`place=5739`), palavra-chave `Inventários` ou `Cartório`. Filtrar por Santana ou Sobral não as mostra. Não usar `count` no endereço: a busca quebra.
+
+| Caixas de Santana do Acaraú | Anos | Grupo |
+|---|---|---|
+| Inventários 13 | 1894 | 108080907 |
+| Inventários 14 | 1897 a 1899 | 108080908 |
+| Inventários 16 | 1907 a 1912 | 108080918 |
+| Inventários 17 | 1913 a 1915 | 108080919 |
+| Inventários 18 | 1916 a 1921 | 108080923 |
+| Inventários 19 | 1921 a 1928 | 108080922 |
+| Inventários 20 | 1927 a 1932 | 108080920 |
+| Arrolamentos 1 e 3 | 1930 a 1938 | 108080906 e 108080921 |
+
+- **Sobral:** caixas 29 (108140353, "1820", mas com papéis da década de 1860), 30 (108140287, 1873), 35 (108140294, 1870) e 36 (108140295, 1906). Busca por `+"Ferreira da Rocha"` nas caixas 29 e 35: só escrivão, testemunha e procurador. Na 30 a busca deu erro; a 36 não foi pesquisada.
+- **Faltam no ar** as caixas 1 a 12 e a 15 de Santana. É nelas que estariam os inventários de 1840 a 1893, se existirem.
+- **Casamentos de Acaraú** (005190621, item 4, jun/1843 a fev/1865): imagens 36 a 79, de janeiro de 1851 a fevereiro de 1856, lidas pela margem e pelo texto. O casal não aparece. Da imagem 35 (1845, desbotada) o livro passa a janeiro de 1851.
+- **Achado:** Maria do Carmo da Purificação, filha de Manoel Joaquim de Araujo e Maria José da Assumpção, casou em Santa Cruz em 17/11/1872 com João Facundo Leitão, filho de Francisco José Leitão, já falecido, e Maria da Penha de Araujo. Foram dispensados de impedimentos; o termo não diz quais. 005190621, item 5, imagens 127 e 128.
+- **Gist danmunz, fontes por país:** nada do Ceará nem de cristãos-novos. Ficam para testar o Arquivo da Madeira e o DIBRARQ.
+
