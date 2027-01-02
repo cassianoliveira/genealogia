@@ -1,0 +1,29 @@
+name: Conferência
+
+# Roda em todo pull request para a main. Não publica nem altera nada.
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  confere:
+    name: confere.py
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Avisar se a mudança mexe na própria conferência
+        run: |
+          git diff --name-only origin/main HEAD -- ferramentas .github | while IFS= read -r arquivo; do
+            echo "::warning::Este pull request altera $arquivo. Leia essa mudança antes de aprovar."
+          done
+
+      - name: Conferir os dados contra a main
+        run: python3 ferramentas/confere.py --base origin/main
