@@ -729,13 +729,37 @@ Enviado na mesma conversa de 31/12: inventário ou testamento de Rita Reginalda 
 
 ### Casamento de Antônia Maria do Espírito Santo e Joaquim dos Reis Gomes (2/1/2027)
 
-**Achado e inteiro.** Sobral, matrimônios out/1782 a ago/1797, filme 005190607, item 6, imagem 128 de 371, folha 124, página direita, 21/6/1787 (fonte s227). A data é a dos livros.
+**Achado e inteiro.** Sobral, matrimônios out/1782 a ago/1797, filme 005190607, item 6, imagem 128 de 371, folha 121, página direita, 21/6/1787 (fonte s227). A data é a dos livros.
 
 - **O que prova:** ela, filha legítima de Antônio Alves Linhares, já falecido, e de Inez Madeira de Vasconcelos; ele, filho legítimo de Francisco Lourenço Gomes, já falecido, e de Suzana Maria de Araújo.
 - **Parentesco:** dispensa no terceiro grau misto com o segundo. É o que a árvore dá: ela neta e ele bisneto de Dionísio Alves Linhares e Rufina Gomes de Sá. Reforça Suzana filha de Dionísia, sem provar. O site dizia "primos em primeiro grau", e foi corrigido.
 - **Idade de Inez:** com a filiação provada, a idade do óbito (84 anos em 1802) deve estar errada, ou ela teve Antônia aos 51.
 - **Irmão achado no caminho:** Francisco Antônio Linhares casou em 22/5/1787 com Maria Manuela da Conceição (imagem 123, folha 116, fonte s228). O termo nomeia os mesmos pais. A dispensa foi no segundo e quarto graus.
 - **Datas do livro:** 28/4/1787 na imagem 120; 12/6 na 127; 4/7 na 129; 21/7 na 131.
+
+**Releitura às cegas (2/1/2027, depois de aberto o pull request 3)**
+
+- **Como foi:** outro leitor, sem ver a transcrição nem a conclusão, leu cinco recortes ampliados do termo.
+- **Bateu:** os dois noivos, os quatro pais, quais pais já tinham morrido, o dia 21 de junho, o lugar, o grau da dispensa, o celebrante e as testemunhas. Deu confiança alta aos nomes. Única variante: "Alvres" em lugar de "Alves".
+- **Corrigido:** a folha é a 121, não 124. A sequência confirma: a imagem 123 é a folha 116.
+- **Dúvida dele:** o ano, com confiança média, entre "oitenta" e "setenta". Os termos vizinhos, de 16/6 e 24/6/1787, resolvem.
+- **Segue duvidoso:** a palavra depois de Miguel Lourenço Gomes, talvez "solteiros". Não está no site.
+
+**Homônimos (2/1/2027)**
+
+Texto completo do FamilySearch, com leitura da máquina, e índice de registros. A busca funciona neste livro: ela acha o próprio termo de 1787.
+
+| Pessoa | O que apareceu em Sobral | Conclusão |
+|---|---|---|
+| Joaquim dos Reis Gomes (1764) | Pai em 1788, testemunha de casamento em 2/8/1788, dono de escravizados em 1790, padrinho de um filho de Diogo Álvares Linhares em 1791, marido de Antônia em 1792 e 1794 | Tudo combina com o mesmo homem. Nenhum homônimo |
+| Antônia Maria do Espírito Santo (1769) | Uma filha de José Alves Linhares, mulher de José de Araújo Costa (Os Linhares, p. 24) | Homônima real, sobrinha da nossa. Não serve: o pai é outro, e o termo diz filha de Antônio Alves Linhares e Inez |
+| Antônia Maria do Espírito Santo (1769) | Em 1802, mulher do capitão José Pedro de Castro, com os avós maternos Antônio e Inez | É a nossa, no segundo casamento |
+| Antônia Maria do Espírito Santo (1769) | Madrinha com Francisco Antônio Linhares em 1802 e por volta de 1805 | Sem pais no texto. O par combina com os irmãos, mas não dá para garantir |
+
+- **Uma filha só com esse nome:** Os Linhares (p. 24) lista cinco filhos de Antônio e Inez: Diogo, Inez, Antônia, José e Francisco Antônio.
+- **Segundo documento:** batismo de Francisco, filho de Joaquim e de Antônia Maria, nascido em fevereiro e batizado em 24/3/1788 (filme 005190601, item 7, imagens 308 e 309, [começo](https://www.familysearch.org/ark:/61903/3:1:33S7-LBC2-FDX) e [fim](https://www.familysearch.org/ark:/61903/3:1:33SQ-GBC2-NZ9)). Dá os mesmos quatro avós: Francisco Lourenço Gomes, natural de Lisboa, e Suzana Maria, do Rio Grande do Norte; Antônio Álvares Linhares, do Rio Grande, e Inez Madeira de Vasconcelos, de Goiana. Conferido na imagem.
+- **Limite:** os batismos de 1759 a 1774 não foram lidos folha por folha. A busca por texto depende da leitura da máquina, e o índice quase não cobre Sobral nesse tempo.
+- **Resultado:** as quatro ligações ficam em "provado".
 
 **Próximos, em ordem:**
 
