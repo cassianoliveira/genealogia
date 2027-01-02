@@ -716,5 +716,5 @@ Enviado na mesma conversa de 31/12: inventário ou testamento de Rita Reginalda 
 - **Inteiro, na margem:** José Menescal da Costa com Maria do Carmo.
 - **Fins de linha, à direita do buraco:** "Menescal", "ra Gomes e de", "Carmo de", "Costa". **Começos, à esquerda:** "Mari", "Arauj", "Rita".
 - **Notas:** pais dela e pai dele, "certo". A mãe dele fica em "provável", porque "Mari" serve para qualquer Maria.
-- **O livro:** as imagens 52 a 65, mais ou menos maio a julho de 1829, estão rasgadas. Nas vizinhas, um termo pode existir e estar ilegível.
+- **O livro:** as imagens 52 a 60, a partir de maio de 1829, têm o mesmo buraco. Não achar um casamento nesse trecho não prova que ele não existiu.
 - **O que ainda ajuda:** inventário nº 452 (nomes inteiros dos pais dela) e o testamento de Maria José de Andrade, citado nas fontes do FamilySearch (mãe dele).
