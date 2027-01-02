@@ -276,7 +276,6 @@ Quantos antepassados se perdem se a ligação cair. Dos 200 de Cassiano, só 16 
 | Peso | Ligação | Nota | O que resolve |
 |---|---|---|---|
 | 18 (Cassiano) | Maria José da Rocha Frota, filha de José Inácio e Rita Reginalda | provável desde 1/1/2027 (batismo de 1856) | Casamento com Manoel Joaquim, c. 1850, filme 005190630, item 10 |
-| 38 (Nathália) | Maria do Carmo, filha de Rita Maria | provável | Inventário nº 452, NEDHIS |
 | 34 (Nathália) | Rita Maria, filha de Antônia | provável | Inventário nº 252, NEDHIS |
 | 32 (Nathália) | Antônia, filha de Inez | provável | Inventário nº 327, NEDHIS |
 
@@ -709,3 +708,13 @@ Alvo: Maria do Carmo (1854) e José Tomás (1855), para ver se o padre anotou os
 ### Complemento ao NEDHIS (2/1/2027)
 
 Enviado na mesma conversa de 31/12: inventário ou testamento de Rita Reginalda da Vera Cruz (morta entre 1827 e maio de 1840) e de José Ignácio Ferreira da Rocha. O pedido dos quatro inventários continua valendo.
+
+### Casamento de José Menescal e Maria do Carmo (2/1/2027)
+
+**Achado, com a folha furada.** Sobral, matrimônios 1820 a 1834, filme 005190607, item 11, imagem 57, página esquerda, primeiro termo, 24/6/1829 (fonte s225).
+
+- **Inteiro, na margem:** José Menescal da Costa com Maria do Carmo.
+- **Fins de linha, à direita do buraco:** "Menescal", "ra Gomes e de", "Carmo de", "Costa". **Começos, à esquerda:** "Mari", "Arauj", "Rita".
+- **Notas:** pais dela e pai dele, "certo". A mãe dele fica em "provável", porque "Mari" serve para qualquer Maria.
+- **O livro:** as imagens 52 a 65, mais ou menos maio a julho de 1829, estão rasgadas. Nas vizinhas, um termo pode existir e estar ilegível.
+- **O que ainda ajuda:** inventário nº 452 (nomes inteiros dos pais dela) e o testamento de Maria José de Andrade, citado nas fontes do FamilySearch (mãe dele).
