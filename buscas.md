@@ -276,7 +276,6 @@ Quantos antepassados se perdem se a ligação cair. Dos 200 de Cassiano, só 16 
 | Peso | Ligação | Nota | O que resolve |
 |---|---|---|---|
 | 18 (Cassiano) | Maria José da Rocha Frota, filha de José Inácio e Rita Reginalda | provável desde 1/1/2027 (batismo de 1856) | Casamento com Manoel Joaquim, c. 1850, filme 005190630, item 10 |
-| 34 (Nathália) | Rita Maria, filha de Antônia | provável | Inventário nº 252, NEDHIS |
 | 32 (Nathália) | Antônia, filha de Inez | provável | Inventário nº 327, NEDHIS |
 
 ### Fila de Branca Dias
@@ -718,3 +717,18 @@ Enviado na mesma conversa de 31/12: inventário ou testamento de Rita Reginalda 
 - **Notas:** pais dela e pai dele, "certo". A mãe dele fica em "provável", porque "Mari" serve para qualquer Maria.
 - **O livro:** as imagens 52 a 60, a partir de maio de 1829, têm o mesmo buraco. Não achar um casamento nesse trecho não prova que ele não existiu.
 - **O que ainda ajuda:** inventário nº 452 (nomes inteiros dos pais dela) e o testamento de Maria José de Andrade, citado nas fontes do FamilySearch (mãe dele).
+
+### Casamento de Francisco de Araújo Costa e Rita Madeira de Vasconcelos (2/1/2027)
+
+**Achado.** Sobral, matrimônios 1800 a 1811, filme 005190607, item 8, imagem 312, do pé da página esquerda ao alto da direita, 6/8/1811 (fonte s226). A data é a mesma dos livros.
+
+- **Lê-se bem:** Francisco de Araujo Costa, filho legítimo de Pedro de A(raujo); Madeira de Vasconcellos; Dona Antonia Maria do Espirito Santo. Na margem, Rita.
+- **Sob a mancha:** o nome do pai dela. A última palavra parece "Parente", que não é o que os livros dão (Joaquim dos Reis Gomes). Leitura incerta: não mudar o pai por isso.
+- **Notas:** mãe dela "provado"; pai dele "certo"; pai dela e mãe dele em "provável".
+- **Como ler este trecho:** contraste no máximo e brilho um pouco abaixo do meio.
+
+**Próximos, em ordem:**
+
+1. Casamento de Antônia com Joaquim, 21/6/1787, sítio na Meruoca: item 6 do mesmo filme (out/1782 a ago/1797, 367 imagens). Pode provar Antônia filha de Inez e dizer o nome inteiro de Joaquim.
+2. Batismos de Sobral de 1760 a 1798: cerca de 7 em cada 10 citam os quatro avós, segundo o guia do Ceará do genealogia-brasil (PR 1426). Alvos: Antônia (1769) e os filhos dela, de 1788 a 1795. Livros S001 a S008 no archive.org.
+3. Segundo casamento de Rita, 20/11/1820.
