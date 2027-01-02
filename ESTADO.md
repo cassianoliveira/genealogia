@@ -5,8 +5,7 @@ Atualizado em 02/01/2027. Só decisões e situação geral. Tarefas ficam nas Is
 ## Situação
 
 - No ar: https://cassianoliveira.github.io/genealogia/
-- 352 pessoas e 222 fontes. A conferência termina em `OK`.
-- 11 fontes foram lidas só em trecho. A lista sai no `confere.py`.
+- A conferência termina em `OK`. Os totais de pessoas e fontes, e a lista das lidas só em trecho, saem no `confere.py`.
 
 ## Decisões do Cassiano
 
@@ -18,7 +17,7 @@ Atualizado em 02/01/2027. Só decisões e situação geral. Tarefas ficam nas Is
 
 | Onde | O quê | Situação de |
 |---|---|---|
-| NEDHIS, em Sobral | Primeiras folhas de quatro inventários | 31/12/2026 |
+| NEDHIS, em Sobral | Primeiras folhas de quatro inventários, e mais dois nomes em 02/01/2027 | 02/01/2027 |
 | Arquivo Distrital de Viana do Castelo | Notas de tabelião de 1500 a 1545 | 31/12/2026 |
 | TRE do Ceará | Candidaturas em Bela Cruz | 29/12/2026 |
 
@@ -30,4 +29,4 @@ Veja "Fila" em `buscas.md`. As ligações de maior peso ainda sem prova dependem
 
 ## Piloto com várias IAs
 
-Uma semana, com Claude e Gemini (Jules) alterando arquivos. No fim, o Cassiano decide se o modelo segue para o site da OM.
+Uma semana, com Claude e Gemini (Antigravity) alterando arquivos. No fim, o Cassiano decide se o modelo segue para o site da OM.

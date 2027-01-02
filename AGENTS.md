@@ -23,7 +23,7 @@ Responda e escreva em português do Brasil.
 | IA | Papel | Altera arquivos? |
 |---|---|---|
 | Claude | Mudanças maiores, pesquisa e revisão | Sim |
-| Gemini (Jules) | Ajustes pequenos e fechados | Sim |
+| Gemini (Antigravity) | Ajustes pequenos e fechados | Sim |
 | Muse | Segunda opinião e ideias de divulgação | Não, abre Issue |
 | Grok Bot | Cobrança de pendências | Não, abre Issue |
 
@@ -38,6 +38,8 @@ O Cassiano pode mudar o papel em uma tarefa.
 5. Rode a conferência (abaixo).
 6. Abra o pull request com: número da Issue, o que mudou, o que foi conferido e as dúvidas.
 7. O Cassiano aprova e junta. Nenhuma IA grava direto na `main` nem junta o próprio pull request. O que entra na `main` vai ao ar.
+
+Se conseguir enviar a branch, mas não abrir o pull request, mande ao Cassiano o link da branch para ele abrir.
 
 Sem acesso de escrita ao GitHub, entregue a proposta ao Cassiano e diga que nada foi gravado.
 
