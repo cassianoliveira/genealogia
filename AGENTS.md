@@ -22,8 +22,8 @@ Responda e escreva em português do Brasil.
 
 | IA | Papel | Altera arquivos? |
 |---|---|---|
-| Claude | Mudanças maiores, pesquisa e revisão | Sim |
-| Gemini (Antigravity) | Ajustes pequenos e fechados | Sim |
+| Claude | Coordena: escreve as Issues, revisa os pull requests e faz a pesquisa que só ele consegue | Sim |
+| Gemini (Antigravity) | Trabalho pesado: código, página, ferramentas, leitura de textos longos e segunda leitura de transcrições | Sim |
 | Muse | Segunda opinião e ideias de divulgação | Não, abre Issue |
 | Grok Bot | Cobrança de pendências | Não, abre Issue |
 
@@ -31,13 +31,20 @@ O Cassiano pode mudar o papel em uma tarefa.
 
 ## Uma tarefa, do começo ao fim
 
-1. Cada tarefa é uma Issue. Só trabalhe em Issue aberta pelo Cassiano ou que ele tenha aprovado.
+1. Cada tarefa é uma Issue. Só trabalhe em Issue que o Cassiano pediu ou aprovou, ou que tenha a etiqueta `antigravity`. Com a etiqueta `precisa-ok`, espere a resposta dele (regras abaixo).
 2. Comente na Issue qual IA assumiu. Se outra já assumiu, pare.
 3. Crie uma branch a partir da `main` atualizada, com a IA e o número: `claude/12-ajuste-mapa`.
-4. **Só um pull request aberto por vez pode mexer em `index.html`.** A árvore inteira está em poucas linhas enormes, e duas alterações paralelas dão conflito difícil de resolver. Se já houver um aberto, espere.
+4. **Só um pull request aberto por vez pode mexer em `index.html`.** A árvore inteira está em poucas linhas enormes, e duas alterações paralelas dão conflito difícil de resolver. Se já houver um aberto, espere ou pegue uma tarefa que não toque nele. Com três pull requests abertos, de qualquer assunto, não abra outro.
 5. Rode a conferência (abaixo).
 6. Abra o pull request com: `Closes #12` (em inglês, com o número da Issue, para ela fechar sozinha), o que mudou, o que foi conferido e as dúvidas. O que foi além do pedido também entra em dúvidas.
 7. O Cassiano aprova e junta. Nenhuma IA grava direto na `main` nem junta o próprio pull request. O que entra na `main` vai ao ar.
+
+### Etiquetas
+
+- **`antigravity`:** pronta para executar. O Claude pode pôr, sem perguntar, só nestes casos: erro que se prove no repositório; procura de nomes em texto público; segunda leitura de transcrição, sem mostrar a conclusão da primeira; teste ou ajuste de página que não mude dado de pessoa.
+- **`precisa-ok`:** espera o Cassiano. Obrigatória para incluir, retirar ou juntar pessoa; mudar nota de ligação ou narrativa; mudar `AGENTS.md`, `confere.py` ou as listas de exceção; e qualquer coisa sobre parente vivo.
+- Se a tarefa `antigravity` acabar exigindo uma dessas mudanças, pare, explique na Issue e troque a etiqueta por `precisa-ok`.
+- A mesma tarefa falhou duas vezes: pare e use `precisa-ok`.
 
 Se conseguir enviar a branch, mas não abrir o pull request, mande ao Cassiano o link da branch para ele abrir.
 

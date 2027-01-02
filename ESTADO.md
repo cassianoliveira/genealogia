@@ -12,6 +12,7 @@ Atualizado em 02/01/2027. Só decisões e situação geral. Tarefas ficam nas Is
 - A versão oficial é a do GitHub. Não há cópia em artefato do Claude.
 - Parente vivo aparece só com nome e sexo, na página e na carta A2 (27/12/2026).
 - Tarefas passam pelas Issues e mudanças por pull request (piloto iniciado em 02/01/2027).
+- O Claude coordena e o Antigravity faz o trabalho pesado, em turnos agendados (02/01/2027).
 
 ## Aguardando resposta de arquivos
 
