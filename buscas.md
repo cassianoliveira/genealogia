@@ -727,8 +727,18 @@ Enviado na mesma conversa de 31/12: inventário ou testamento de Rita Reginalda 
 - **Notas:** mãe dela "provado"; pai dele "certo"; pai dela e mãe dele em "provável".
 - **Como ler este trecho:** contraste no máximo e brilho um pouco abaixo do meio.
 
+### Casamento de Antônia Maria do Espírito Santo e Joaquim dos Reis Gomes (2/1/2027)
+
+**Achado e inteiro.** Sobral, matrimônios out/1782 a ago/1797, filme 005190607, item 6, imagem 128 de 371, folha 124, página direita, 21/6/1787 (fonte s227). A data é a dos livros.
+
+- **O que prova:** ela, filha legítima de Antônio Alves Linhares, já falecido, e de Inez Madeira de Vasconcelos; ele, filho legítimo de Francisco Lourenço Gomes, já falecido, e de Suzana Maria de Araújo.
+- **Parentesco:** dispensa no terceiro grau misto com o segundo. É o que a árvore dá: ela neta e ele bisneto de Dionísio Alves Linhares e Rufina Gomes de Sá. Reforça Suzana filha de Dionísia, sem provar. O site dizia "primos em primeiro grau", e foi corrigido.
+- **Idade de Inez:** com a filiação provada, a idade do óbito (84 anos em 1802) deve estar errada, ou ela teve Antônia aos 51.
+- **Irmão achado no caminho:** Francisco Antônio Linhares casou em 22/5/1787 com Maria Manuela da Conceição (imagem 123, folha 116, fonte s228). O termo nomeia os mesmos pais. A dispensa foi no segundo e quarto graus.
+- **Datas do livro:** 28/4/1787 na imagem 120; 12/6 na 127; 4/7 na 129; 21/7 na 131.
+
 **Próximos, em ordem:**
 
-1. Casamento de Antônia com Joaquim, 21/6/1787, sítio na Meruoca: item 6 do mesmo filme (out/1782 a ago/1797, 367 imagens). Pode provar Antônia filha de Inez e dizer o nome inteiro de Joaquim.
+1. Casamento de Inez com Antônio Álvares Linhares, 31/7/1758, livro do Acaraú de 1741 a 1769, folha 36v. A transcrição de Sadoc de Araújo diz que nomeia Manoel Vaz Carrasco e Maria Magdalena. Falta ver a imagem. É agora a ligação de maior peso da Nathália.
 2. Batismos de Sobral de 1760 a 1798: cerca de 7 em cada 10 citam os quatro avós, segundo o guia do Ceará do genealogia-brasil (PR 1426). Alvos: Antônia (1769) e os filhos dela, de 1788 a 1795. Livros S001 a S008 no archive.org.
 3. Segundo casamento de Rita, 20/11/1820.
