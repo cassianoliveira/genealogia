@@ -6,7 +6,8 @@ Uso: python3 ferramentas/confere.py [arquivo.html] [--elos] [--base REF] [--impa
 Reprova (saída 1): pai ou fonte inexistente, sexo trocado, laço, data impossível
 sem explicação em avisos.json, "provado" sem documento, "provado" ou "certo"
 apoiado só em fonte lida em trecho, "conflito" sem duas fontes, dado de pessoa viva, foto que falta ou que
-não é imagem, travessão no texto, marca de leitura mal escrita. Com --base HEAD, compara
+não é imagem, travessão no texto, marca de leitura mal escrita,
+número de pessoas na descrição do site diferente do total. Com --base HEAD, compara
 com a versão publicada e reprova se sumir pessoa, fonte, pai, mãe, data, foto ou documento,
 ou se uma ligação deixar de ser "provado" ou "certo", sem motivo escrito em retirados.json. Com --elos, mostra duas filas de ligações sem prova:
 a de Branca Dias (quantos caminhos passam pelo elo) e a da árvore inteira
@@ -297,6 +298,17 @@ def fila_arvore(P, S, r):
          if P[k].get(l) in P and not P[k].get('viv') and nota(P, S, k, l) not in ('provado', 'certo')]
     return sorted(L, key=lambda t: (-t[0], t[1]))
 
+def descricao(s, P):
+    """O total de pessoas, escrito à mão nos dois textos que aparecem ao compartilhar o site."""
+    er = []
+    for nome, attr in (('description', 'name'), ('og:description', 'property')):
+        m = re.search(rf'<meta {attr}="{nome}" content="([^"]*)"', s)
+        if not m: er.append(f'{nome}: não achei o texto da descrição'); continue
+        n = re.search(r'(\d+) pessoas', m[1])
+        if not n: er.append(f'{nome}: falta o número de pessoas')
+        elif int(n[1]) != len(P): er.append(f'{nome}: diz {n[1]} pessoas, mas a árvore tem {len(P)}')
+    return er
+
 def firmes(P, S, r):
     """Quantos antepassados estão ligados só por elos provados ou certos."""
     v = set(); fila = [r]
@@ -383,7 +395,7 @@ def impacto(s, P, M, S, x):
 if __name__ == '__main__':
     s, P, M, S, Q = carrega(ARQ)
     er, al = confere(s, P, M, S, Q)
-    er += roteiro(s, P, S) + fotos(s, P) + marcas(s) + buscas(s, P)
+    er += roteiro(s, P, S) + fotos(s, P) + marcas(s) + buscas(s, P) + descricao(s, P)
     if BASE:
         g = subprocess.run(['git', '-C', os.path.join(AQUI, '..'), 'show', f'{BASE}:index.html'], capture_output=True, text=True, encoding='utf8')
         if g.returncode: er.append(f'não consegui ler a versão publicada ({BASE}): sem ela, não dá para saber o que sumiu')
